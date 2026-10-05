@@ -57,11 +57,12 @@ const rgba = (hex, alpha = 255) => [1, 3, 5].map((at) => parseInt(hex.slice(at, 
 
 /** Check every pixel of the grid against the middle of its block. */
 function checkFrame(image, traits, state, frame, scale, ox, oy) {
-  const colors = folkColors(traits, state, frame.light, frame.lit);
+  const colors = folkColors(traits, state, frame);
   frame.grid.forEach((cells, row) => {
     cells.forEach((cell, column) => {
-      if (cell === '.' || cell === 'l') return; // a shut eye is a thin slit; skip it
-      const x = Math.round((ox + column + 0.5) * scale);
+      // A shut eye is a thin slit, and half-height pixels have two colours; skip them.
+      if (cell === '.' || cell === 'l' || !colors[cell]) return;
+      const x = Math.round((ox + column + frame.dx + 0.5) * scale);
       const y = Math.round((oy + row * 2 + frame.dy + 1) * scale);
       assert.deepEqual(image.at(x, y), rgba(colors[cell]), `pixel ${column},${row} (${cell})`);
     });
@@ -71,7 +72,7 @@ function checkFrame(image, traits, state, frame, scale, ox, oy) {
 test('one frame as a PNG holds the robot', async () => {
   for (const build of FOLK_PARTS.build) {
     const traits = folkTraits('ada', { build });
-    for (const state of ['active', 'waiting', 'needs']) {
+    for (const state of ['active', 'waiting', 'needs', 'surprised']) {
       const scale = 4;
       const image = decodePng(await folkPng(traits, state, { scale }));
       assert.equal(image.width, 36 * scale);
@@ -88,6 +89,17 @@ test('a later tick and a walk view draw that frame', async () => {
   checkFrame(image, traits, 'active', folkFrame(traits, 'active', 7), 3, -VIEW_X, -VIEW_Y);
   const walking = decodePng(await folkPng(traits, 'active', { view: 'left', tick: 2, scale: 3 }));
   checkFrame(walking, traits, 'active', folkWalkFrame(traits, 'left', 2), 3, -VIEW_X, -VIEW_Y);
+});
+
+test('an angry robot is drawn where its shake has moved it', async () => {
+  const traits = folkTraits('grace', { build: 'tank' });
+  const tick = (((1 - traits.phase) % 8) + 8) % 8; // trembling a column right
+  const frame = folkFrame(traits, 'angry', tick);
+  assert.equal(frame.dx, 1);
+  const image = decodePng(await folkPng(traits, 'angry', { tick, scale: 3 }));
+  // Steam reaches down to row 1; check everything under it.
+  const grid = frame.grid.map((cells, row) => (row < 2 ? cells.map(() => '.') : cells));
+  checkFrame(image, traits, 'angry', { ...frame, grid }, 3, -VIEW_X, -VIEW_Y);
 });
 
 test('glyphs blend, so a fading z is half transparent', async () => {

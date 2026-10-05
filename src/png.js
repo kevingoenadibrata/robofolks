@@ -44,7 +44,7 @@ function surface(width, height, scale) {
 
 /** Draw one frame onto a surface, with the frame's origin at (ox, oy) grid units. */
 function paintFrame(target, traits, state, frame, ox, oy) {
-  const colors = folkColors(traits, state, frame.light, frame.lit);
+  const colors = folkColors(traits, state, frame);
   eachFolkRect(frame, colors, (x, y, w, h, color) => target.paint(ox + x, oy + y, w, h, color, 1));
   for (const glyph of frame.glyphs) {
     eachGlyphRect(glyph, (x, y, w, h) => target.paint(ox + x, oy + y, w, h, glyph.color, glyph.opacity ?? 1));

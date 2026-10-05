@@ -68,15 +68,21 @@ test('a piped PNG is the same bytes as the file', async () => {
 
 test('info describes the robot, as text or JSON', async () => {
   const { stdout } = await folk('info', 'ada');
-  assert.match(String(stdout), /^seed {5}ada\nbody {5}Dark gray\nbuild {4}ball\n/);
+  assert.match(String(stdout), /^seed {6}ada\nbody {6}Dark gray\nbuild {5}float\n/);
   const robot = JSON.parse(String((await folk('info', 'ada', '--json')).stdout));
-  assert.deepEqual(robot, { seed: 'ada', body: 'Dark gray', build: 'ball', antenna: 'dome', ears: 'fin', chest: 'lights', phase: 11 });
+  assert.deepEqual(robot, {
+    seed: 'ada', body: 'Dark gray', build: 'float', head: 'round', eyes: 'dot', eyeColor: 'green',
+    mouth: 'zigzag', antenna: 'horns', ears: 'fin', chest: 'grille', phase: 0,
+  });
 });
 
 test('parts picked by hand override the seed', async () => {
   const robot = JSON.parse(String((await folk('info', 'ada', '--json', '--build', 'tank', '--body', 'Lime')).stdout));
   assert.equal(robot.build, 'tank');
   assert.equal(robot.body, 'Lime');
+  const picked = JSON.parse(String((await folk('info', 'ada', '--json', '--eye-color', 'sand', '--head', 'cone')).stdout));
+  assert.equal(picked.eyeColor, 'sand');
+  assert.equal(picked.head, 'cone');
 });
 
 test('--help and --version say what they should', async () => {

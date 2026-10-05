@@ -11,6 +11,8 @@ import { folkAnimatedSvg } from './animated.js';
 import { folkPng, folkSheetPng, folkSheetLayout } from './png.js';
 
 const PARTS = { body: FOLK_BODY_NAMES, ...FOLK_PARTS };
+// Options are kebab-case, so eyeColor is --eye-color.
+const option = (part) => part.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
 const COMMANDS = ['svg', 'png', 'sheet', 'info'];
 
 const HELP = `robofolks - seeded pixel-robot avatars
@@ -31,6 +33,11 @@ Options:
       --meta <file>  sheet: also write the frame layout as JSON
       --body <name>  ${FOLK_BODY_NAMES.join(' | ')}
       --build <b>    ${FOLK_PARTS.build.join(' | ')}
+      --head <h>     ${FOLK_PARTS.head.join(' | ')}
+      --eyes <e>     ${FOLK_PARTS.eyes.join(' | ')}
+      --eye-color <c>
+                     ${FOLK_PARTS.eyeColor.join(' | ')}
+      --mouth <m>    ${FOLK_PARTS.mouth.join(' | ')}
       --antenna <a>  ${FOLK_PARTS.antenna.join(' | ')}
       --ears <e>     ${FOLK_PARTS.ears.join(' | ')}
       --chest <c>    ${FOLK_PARTS.chest.join(' | ')}
@@ -54,7 +61,7 @@ const OPTIONS = {
   json: { type: 'boolean' },
   help: { type: 'boolean', short: 'h' },
   version: { type: 'boolean' },
-  ...Object.fromEntries(Object.keys(PARTS).map((part) => [part, { type: 'string' }])),
+  ...Object.fromEntries(Object.keys(PARTS).map((part) => [option(part), { type: 'string' }])),
 };
 
 /** Something the person typed is wrong; reported without a stack trace. */
@@ -105,7 +112,7 @@ async function run(argv) {
 
   const overrides = {};
   for (const [part, allowed] of Object.entries(PARTS)) {
-    const value = choice(values, part, allowed);
+    const value = choice(values, option(part), allowed);
     if (value !== undefined) overrides[part] = value;
   }
   const traits = folkTraits(seed, overrides);
@@ -119,15 +126,12 @@ async function run(argv) {
     const robot = {
       seed,
       body: paintName(traits),
-      build: traits.build,
-      antenna: traits.antenna,
-      ears: traits.ears,
-      chest: traits.chest,
+      ...Object.fromEntries(Object.keys(FOLK_PARTS).map((part) => [part, traits[part]])),
       phase: traits.phase,
     };
     const text = values.json
       ? `${JSON.stringify(robot, null, 2)}\n`
-      : `${Object.entries(robot).map(([key, value]) => `${key.padEnd(8)} ${value}`).join('\n')}\n`;
+      : `${Object.entries(robot).map(([key, value]) => `${key.padEnd(9)} ${value}`).join('\n')}\n`;
     return { body: text, out };
   }
 

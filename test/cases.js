@@ -24,10 +24,6 @@ export const SEEDS = [
   'null', 'undefined', 'constructor', '__proto__',
 ];
 
-// Long enough to hold a full cycle of every dashboard animation: the working
-// look-around repeats every 36 ticks and the blink every 26 (lcm with the rest
-// is 468); dozing repeats every 208.
-const TICKS = 468;
 
 const hash = (svgs) => crypto.createHash('sha256').update(svgs.join('\n')).digest('hex').slice(0, 16);
 
@@ -37,11 +33,12 @@ export function seedTraits(seed, overrides = null) {
   return { body: folk.FOLK_BODY_NAMES[folk.FOLK_BODIES.indexOf(body)], ...parts };
 }
 
-/** One hash per animation state and per walk direction, each covering every frame. */
+/** One hash per animation state and per walk direction, each covering every
+ *  frame of the state's whole loop. */
 function frameHashes(traits) {
   const out = {};
   for (const state of folk.FOLK_STATES) {
-    out[state] = hash(Array.from({ length: TICKS }, (_, t) => folk.folkSvg(traits, state, t)));
+    out[state] = hash(Array.from({ length: folk.FOLK_LOOP_TICKS[state] }, (_, t) => folk.folkSvg(traits, state, t)));
   }
   for (const view of folk.FOLK_VIEWS) {
     out[view] = hash(Array.from({ length: folk.FOLK_WALK_FRAMES }, (_, f) => folk.folkWalkSvg(traits, view, f)));
@@ -49,17 +46,25 @@ function frameHashes(traits) {
   return out;
 }
 
-/** Every combination of build, antenna, ears and chest. Paint only swaps
- *  colors, so it's covered once per paint on a single build instead. */
+/** Every option of every part, on every build, with the other parts at their
+ *  first option; every pairing of the parts that share cells (head shape with
+ *  eyes, antenna and ears); and every paint once, since paint only swaps
+ *  colors. Every combination would be over a million robots. */
 function buildCases() {
   const cases = [];
-  const { build, antenna, ears, chest } = folk.FOLK_PARTS;
-  for (const b of build) for (const a of antenna) for (const e of ears) for (const c of chest) {
-    cases.push({ name: `Orange ${b} ${a} ${e} ${c}`, parts: { body: 'Orange', build: b, antenna: a, ears: e, chest: c } });
+  const { build: builds, ...parts } = folk.FOLK_PARTS;
+  const add = (picked) => {
+    const all = { body: 'Orange', build: 'walker', ...picked };
+    cases.push({ name: Object.entries(all).map(([part, v]) => (part === 'body' || part === 'build' ? v : `${part}=${v}`)).join(' '), parts: all });
+  };
+  for (const build of builds) {
+    add({ build });
+    for (const [part, options] of Object.entries(parts)) for (const option of options.slice(1)) add({ build, [part]: option });
   }
-  for (const body of folk.FOLK_BODY_NAMES.slice(1)) {
-    cases.push({ name: `${body} walker mast bolt lights`, parts: { body, build: 'walker', antenna: 'mast', ears: 'bolt', chest: 'lights' } });
+  for (const head of parts.head.slice(1)) {
+    for (const part of ['eyes', 'antenna', 'ears']) for (const option of parts[part].slice(1)) add({ head, [part]: option });
   }
+  for (const body of folk.FOLK_BODY_NAMES.slice(1)) add({ body });
   return cases;
 }
 

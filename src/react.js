@@ -9,7 +9,10 @@ import { folkTraits, folkSvg, folkWalkSvg } from './core.js';
 import { folkAnimatedSvg } from './animated.js';
 import { mountFolk, updateFolk, unmountFolk } from './dom.js';
 
-const STATE_LABELS = { active: 'working', needs: 'needs you', waiting: 'idle' };
+const STATE_LABELS = {
+  active: 'working', needs: 'needs you', waiting: 'idle', celebrate: 'celebrating', angry: 'angry',
+  confused: 'confused', thinking: 'thinking', surprised: 'surprised', destroyed: 'broken',
+};
 
 // Animated SVGs are the same for the same robot, and cost a few milliseconds
 // to build, so they're kept (100 most recent) and shared by every avatar.
@@ -33,7 +36,8 @@ function animated(key, traits, state, view) {
  *
  * seed    any string; the same seed always gets the same robot
  * traits  a robot to show instead of a seed's (from folkTraits)
- * state   'active' | 'needs' | 'waiting' (default)
+ * state   'active' | 'needs' | 'waiting' (default) | 'celebrate' | 'angry' |
+ *         'confused' | 'thinking' | 'surprised' | 'destroyed'
  * view    'front' | 'back' | 'left' | 'right': walk that way instead
  * motion  'css' (default): the animated SVG, played by CSS with no timer
  *         'clock': drawn on the shared clock from robofolks/dom, in step

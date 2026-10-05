@@ -1,4 +1,7 @@
-import type { FolkAntenna, FolkBodyName, FolkBuild, FolkChest, FolkEars, FolkState, FolkTraits, FolkView } from './index.js';
+import type {
+  FolkAntenna, FolkBodyName, FolkBuild, FolkChest, FolkEars, FolkEyeColor, FolkEyes, FolkHead, FolkMouth,
+  FolkState, FolkTraits, FolkView,
+} from './index.js';
 
 /** css: animated SVG played by CSS. clock: the shared JavaScript clock.
  *  none: the first frame, held. */
@@ -12,6 +15,10 @@ export interface RoboFolkAttributes {
   motion?: FolkMotion;
   body?: FolkBodyName;
   build?: FolkBuild;
+  head?: FolkHead;
+  eyes?: FolkEyes;
+  'eye-color'?: FolkEyeColor;
+  mouth?: FolkMouth;
   antenna?: FolkAntenna;
   ears?: FolkEars;
   chest?: FolkChest;

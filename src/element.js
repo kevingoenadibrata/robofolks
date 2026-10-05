@@ -5,14 +5,15 @@
 
    Attributes, all optional:
      seed     any string; the same seed always gets the same robot
-     state    active | needs | waiting (default)
+     state    active | needs | waiting (default) | celebrate | angry |
+              confused | thinking | surprised | destroyed
      view     front | back | left | right: walk that way instead of a state
      motion   css (default): the animated SVG, played by CSS with no timer
               clock: drawn frame by frame on the shared clock from ./dom.js,
                      in step with every other clock robot, and a state change
                      carries on mid-animation instead of restarting the loop
               none: hold the first frame
-     body, build, antenna, ears, chest
+     body, build, head, eyes, eye-color, mouth, antenna, ears, chest
               parts picked by hand, as for folkTraits overrides
 
    It's 72px wide by default (and 36:44 tall); size it with CSS width. */
@@ -21,8 +22,13 @@ import { folkAnimatedSvg } from './animated.js';
 import { mountFolk, updateFolk, unmountFolk } from './dom.js';
 
 const PARTS = ['body', ...Object.keys(FOLK_PARTS)];
+// Attributes are lower case, so eyeColor is eye-color.
+const attribute = (part) => part.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
 const MOTIONS = ['css', 'clock', 'none'];
-const STATE_LABELS = { active: 'working', needs: 'needs you', waiting: 'idle' };
+const STATE_LABELS = {
+  active: 'working', needs: 'needs you', waiting: 'idle', celebrate: 'celebrating', angry: 'angry',
+  confused: 'confused', thinking: 'thinking', surprised: 'surprised', destroyed: 'broken',
+};
 const STYLE = ':host{display:inline-block;width:72px;aspect-ratio:36/44;vertical-align:middle}'
   + ':host([hidden]){display:none}div,svg{display:block;width:100%;height:100%}';
 
@@ -48,7 +54,7 @@ function animatedSvg(key, traits, state, view) {
 const Base = globalThis.HTMLElement ?? class {};
 
 export class RoboFolkElement extends Base {
-  static observedAttributes = ['seed', 'state', 'view', 'motion', ...PARTS];
+  static observedAttributes = ['seed', 'state', 'view', 'motion', ...PARTS.map(attribute)];
 
   #box;
   #internals;
@@ -93,7 +99,7 @@ export class RoboFolkElement extends Base {
   /** The robot being shown: the seed's traits with any parts picked by hand. */
   get traits() {
     const overrides = {};
-    for (const part of PARTS) if (this.hasAttribute(part)) overrides[part] = this.getAttribute(part);
+    for (const part of PARTS) if (this.hasAttribute(attribute(part))) overrides[part] = this.getAttribute(attribute(part));
     return folkTraits(this.seed, overrides);
   }
 

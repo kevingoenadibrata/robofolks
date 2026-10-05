@@ -5,21 +5,29 @@
       "traits": {
         "body": "Red",
         "build": "walker",
-        "antenna": "mast",
-        "ears": "none",
-        "chest": "core",
-        "phase": 10
+        "head": "cone",
+        "eyes": "dot",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "twin",
+        "ears": "floating",
+        "chest": "grille",
+        "phase": 11
       }
     },
     {
       "seed": "/Users/kevingo/Projects/cellar",
       "traits": {
         "body": "Dark gray",
-        "build": "walker",
-        "antenna": "dome",
-        "ears": "bolt",
-        "chest": "lights",
-        "phase": 25
+        "build": "ball",
+        "head": "box",
+        "eyes": "wide",
+        "eyeColor": "green",
+        "mouth": "grin",
+        "antenna": "twin",
+        "ears": "none",
+        "chest": "zigzag",
+        "phase": 16
       }
     },
     {
@@ -27,32 +35,44 @@
       "traits": {
         "body": "Orange",
         "build": "walker",
+        "head": "cone",
+        "eyes": "visor",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
         "antenna": "mast",
-        "ears": "fin",
+        "ears": "bolt",
         "chest": "core",
-        "phase": 14
+        "phase": 2
       }
     },
     {
       "seed": "/Users/kevingo/Projects/bggen",
       "traits": {
         "body": "Pink",
-        "build": "walker",
-        "antenna": "dome",
+        "build": "float",
+        "head": "box",
+        "eyes": "dot",
+        "eyeColor": "green",
+        "mouth": "grin",
+        "antenna": "twin",
         "ears": "bolt",
-        "chest": "lights",
-        "phase": 23
+        "chest": "tuxedo",
+        "phase": 15
       }
     },
     {
       "seed": "/Users/kevingo/Projects/curator",
       "traits": {
         "body": "Cream",
-        "build": "walker",
-        "antenna": "twin",
-        "ears": "none",
-        "chest": "core",
-        "phase": 3
+        "build": "tank",
+        "head": "cone",
+        "eyes": "dot",
+        "eyeColor": "aqua",
+        "mouth": "line",
+        "antenna": "mast",
+        "ears": "plug",
+        "chest": "zigzag",
+        "phase": 30
       }
     },
     {
@@ -60,21 +80,29 @@
       "traits": {
         "body": "Red",
         "build": "walker",
-        "antenna": "mast",
-        "ears": "bolt",
-        "chest": "core",
-        "phase": 22
+        "head": "round",
+        "eyes": "slant",
+        "eyeColor": "aqua",
+        "mouth": "grin",
+        "antenna": "dome",
+        "ears": "none",
+        "chest": "zigzag",
+        "phase": 33
       }
     },
     {
       "seed": "/Users/kevingo/Projects/huhwhut",
       "traits": {
         "body": "Blue",
-        "build": "tank",
-        "antenna": "dome",
-        "ears": "none",
-        "chest": "core",
-        "phase": 13
+        "build": "ball",
+        "head": "cone",
+        "eyes": "slant",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "bulb",
+        "ears": "fin",
+        "chest": "tuxedo",
+        "phase": 1
       }
     },
     {
@@ -82,10 +110,14 @@
       "traits": {
         "body": "Cream",
         "build": "ball",
-        "antenna": "twin",
+        "head": "cone",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "bar",
         "ears": "none",
-        "chest": "core",
-        "phase": 14
+        "chest": "none",
+        "phase": 39
       }
     },
     {
@@ -93,43 +125,59 @@
       "traits": {
         "body": "Red",
         "build": "tank",
-        "antenna": "mast",
-        "ears": "none",
-        "chest": "core",
-        "phase": 11
+        "head": "taper",
+        "eyes": "dot",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "none",
+        "ears": "floating",
+        "chest": "stripe",
+        "phase": 5
       }
     },
     {
       "seed": "/Users/kevingo/Projects/ticketscan",
       "traits": {
         "body": "Lime",
-        "build": "ball",
-        "antenna": "twin",
-        "ears": "none",
-        "chest": "core",
-        "phase": 32
+        "build": "tank",
+        "head": "taper",
+        "eyes": "visor",
+        "eyeColor": "aqua",
+        "mouth": "none",
+        "antenna": "bar",
+        "ears": "bolt",
+        "chest": "zigzag",
+        "phase": 8
       }
     },
     {
       "seed": "/Users/kevingo/Projects/youtube",
       "traits": {
         "body": "Red",
-        "build": "walker",
-        "antenna": "dome",
+        "build": "float",
+        "head": "taper",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "none",
+        "antenna": "mast",
         "ears": "none",
-        "chest": "core",
-        "phase": 33
+        "chest": "tuxedo",
+        "phase": 5
       }
     },
     {
       "seed": "/Users/kevingo/Projects/100reasons",
       "traits": {
         "body": "Dark gray",
-        "build": "walker",
-        "antenna": "dome",
-        "ears": "none",
-        "chest": "grille",
-        "phase": 34
+        "build": "float",
+        "head": "taper",
+        "eyes": "dot",
+        "eyeColor": "sand",
+        "mouth": "none",
+        "antenna": "mast",
+        "ears": "floating",
+        "chest": "tuxedo",
+        "phase": 27
       }
     },
     {
@@ -137,10 +185,14 @@
       "traits": {
         "body": "Orange",
         "build": "walker",
-        "antenna": "mast",
-        "ears": "fin",
-        "chest": "core",
-        "phase": 19
+        "head": "cone",
+        "eyes": "visor",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "twin",
+        "ears": "none",
+        "chest": "none",
+        "phase": 21
       }
     },
     {
@@ -148,43 +200,59 @@
       "traits": {
         "body": "Blue",
         "build": "ball",
-        "antenna": "dome",
-        "ears": "fin",
-        "chest": "lights",
-        "phase": 4
+        "head": "round",
+        "eyes": "dot",
+        "eyeColor": "green",
+        "mouth": "line",
+        "antenna": "bar",
+        "ears": "plug",
+        "chest": "none",
+        "phase": 9
       }
     },
     {
       "seed": "/Users/kevingo/Projects/web",
       "traits": {
         "body": "Blue",
-        "build": "ball",
-        "antenna": "mast",
-        "ears": "fin",
-        "chest": "grille",
-        "phase": 39
+        "build": "walker",
+        "head": "cone",
+        "eyes": "wide",
+        "eyeColor": "sand",
+        "mouth": "none",
+        "antenna": "horns",
+        "ears": "plug",
+        "chest": "none",
+        "phase": 0
       }
     },
     {
       "seed": "/Users/kevingo/Projects/mobile",
       "traits": {
         "body": "Red",
-        "build": "walker",
-        "antenna": "dome",
-        "ears": "bolt",
-        "chest": "core",
-        "phase": 14
+        "build": "ball",
+        "head": "box",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "twin",
+        "ears": "plug",
+        "chest": "grille",
+        "phase": 18
       }
     },
     {
       "seed": "/Users/kevingo/Projects/infra",
       "traits": {
         "body": "Dark gray",
-        "build": "tank",
-        "antenna": "dome",
-        "ears": "bolt",
-        "chest": "grille",
-        "phase": 32
+        "build": "ball",
+        "head": "box",
+        "eyes": "dot",
+        "eyeColor": "sand",
+        "mouth": "none",
+        "antenna": "bulb",
+        "ears": "fin",
+        "chest": "tuxedo",
+        "phase": 3
       }
     },
     {
@@ -192,65 +260,89 @@
       "traits": {
         "body": "Blue",
         "build": "tank",
-        "antenna": "twin",
-        "ears": "fin",
-        "chest": "core",
-        "phase": 31
+        "head": "cone",
+        "eyes": "slant",
+        "eyeColor": "aqua",
+        "mouth": "none",
+        "antenna": "none",
+        "ears": "none",
+        "chest": "none",
+        "phase": 15
       }
     },
     {
       "seed": "/Users/kevingo/Projects/blog",
       "traits": {
         "body": "Dark gray",
-        "build": "walker",
-        "antenna": "dome",
-        "ears": "bolt",
-        "chest": "grille",
-        "phase": 39
+        "build": "ball",
+        "head": "round",
+        "eyes": "visor",
+        "eyeColor": "sand",
+        "mouth": "none",
+        "antenna": "twin",
+        "ears": "floating",
+        "chest": "zigzag",
+        "phase": 7
       }
     },
     {
       "seed": "/Users/kevingo/Projects/scratch",
       "traits": {
         "body": "Dark gray",
-        "build": "walker",
-        "antenna": "dome",
+        "build": "ball",
+        "head": "taper",
+        "eyes": "wide",
+        "eyeColor": "green",
+        "mouth": "none",
+        "antenna": "mast",
         "ears": "none",
-        "chest": "lights",
-        "phase": 32
+        "chest": "stripe",
+        "phase": 35
       }
     },
     {
       "seed": "kevingo",
       "traits": {
         "body": "Orange",
-        "build": "walker",
-        "antenna": "dome",
-        "ears": "bolt",
-        "chest": "core",
-        "phase": 39
+        "build": "float",
+        "head": "box",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "none",
+        "antenna": "twin",
+        "ears": "none",
+        "chest": "zigzag",
+        "phase": 14
       }
     },
     {
       "seed": "ada",
       "traits": {
         "body": "Dark gray",
-        "build": "ball",
-        "antenna": "dome",
+        "build": "float",
+        "head": "round",
+        "eyes": "dot",
+        "eyeColor": "green",
+        "mouth": "zigzag",
+        "antenna": "horns",
         "ears": "fin",
-        "chest": "lights",
-        "phase": 11
+        "chest": "grille",
+        "phase": 0
       }
     },
     {
       "seed": "grace",
       "traits": {
         "body": "Pink",
-        "build": "walker",
-        "antenna": "dome",
-        "ears": "bolt",
-        "chest": "core",
-        "phase": 29
+        "build": "float",
+        "head": "box",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "grin",
+        "antenna": "twin",
+        "ears": "fin",
+        "chest": "grille",
+        "phase": 7
       }
     },
     {
@@ -258,10 +350,14 @@
       "traits": {
         "body": "Orange",
         "build": "tank",
-        "antenna": "twin",
-        "ears": "none",
-        "chest": "grille",
-        "phase": 13
+        "head": "taper",
+        "eyes": "dot",
+        "eyeColor": "sand",
+        "mouth": "zigzag",
+        "antenna": "none",
+        "ears": "floating",
+        "chest": "tuxedo",
+        "phase": 4
       }
     },
     {
@@ -269,43 +365,59 @@
       "traits": {
         "body": "Cream",
         "build": "ball",
-        "antenna": "dome",
+        "head": "round",
+        "eyes": "wide",
+        "eyeColor": "green",
+        "mouth": "zigzag",
+        "antenna": "horns",
         "ears": "bolt",
-        "chest": "lights",
-        "phase": 14
+        "chest": "grille",
+        "phase": 35
       }
     },
     {
       "seed": "alan",
       "traits": {
         "body": "Pink",
-        "build": "walker",
-        "antenna": "twin",
-        "ears": "fin",
-        "chest": "core",
-        "phase": 19
+        "build": "tank",
+        "head": "round",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "dome",
+        "ears": "floating",
+        "chest": "zigzag",
+        "phase": 23
       }
     },
     {
       "seed": "octocat",
       "traits": {
         "body": "Pink",
-        "build": "ball",
-        "antenna": "dome",
-        "ears": "none",
+        "build": "float",
+        "head": "taper",
+        "eyes": "slant",
+        "eyeColor": "sand",
+        "mouth": "zigzag",
+        "antenna": "bar",
+        "ears": "floating",
         "chest": "grille",
-        "phase": 17
+        "phase": 3
       }
     },
     {
       "seed": "claude",
       "traits": {
         "body": "Pink",
-        "build": "ball",
-        "antenna": "dome",
+        "build": "float",
+        "head": "round",
+        "eyes": "wide",
+        "eyeColor": "sand",
+        "mouth": "grin",
+        "antenna": "horns",
         "ears": "fin",
-        "chest": "grille",
-        "phase": 22
+        "chest": "tuxedo",
+        "phase": 25
       }
     },
     {
@@ -313,41 +425,57 @@
       "traits": {
         "body": "Red",
         "build": "ball",
-        "antenna": "twin",
-        "ears": "bolt",
-        "chest": "lights",
-        "phase": 33
+        "head": "box",
+        "eyes": "wide",
+        "eyeColor": "green",
+        "mouth": "none",
+        "antenna": "bar",
+        "ears": "none",
+        "chest": "none",
+        "phase": 17
       }
     },
     {
       "seed": "guest",
       "traits": {
         "body": "Pink",
-        "build": "tank",
-        "antenna": "mast",
+        "build": "walker",
+        "head": "cone",
+        "eyes": "visor",
+        "eyeColor": "aqua",
+        "mouth": "grin",
+        "antenna": "none",
         "ears": "fin",
-        "chest": "core",
-        "phase": 28
+        "chest": "lights",
+        "phase": 9
       }
     },
     {
       "seed": "user@example.com",
       "traits": {
         "body": "Cream",
-        "build": "walker",
-        "antenna": "twin",
-        "ears": "none",
+        "build": "ball",
+        "head": "taper",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "grin",
+        "antenna": "dome",
+        "ears": "fin",
         "chest": "core",
-        "phase": 22
+        "phase": 39
       }
     },
     {
       "seed": "team-alpha",
       "traits": {
         "body": "Dark gray",
-        "build": "ball",
-        "antenna": "mast",
-        "ears": "bolt",
+        "build": "walker",
+        "head": "box",
+        "eyes": "wide",
+        "eyeColor": "sand",
+        "mouth": "zigzag",
+        "antenna": "bar",
+        "ears": "plug",
         "chest": "grille",
         "phase": 14
       }
@@ -357,43 +485,59 @@
       "traits": {
         "body": "Lime",
         "build": "tank",
-        "antenna": "twin",
-        "ears": "fin",
-        "chest": "core",
-        "phase": 17
+        "head": "cone",
+        "eyes": "dot",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "none",
+        "ears": "floating",
+        "chest": "stripe",
+        "phase": 6
       }
     },
     {
       "seed": "agent-1",
       "traits": {
         "body": "Pink",
-        "build": "walker",
-        "antenna": "twin",
+        "build": "tank",
+        "head": "cone",
+        "eyes": "slant",
+        "eyeColor": "green",
+        "mouth": "none",
+        "antenna": "dome",
         "ears": "fin",
-        "chest": "lights",
-        "phase": 31
+        "chest": "core",
+        "phase": 16
       }
     },
     {
       "seed": "agent-2",
       "traits": {
         "body": "Lime",
-        "build": "tank",
+        "build": "float",
+        "head": "box",
+        "eyes": "visor",
+        "eyeColor": "aqua",
+        "mouth": "none",
         "antenna": "dome",
-        "ears": "bolt",
+        "ears": "plug",
         "chest": "core",
-        "phase": 36
+        "phase": 23
       }
     },
     {
       "seed": "agent-3",
       "traits": {
         "body": "Red",
-        "build": "ball",
-        "antenna": "twin",
-        "ears": "fin",
-        "chest": "lights",
-        "phase": 15
+        "build": "tank",
+        "head": "round",
+        "eyes": "wide",
+        "eyeColor": "green",
+        "mouth": "zigzag",
+        "antenna": "bulb",
+        "ears": "none",
+        "chest": "tuxedo",
+        "phase": 3
       }
     },
     {
@@ -401,32 +545,44 @@
       "traits": {
         "body": "Pink",
         "build": "ball",
-        "antenna": "twin",
+        "head": "box",
+        "eyes": "dot",
+        "eyeColor": "aqua",
+        "mouth": "none",
+        "antenna": "bar",
         "ears": "bolt",
-        "chest": "core",
-        "phase": 34
+        "chest": "tuxedo",
+        "phase": 28
       }
     },
     {
       "seed": "/home/dev/work/monorepo/packages/ui",
       "traits": {
         "body": "Dark gray",
-        "build": "walker",
-        "antenna": "mast",
-        "ears": "fin",
-        "chest": "grille",
-        "phase": 24
+        "build": "tank",
+        "head": "cone",
+        "eyes": "wide",
+        "eyeColor": "sand",
+        "mouth": "grin",
+        "antenna": "twin",
+        "ears": "bolt",
+        "chest": "lights",
+        "phase": 29
       }
     },
     {
       "seed": "https://github.com/acme/widgets",
       "traits": {
         "body": "Blue",
-        "build": "ball",
-        "antenna": "dome",
-        "ears": "bolt",
+        "build": "float",
+        "head": "box",
+        "eyes": "dot",
+        "eyeColor": "sand",
+        "mouth": "none",
+        "antenna": "bar",
+        "ears": "fin",
         "chest": "grille",
-        "phase": 34
+        "phase": 36
       }
     },
     {
@@ -434,54 +590,74 @@
       "traits": {
         "body": "Red",
         "build": "tank",
-        "antenna": "mast",
-        "ears": "fin",
-        "chest": "grille",
-        "phase": 25
+        "head": "round",
+        "eyes": "slant",
+        "eyeColor": "sand",
+        "mouth": "grin",
+        "antenna": "none",
+        "ears": "plug",
+        "chest": "tuxedo",
+        "phase": 24
       }
     },
     {
       "seed": "",
       "traits": {
         "body": "Red",
-        "build": "ball",
-        "antenna": "twin",
-        "ears": "none",
-        "chest": "grille",
-        "phase": 2
+        "build": "tank",
+        "head": "taper",
+        "eyes": "dot",
+        "eyeColor": "sand",
+        "mouth": "line",
+        "antenna": "bar",
+        "ears": "bolt",
+        "chest": "tuxedo",
+        "phase": 22
       }
     },
     {
       "seed": "0",
       "traits": {
         "body": "Cream",
-        "build": "tank",
-        "antenna": "dome",
+        "build": "float",
+        "head": "box",
+        "eyes": "visor",
+        "eyeColor": "sand",
+        "mouth": "grin",
+        "antenna": "bulb",
         "ears": "bolt",
-        "chest": "grille",
-        "phase": 23
+        "chest": "core",
+        "phase": 9
       }
     },
     {
       "seed": "🤖",
       "traits": {
         "body": "Blue",
-        "build": "tank",
-        "antenna": "twin",
-        "ears": "none",
-        "chest": "core",
-        "phase": 39
+        "build": "ball",
+        "head": "cone",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "none",
+        "antenna": "dome",
+        "ears": "fin",
+        "chest": "grille",
+        "phase": 33
       }
     },
     {
       "seed": "ロボット",
       "traits": {
         "body": "Blue",
-        "build": "ball",
-        "antenna": "mast",
-        "ears": "none",
-        "chest": "grille",
-        "phase": 5
+        "build": "walker",
+        "head": "taper",
+        "eyes": "wide",
+        "eyeColor": "sand",
+        "mouth": "line",
+        "antenna": "horns",
+        "ears": "bolt",
+        "chest": "core",
+        "phase": 18
       }
     },
     {
@@ -489,9 +665,13 @@
       "traits": {
         "body": "Blue",
         "build": "ball",
-        "antenna": "twin",
-        "ears": "none",
-        "chest": "grille",
+        "head": "taper",
+        "eyes": "wide",
+        "eyeColor": "sand",
+        "mouth": "grin",
+        "antenna": "bar",
+        "ears": "fin",
+        "chest": "core",
         "phase": 28
       }
     },
@@ -499,22 +679,30 @@
       "seed": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
       "traits": {
         "body": "Lime",
-        "build": "tank",
-        "antenna": "dome",
-        "ears": "bolt",
+        "build": "float",
+        "head": "round",
+        "eyes": "wide",
+        "eyeColor": "green",
+        "mouth": "zigzag",
+        "antenna": "bulb",
+        "ears": "none",
         "chest": "lights",
-        "phase": 18
+        "phase": 22
       }
     },
     {
       "seed": "null",
       "traits": {
         "body": "Cream",
-        "build": "walker",
-        "antenna": "twin",
-        "ears": "bolt",
-        "chest": "core",
-        "phase": 32
+        "build": "ball",
+        "head": "box",
+        "eyes": "wide",
+        "eyeColor": "aqua",
+        "mouth": "none",
+        "antenna": "mast",
+        "ears": "none",
+        "chest": "stripe",
+        "phase": 12
       }
     },
     {
@@ -522,21 +710,29 @@
       "traits": {
         "body": "Dark gray",
         "build": "tank",
-        "antenna": "twin",
-        "ears": "bolt",
-        "chest": "lights",
-        "phase": 7
+        "head": "box",
+        "eyes": "slant",
+        "eyeColor": "green",
+        "mouth": "line",
+        "antenna": "none",
+        "ears": "plug",
+        "chest": "zigzag",
+        "phase": 4
       }
     },
     {
       "seed": "constructor",
       "traits": {
         "body": "Cream",
-        "build": "walker",
-        "antenna": "twin",
-        "ears": "fin",
-        "chest": "core",
-        "phase": 19
+        "build": "tank",
+        "head": "cone",
+        "eyes": "slant",
+        "eyeColor": "aqua",
+        "mouth": "zigzag",
+        "antenna": "mast",
+        "ears": "none",
+        "chest": "lights",
+        "phase": 24
       }
     },
     {
@@ -544,1056 +740,2842 @@
       "traits": {
         "body": "Cream",
         "build": "walker",
+        "head": "taper",
+        "eyes": "dot",
+        "eyeColor": "sand",
+        "mouth": "line",
         "antenna": "mast",
-        "ears": "none",
-        "chest": "grille",
-        "phase": 6
+        "ears": "fin",
+        "chest": "stripe",
+        "phase": 23
       }
     }
   ],
   "builds": [
     {
-      "name": "Orange walker mast bolt lights",
-      "frames": {
-        "active": "17ea32381c248821",
-        "needs": "777315a6fbe8257b",
-        "waiting": "cecbf816577060f5",
-        "front": "0120d0a7dc150685",
-        "back": "d6b70e556885857a",
-        "left": "66952079a49beb96",
-        "right": "0e0891883fa90e44"
-      }
-    },
-    {
-      "name": "Orange walker mast bolt core",
-      "frames": {
-        "active": "b75e4a799eb4a979",
-        "needs": "c89f9aaa94eba642",
-        "waiting": "a00d66cdf7614226",
-        "front": "b7f4f8b239dc5bb6",
-        "back": "d6b70e556885857a",
-        "left": "66952079a49beb96",
-        "right": "0e0891883fa90e44"
-      }
-    },
-    {
-      "name": "Orange walker mast bolt grille",
-      "frames": {
-        "active": "b2fea5d316db202d",
-        "needs": "ee2a2b3b5a7b5dda",
-        "waiting": "2e3ad1da4b5546a2",
-        "front": "d85ba7fbb5503396",
-        "back": "d6b70e556885857a",
-        "left": "66952079a49beb96",
-        "right": "0e0891883fa90e44"
-      }
-    },
-    {
-      "name": "Orange walker mast fin lights",
-      "frames": {
-        "active": "98035130822e6cec",
-        "needs": "a045a26982957d1d",
-        "waiting": "0b474a8b6a359bf0",
-        "front": "46fc5ecada0cb96a",
-        "back": "4848286e81ee059b",
-        "left": "b7b0f0b26d7ae6bf",
-        "right": "d0ec11aa26e2fbc1"
-      }
-    },
-    {
-      "name": "Orange walker mast fin core",
-      "frames": {
-        "active": "d4d547d8b12b86e4",
-        "needs": "c1fa97b5cdca171c",
-        "waiting": "1393c880cafc4706",
-        "front": "fed1d03d58b12425",
-        "back": "4848286e81ee059b",
-        "left": "b7b0f0b26d7ae6bf",
-        "right": "d0ec11aa26e2fbc1"
-      }
-    },
-    {
-      "name": "Orange walker mast fin grille",
-      "frames": {
-        "active": "91013eecd2b9629b",
-        "needs": "350283eb8e9ee74e",
-        "waiting": "669acb92cb08eb14",
-        "front": "3b5dd85fbfe33de1",
-        "back": "4848286e81ee059b",
-        "left": "b7b0f0b26d7ae6bf",
-        "right": "d0ec11aa26e2fbc1"
-      }
-    },
-    {
-      "name": "Orange walker mast none lights",
-      "frames": {
-        "active": "d7adb5f5131579e1",
-        "needs": "8568226628abe524",
-        "waiting": "ec914432886e8598",
-        "front": "e1502dd3f38a5829",
-        "back": "508e42399faa0ae6",
-        "left": "fed6b8410cd7f147",
-        "right": "e4532a2ae3ee9897"
-      }
-    },
-    {
-      "name": "Orange walker mast none core",
-      "frames": {
-        "active": "eba2a6b4423327cb",
-        "needs": "dd3458d9a71d5adc",
-        "waiting": "78574ab07bb599d2",
-        "front": "397d3ba86a9b085a",
-        "back": "508e42399faa0ae6",
-        "left": "fed6b8410cd7f147",
-        "right": "e4532a2ae3ee9897"
-      }
-    },
-    {
-      "name": "Orange walker mast none grille",
-      "frames": {
-        "active": "47ac485f151376ae",
-        "needs": "ef47e11ff53fb8cc",
-        "waiting": "5a881df457f6e7e9",
-        "front": "dfa8c6846c5b072b",
-        "back": "508e42399faa0ae6",
-        "left": "fed6b8410cd7f147",
-        "right": "e4532a2ae3ee9897"
-      }
-    },
-    {
-      "name": "Orange walker twin bolt lights",
-      "frames": {
-        "active": "b9dba3d21245a8b9",
-        "needs": "aed19f3376da4ba7",
-        "waiting": "f80a2681abb65988",
-        "front": "fc51d331b5d41bc8",
-        "back": "b43fd67378f29313",
-        "left": "ef853b5a73bd9680",
-        "right": "77453a743b9e7b69"
-      }
-    },
-    {
-      "name": "Orange walker twin bolt core",
-      "frames": {
-        "active": "7778e5fa90344eae",
-        "needs": "624f9da11e00c148",
-        "waiting": "39145d23c5534377",
-        "front": "f0b2ce4ab9e12a16",
-        "back": "b43fd67378f29313",
-        "left": "ef853b5a73bd9680",
-        "right": "77453a743b9e7b69"
-      }
-    },
-    {
-      "name": "Orange walker twin bolt grille",
-      "frames": {
-        "active": "8cb529b8497ad739",
-        "needs": "4d3060a5f8820aa4",
-        "waiting": "e4b3d6600f204aca",
-        "front": "1295c8410827d7b5",
-        "back": "b43fd67378f29313",
-        "left": "ef853b5a73bd9680",
-        "right": "77453a743b9e7b69"
-      }
-    },
-    {
-      "name": "Orange walker twin fin lights",
-      "frames": {
-        "active": "f0550143a315de30",
-        "needs": "3ee9fd76e646dad7",
-        "waiting": "19505b6e153822f5",
-        "front": "834eb480c882389f",
-        "back": "93841665cb4d5beb",
-        "left": "3d64c07c1348662b",
-        "right": "118003e58fefdcd6"
-      }
-    },
-    {
-      "name": "Orange walker twin fin core",
-      "frames": {
-        "active": "f090595f05df8f3b",
-        "needs": "e0b749198d69037f",
-        "waiting": "683dc129aec5ecb8",
-        "front": "204530b7a02f1e64",
-        "back": "93841665cb4d5beb",
-        "left": "3d64c07c1348662b",
-        "right": "118003e58fefdcd6"
-      }
-    },
-    {
-      "name": "Orange walker twin fin grille",
-      "frames": {
-        "active": "d2287467221dc03d",
-        "needs": "8ac6e03f2e9bec28",
-        "waiting": "f0d9e068ab8cf793",
-        "front": "307764c0ca1f3bdb",
-        "back": "93841665cb4d5beb",
-        "left": "3d64c07c1348662b",
-        "right": "118003e58fefdcd6"
-      }
-    },
-    {
-      "name": "Orange walker twin none lights",
-      "frames": {
-        "active": "7635ef35572afa8b",
-        "needs": "2b05bac499ff1319",
-        "waiting": "db913e74485ed533",
-        "front": "713b1dfe54e5af65",
-        "back": "23ba29cf16048923",
-        "left": "b47915370a7ff3a3",
-        "right": "a593baddd117ad28"
-      }
-    },
-    {
-      "name": "Orange walker twin none core",
-      "frames": {
-        "active": "08e8afb993659336",
-        "needs": "338c1000f0377404",
-        "waiting": "3fc6f0e87cf42756",
-        "front": "0f435a98eac75cc8",
-        "back": "23ba29cf16048923",
-        "left": "b47915370a7ff3a3",
-        "right": "a593baddd117ad28"
-      }
-    },
-    {
-      "name": "Orange walker twin none grille",
-      "frames": {
-        "active": "97373b3b88b734af",
-        "needs": "fd0c3b8fcd4f907c",
-        "waiting": "9fbf00dca5a739b2",
-        "front": "ebc86941fc33f072",
-        "back": "23ba29cf16048923",
-        "left": "b47915370a7ff3a3",
-        "right": "a593baddd117ad28"
-      }
-    },
-    {
-      "name": "Orange walker dome bolt lights",
-      "frames": {
-        "active": "c385ceaab05581d2",
-        "needs": "461cc14a96d6b316",
-        "waiting": "d58340e44b0253a4",
-        "front": "2929546640cae9c8",
-        "back": "ab0f17bfb556e283",
-        "left": "54c44d4328a86048",
-        "right": "37669d5bba368dc1"
-      }
-    },
-    {
-      "name": "Orange walker dome bolt core",
-      "frames": {
-        "active": "b58c10ea726b2f55",
-        "needs": "d246a469750ed3b1",
-        "waiting": "c18cea2973da67b3",
-        "front": "d6a666b24fd6215d",
-        "back": "ab0f17bfb556e283",
-        "left": "54c44d4328a86048",
-        "right": "37669d5bba368dc1"
-      }
-    },
-    {
-      "name": "Orange walker dome bolt grille",
-      "frames": {
-        "active": "9816a93c690c913b",
-        "needs": "33e327f42533e4d4",
-        "waiting": "171f91c0114b8474",
-        "front": "634b3e9b0cc38f17",
-        "back": "ab0f17bfb556e283",
-        "left": "54c44d4328a86048",
-        "right": "37669d5bba368dc1"
-      }
-    },
-    {
-      "name": "Orange walker dome fin lights",
-      "frames": {
-        "active": "d2e15225df2bee3d",
-        "needs": "550b1ebd48244200",
-        "waiting": "24e8955faab415e9",
-        "front": "946507420557c722",
-        "back": "eeb45692130f4684",
-        "left": "ccbf681744b5607d",
-        "right": "4b5925a7ed3730cb"
-      }
-    },
-    {
-      "name": "Orange walker dome fin core",
-      "frames": {
-        "active": "fe6f7d223f81f3ed",
-        "needs": "15a99b76412e97e4",
-        "waiting": "386d448bd1fc2362",
-        "front": "aa5de861853a4d02",
-        "back": "eeb45692130f4684",
-        "left": "ccbf681744b5607d",
-        "right": "4b5925a7ed3730cb"
-      }
-    },
-    {
-      "name": "Orange walker dome fin grille",
-      "frames": {
-        "active": "0e4801f9f974ad4c",
-        "needs": "8c6d0a9f4cfd0fd1",
-        "waiting": "1ceea6a3af81a898",
-        "front": "f2713498b09a70a0",
-        "back": "eeb45692130f4684",
-        "left": "ccbf681744b5607d",
-        "right": "4b5925a7ed3730cb"
-      }
-    },
-    {
-      "name": "Orange walker dome none lights",
-      "frames": {
-        "active": "c11215398e037ef1",
-        "needs": "2c460fc8f5c2074a",
-        "waiting": "753fad21ccd416de",
-        "front": "7e054e9ba4ad0096",
-        "back": "b0830d9c08e3ffd0",
-        "left": "7241783f462d0f1d",
-        "right": "8a569f7934a9e23e"
-      }
-    },
-    {
-      "name": "Orange walker dome none core",
-      "frames": {
-        "active": "359fe5e4b9e2460e",
-        "needs": "218138bf3e7d3de0",
-        "waiting": "ba359f0774dac927",
-        "front": "16700c39c2734745",
-        "back": "b0830d9c08e3ffd0",
-        "left": "7241783f462d0f1d",
-        "right": "8a569f7934a9e23e"
-      }
-    },
-    {
-      "name": "Orange walker dome none grille",
-      "frames": {
-        "active": "96ac9fb62284fc91",
-        "needs": "919d63eaca6ab112",
-        "waiting": "c92766a5c4bccff2",
-        "front": "4fe88e512cf17be9",
-        "back": "b0830d9c08e3ffd0",
-        "left": "7241783f462d0f1d",
-        "right": "8a569f7934a9e23e"
-      }
-    },
-    {
-      "name": "Orange tank mast bolt lights",
-      "frames": {
-        "active": "3f966a5cacc9356b",
-        "needs": "59da379b01582a25",
-        "waiting": "a6041d7743e91686",
-        "front": "e3aa083f0aad0233",
-        "back": "7aeca7b6c47ae2d8",
-        "left": "e189dba241ba72e9",
-        "right": "a3f888b8e6044417"
-      }
-    },
-    {
-      "name": "Orange tank mast bolt core",
-      "frames": {
-        "active": "847f17c30cb94b9f",
-        "needs": "2de3bbf8631c7b1f",
-        "waiting": "761e806a4e2226b7",
-        "front": "052057da6a866f32",
-        "back": "7aeca7b6c47ae2d8",
-        "left": "e189dba241ba72e9",
-        "right": "a3f888b8e6044417"
-      }
-    },
-    {
-      "name": "Orange tank mast bolt grille",
-      "frames": {
-        "active": "789e604cc77e7ea6",
-        "needs": "02c2f1622e2e2479",
-        "waiting": "e296b0f09d7d485a",
-        "front": "33c8d4bda3e4e5a2",
-        "back": "7aeca7b6c47ae2d8",
-        "left": "e189dba241ba72e9",
-        "right": "a3f888b8e6044417"
-      }
-    },
-    {
-      "name": "Orange tank mast fin lights",
-      "frames": {
-        "active": "ed588075e004a792",
-        "needs": "b02760a2a40ae2ca",
-        "waiting": "a671c15fadc791be",
-        "front": "bdbe1bce04a90129",
-        "back": "10ea50be954234c4",
-        "left": "089ee04615ac0777",
-        "right": "bb0d72d0c651e11d"
-      }
-    },
-    {
-      "name": "Orange tank mast fin core",
-      "frames": {
-        "active": "4ae032cdb37a67bc",
-        "needs": "a491c4ceff4d3503",
-        "waiting": "fa8f019c41fe6fb1",
-        "front": "f704df4c8ba5cfc9",
-        "back": "10ea50be954234c4",
-        "left": "089ee04615ac0777",
-        "right": "bb0d72d0c651e11d"
-      }
-    },
-    {
-      "name": "Orange tank mast fin grille",
-      "frames": {
-        "active": "e8e793f15d25f5a9",
-        "needs": "4daa84b2d79b2a98",
-        "waiting": "f5f0c90235c4782e",
-        "front": "cd57e3721e58965f",
-        "back": "10ea50be954234c4",
-        "left": "089ee04615ac0777",
-        "right": "bb0d72d0c651e11d"
-      }
-    },
-    {
-      "name": "Orange tank mast none lights",
-      "frames": {
-        "active": "c936c383c9c2d530",
-        "needs": "57539dc913f9c350",
-        "waiting": "546c29d7c7287c49",
-        "front": "354adcfcc37da325",
-        "back": "641e54f55aaf9e6a",
-        "left": "4724e8539e453e4d",
-        "right": "6fd6495ccfee1c54"
-      }
-    },
-    {
-      "name": "Orange tank mast none core",
-      "frames": {
-        "active": "4075b79a7295a521",
-        "needs": "781307cb29f159d9",
-        "waiting": "e5c1d1cce1af3465",
-        "front": "d690d52e57513591",
-        "back": "641e54f55aaf9e6a",
-        "left": "4724e8539e453e4d",
-        "right": "6fd6495ccfee1c54"
-      }
-    },
-    {
-      "name": "Orange tank mast none grille",
-      "frames": {
-        "active": "6009e0de2c5f591b",
-        "needs": "a60f6d15efb31e51",
-        "waiting": "f4dd253f6b4495fe",
-        "front": "e800306aa34d8f81",
-        "back": "641e54f55aaf9e6a",
-        "left": "4724e8539e453e4d",
-        "right": "6fd6495ccfee1c54"
-      }
-    },
-    {
-      "name": "Orange tank twin bolt lights",
-      "frames": {
-        "active": "366cceec0f3f1553",
-        "needs": "eb64465187681778",
-        "waiting": "4127fd05d1908fc8",
-        "front": "da8728c511ddaf06",
-        "back": "8f53f38e720d1bc4",
-        "left": "f0a730c2f0c6c64e",
-        "right": "c619d02484a27bf0"
-      }
-    },
-    {
-      "name": "Orange tank twin bolt core",
-      "frames": {
-        "active": "724fd1ffe1b8c243",
-        "needs": "df1b7c1d6083808d",
-        "waiting": "c331e4aa90d2b4dc",
-        "front": "4381d875dd469980",
-        "back": "8f53f38e720d1bc4",
-        "left": "f0a730c2f0c6c64e",
-        "right": "c619d02484a27bf0"
-      }
-    },
-    {
-      "name": "Orange tank twin bolt grille",
-      "frames": {
-        "active": "e02b2896b5173ba7",
-        "needs": "6443a90edd9c9d67",
-        "waiting": "0669563fbf375090",
-        "front": "fe3784f9cdb63ba4",
-        "back": "8f53f38e720d1bc4",
-        "left": "f0a730c2f0c6c64e",
-        "right": "c619d02484a27bf0"
-      }
-    },
-    {
-      "name": "Orange tank twin fin lights",
-      "frames": {
-        "active": "a68714bce3e73c92",
-        "needs": "414046baea8ff4c6",
-        "waiting": "db309a1f7805c9bd",
-        "front": "bc229330610c441e",
-        "back": "bebf428654715f12",
-        "left": "f8ee925aa12bbb27",
-        "right": "d8344f0621fd04d1"
-      }
-    },
-    {
-      "name": "Orange tank twin fin core",
-      "frames": {
-        "active": "6ac731132d3be23b",
-        "needs": "fb5844b6a0373dc6",
-        "waiting": "3944c2a5c7a573f6",
-        "front": "985170ae3512b118",
-        "back": "bebf428654715f12",
-        "left": "f8ee925aa12bbb27",
-        "right": "d8344f0621fd04d1"
-      }
-    },
-    {
-      "name": "Orange tank twin fin grille",
-      "frames": {
-        "active": "b7f841e5feb80450",
-        "needs": "f99f570cdc658a1d",
-        "waiting": "a7ce1f1ca3057367",
-        "front": "26f8deb81dbcab35",
-        "back": "bebf428654715f12",
-        "left": "f8ee925aa12bbb27",
-        "right": "d8344f0621fd04d1"
-      }
-    },
-    {
-      "name": "Orange tank twin none lights",
-      "frames": {
-        "active": "91a344325f2afaa4",
-        "needs": "626cdc0e475f8dc6",
-        "waiting": "0f22d7c4a85eb21e",
-        "front": "cafd5dd2f0ce2376",
-        "back": "fecdb4b2db6852cf",
-        "left": "d185f3b7e8a0957f",
-        "right": "e76029591a3fcb0d"
-      }
-    },
-    {
-      "name": "Orange tank twin none core",
-      "frames": {
-        "active": "d99d8af021e5bce4",
-        "needs": "39b0baf347520ee2",
-        "waiting": "f026e0c51a228cc6",
-        "front": "cac1a42ced692e43",
-        "back": "fecdb4b2db6852cf",
-        "left": "d185f3b7e8a0957f",
-        "right": "e76029591a3fcb0d"
-      }
-    },
-    {
-      "name": "Orange tank twin none grille",
-      "frames": {
-        "active": "e139fcdfb2433f60",
-        "needs": "314676b4e8f1e91a",
-        "waiting": "63804bbcefad83ee",
-        "front": "54e352de14cf6a5b",
-        "back": "fecdb4b2db6852cf",
-        "left": "d185f3b7e8a0957f",
-        "right": "e76029591a3fcb0d"
-      }
-    },
-    {
-      "name": "Orange tank dome bolt lights",
-      "frames": {
-        "active": "854f866ef9933128",
-        "needs": "7b1587d5297fc706",
-        "waiting": "e6c5636e4ff7d3b5",
-        "front": "1d8e471384718feb",
-        "back": "e35cec51552ac983",
-        "left": "b90b7110eebbc858",
-        "right": "77a0efa05246aeb5"
-      }
-    },
-    {
-      "name": "Orange tank dome bolt core",
-      "frames": {
-        "active": "188e40ffd60c4ed1",
-        "needs": "7ffe0c07b7013af0",
-        "waiting": "9bcfa4f00f3c4d10",
-        "front": "f396d98d3eea7de3",
-        "back": "e35cec51552ac983",
-        "left": "b90b7110eebbc858",
-        "right": "77a0efa05246aeb5"
-      }
-    },
-    {
-      "name": "Orange tank dome bolt grille",
-      "frames": {
-        "active": "60d80ae5423371fe",
-        "needs": "ab0506ec56c2ad3e",
-        "waiting": "55361feb4583f77f",
-        "front": "6169cec468ebd10d",
-        "back": "e35cec51552ac983",
-        "left": "b90b7110eebbc858",
-        "right": "77a0efa05246aeb5"
-      }
-    },
-    {
-      "name": "Orange tank dome fin lights",
-      "frames": {
-        "active": "bda52676a69327ca",
-        "needs": "3ca54d75d6bba411",
-        "waiting": "11160983855d719c",
-        "front": "18f7c17244eaf453",
-        "back": "0b87d2954a4a16c5",
-        "left": "3fffd8ac5ad16655",
-        "right": "0a3d2cfa17b9760e"
-      }
-    },
-    {
-      "name": "Orange tank dome fin core",
-      "frames": {
-        "active": "c9a9576a1c01772d",
-        "needs": "7e02cb8e9a567e15",
-        "waiting": "66ead849334ab4cf",
-        "front": "5d74b240ce6c4b88",
-        "back": "0b87d2954a4a16c5",
-        "left": "3fffd8ac5ad16655",
-        "right": "0a3d2cfa17b9760e"
-      }
-    },
-    {
-      "name": "Orange tank dome fin grille",
-      "frames": {
-        "active": "c51ab036b7ca4a1e",
-        "needs": "4d4acdbb8ce79124",
-        "waiting": "6c626709710565ff",
-        "front": "3657feb3c6b3150c",
-        "back": "0b87d2954a4a16c5",
-        "left": "3fffd8ac5ad16655",
-        "right": "0a3d2cfa17b9760e"
-      }
-    },
-    {
-      "name": "Orange tank dome none lights",
-      "frames": {
-        "active": "7f9290997bcdf1f3",
-        "needs": "8be33bfd4f18be2c",
-        "waiting": "73ed57819975206f",
-        "front": "5ab2652d91a1569a",
-        "back": "18af8e856eaad0a9",
-        "left": "647ed000fe2fdae9",
-        "right": "7ea091e62fe9a5ad"
-      }
-    },
-    {
-      "name": "Orange tank dome none core",
-      "frames": {
-        "active": "e72945c9ffcd1468",
-        "needs": "82dad115ebeba184",
-        "waiting": "0b275e62a98b420b",
-        "front": "9ba0cc70e407f636",
-        "back": "18af8e856eaad0a9",
-        "left": "647ed000fe2fdae9",
-        "right": "7ea091e62fe9a5ad"
-      }
-    },
-    {
-      "name": "Orange tank dome none grille",
-      "frames": {
-        "active": "4394ea2058c8cd34",
-        "needs": "a779140a6ded441e",
-        "waiting": "c034d80dba11e2ca",
-        "front": "bdbd43b764e8e3d6",
-        "back": "18af8e856eaad0a9",
-        "left": "647ed000fe2fdae9",
-        "right": "7ea091e62fe9a5ad"
-      }
-    },
-    {
-      "name": "Orange ball mast bolt lights",
-      "frames": {
-        "active": "f2a84abc6b091d25",
-        "needs": "b95293714b5547eb",
-        "waiting": "fc2d3cfa907d23be",
-        "front": "8f31de3fcfdab736",
-        "back": "3399296a20040bb8",
-        "left": "9005e007af766166",
-        "right": "f0e2f8f957e83160"
-      }
-    },
-    {
-      "name": "Orange ball mast bolt core",
-      "frames": {
-        "active": "ae13c69db104548a",
-        "needs": "5a7eb0dff2bdfbd8",
-        "waiting": "7d0af33a28aca450",
-        "front": "200da252a06e7bb3",
-        "back": "532f7d22d51bd6f6",
-        "left": "2c553e71ce195a46",
-        "right": "96daca8d8acae5ea"
-      }
-    },
-    {
-      "name": "Orange ball mast bolt grille",
-      "frames": {
-        "active": "c4f3a22fcde30aa2",
-        "needs": "abb4b02f142880c7",
-        "waiting": "2cdb11cb20d73f81",
-        "front": "9463f64a72621f45",
-        "back": "07eb8f357a3f0e16",
-        "left": "e363594da4f12086",
-        "right": "35dc8eccf709b7cb"
-      }
-    },
-    {
-      "name": "Orange ball mast fin lights",
-      "frames": {
-        "active": "fe3d95132ee3e9d3",
-        "needs": "92f728edd9802b2c",
-        "waiting": "d0ff72a0035b3224",
-        "front": "770b72509cba8745",
-        "back": "5f61169ad67abd66",
-        "left": "f9ef8b2a5c1ceb85",
-        "right": "caa064d6586935ef"
-      }
-    },
-    {
-      "name": "Orange ball mast fin core",
-      "frames": {
-        "active": "bc29d5e0574c9fbf",
-        "needs": "a010e8948c106ec7",
-        "waiting": "8fdd945d32137fe8",
-        "front": "7e77d4cdad27b9a9",
-        "back": "103fbb736651072d",
-        "left": "7f43b5fe29998163",
-        "right": "8949124951af9fd0"
-      }
-    },
-    {
-      "name": "Orange ball mast fin grille",
-      "frames": {
-        "active": "4aafb705dfb9ba95",
-        "needs": "3cda4dd53f6a5725",
-        "waiting": "d0e9d9c4f215a086",
-        "front": "032fb6927da17357",
-        "back": "0927a6cc40cab97e",
-        "left": "c610573ddbdad762",
-        "right": "61a4cb1f4ba222b1"
-      }
-    },
-    {
-      "name": "Orange ball mast none lights",
-      "frames": {
-        "active": "7e6f71874cc0783e",
-        "needs": "a2b4398df520890d",
-        "waiting": "b71bc91bc699ec06",
-        "front": "062d4308fa2dc1d1",
-        "back": "4e60ece3b4cbcb0b",
-        "left": "c60407b5deb2a9ee",
-        "right": "8c5a985dfda9c632"
-      }
-    },
-    {
-      "name": "Orange ball mast none core",
-      "frames": {
-        "active": "607789bdbf4f942c",
-        "needs": "912bcbb967c9cb31",
-        "waiting": "f7061052eb9ab38b",
-        "front": "9209f42364c569d3",
-        "back": "9de8cd83e52bd3f1",
-        "left": "d7851a0052468ebe",
-        "right": "6cdf48e86ff49545"
-      }
-    },
-    {
-      "name": "Orange ball mast none grille",
-      "frames": {
-        "active": "3399a8a7a2536899",
-        "needs": "33e1be00702a9595",
-        "waiting": "b798d70b82dcf5ed",
-        "front": "0edeb15bc746691c",
-        "back": "fad8ce0481f8ca58",
-        "left": "d3be65fa5c4d0ef4",
-        "right": "ce3a6959f506cf46"
-      }
-    },
-    {
-      "name": "Orange ball twin bolt lights",
-      "frames": {
-        "active": "712b8dae3ff40ca6",
-        "needs": "e5ea6a9ae0c2f251",
-        "waiting": "736da4763eac3951",
-        "front": "796e7508073cfc75",
-        "back": "5a855394e672ec81",
-        "left": "42c7f8c6654df209",
-        "right": "23cdef496e00e2c8"
-      }
-    },
-    {
-      "name": "Orange ball twin bolt core",
-      "frames": {
-        "active": "95ef4ec93f9bf6e9",
-        "needs": "d295fbb31ab42094",
-        "waiting": "e6f1307c82856118",
-        "front": "6203130d8261746f",
-        "back": "8fbd40081dd18d32",
-        "left": "5edb6dde2b38f289",
-        "right": "22a12b87f3310c12"
-      }
-    },
-    {
-      "name": "Orange ball twin bolt grille",
-      "frames": {
-        "active": "9899cfa53d3e9e62",
-        "needs": "c0df3e21f25c5f47",
-        "waiting": "bb47bb0df476e311",
-        "front": "791d5a08a6865e21",
-        "back": "970ca54417e52f13",
-        "left": "97a18fb776c829bd",
-        "right": "0271911b4aa71d92"
-      }
-    },
-    {
-      "name": "Orange ball twin fin lights",
-      "frames": {
-        "active": "f143d8b1d14b4088",
-        "needs": "ec55cc5336b716f3",
-        "waiting": "47beab4effab524d",
-        "front": "c57e85bc41204d61",
-        "back": "4229bc8c3f1ff6a6",
-        "left": "f9da72cfa0a9d470",
-        "right": "19f4009fdb380f7f"
-      }
-    },
-    {
-      "name": "Orange ball twin fin core",
-      "frames": {
-        "active": "618f6364743966c5",
-        "needs": "7ab3f76603a75406",
-        "waiting": "372272bdc2cf9135",
-        "front": "207fca653390e3b8",
-        "back": "7c1a88b9b32b0ade",
-        "left": "85a067b8cc3d5573",
-        "right": "7be92b81c13e01be"
-      }
-    },
-    {
-      "name": "Orange ball twin fin grille",
-      "frames": {
-        "active": "4bfcf327a94d6dce",
-        "needs": "77eb8a4d22e894d4",
-        "waiting": "f3d48f5c033ce58d",
-        "front": "4514fdaba5fcfad8",
-        "back": "f24067b96a573042",
-        "left": "a2a985ce18e206f7",
-        "right": "e372d190fa0d8144"
-      }
-    },
-    {
-      "name": "Orange ball twin none lights",
-      "frames": {
-        "active": "7844df016f0bef36",
-        "needs": "aba79f6e3f92be4e",
-        "waiting": "edec3041ec7caa40",
-        "front": "8b4c95bfc2927d6e",
-        "back": "d8d3044db99c6a50",
-        "left": "bbb282e668111d4b",
-        "right": "a89e3d19e83238de"
-      }
-    },
-    {
-      "name": "Orange ball twin none core",
-      "frames": {
-        "active": "c64713a77dbc2ab3",
-        "needs": "2a8e502b9048dc20",
-        "waiting": "18aef400040722c6",
-        "front": "82af06105ecec1fc",
-        "back": "59a246e6f1fdc4f3",
-        "left": "af6022a2ecd8493a",
-        "right": "17b059c3e2dc8f12"
-      }
-    },
-    {
-      "name": "Orange ball twin none grille",
-      "frames": {
-        "active": "7bb01431f71ef776",
-        "needs": "ccdd89c1687361bc",
-        "waiting": "36b99cdb504895a1",
-        "front": "a6a4589dfc12f378",
-        "back": "c6654d07f207adea",
-        "left": "3d1863a712e3feb6",
-        "right": "b8a258db98dd60a0"
-      }
-    },
-    {
-      "name": "Orange ball dome bolt lights",
-      "frames": {
-        "active": "b90e9828a6d4dc87",
-        "needs": "4227f776d2956442",
-        "waiting": "5c999f54c7193596",
-        "front": "62e9c513f2381d4b",
-        "back": "2834517091382e29",
-        "left": "6fe6eb92a3c20626",
-        "right": "e3afc646a1c1235a"
-      }
-    },
-    {
-      "name": "Orange ball dome bolt core",
-      "frames": {
-        "active": "b0e44b5a4daa2e48",
-        "needs": "60c321c4911035c9",
-        "waiting": "1ce71cb665ce4e07",
-        "front": "136fe3723dab80ab",
-        "back": "50fc60ffa2c5b525",
-        "left": "5be11349d6ecfe1a",
-        "right": "e454d41ff9e624ce"
-      }
-    },
-    {
-      "name": "Orange ball dome bolt grille",
-      "frames": {
-        "active": "3c4db49834d6e084",
-        "needs": "3b885403a23bcfda",
-        "waiting": "1990efeb90309f0b",
-        "front": "be6fa930ab67436a",
-        "back": "78810356ab43ec4d",
-        "left": "e8a39dab99efdbcb",
-        "right": "99e497cd431adf03"
-      }
-    },
-    {
-      "name": "Orange ball dome fin lights",
-      "frames": {
-        "active": "549d083d094f86aa",
-        "needs": "25ed33e266fb4546",
-        "waiting": "67e4d5918b0f5a85",
-        "front": "5c7a3ec1e57a4e43",
-        "back": "9735952e02044236",
-        "left": "d8a36bbffb2a2c89",
-        "right": "e38126f60e9a109c"
-      }
-    },
-    {
-      "name": "Orange ball dome fin core",
-      "frames": {
-        "active": "e878e3b5f6541774",
-        "needs": "e9d2beb0d6041e02",
-        "waiting": "5461b1d4b5bd08ab",
-        "front": "34a8f397038fa565",
-        "back": "5237d6c8e824ffb8",
-        "left": "c485a3c3ad7c4e1f",
-        "right": "0a7ff3299c2d80db"
-      }
-    },
-    {
-      "name": "Orange ball dome fin grille",
-      "frames": {
-        "active": "0028553b74a6de8d",
-        "needs": "354e5e1c740b55cc",
-        "waiting": "d9efd01c293d9e83",
-        "front": "06ea2d501b02aaf2",
-        "back": "046615435f027956",
-        "left": "20d0e2fd514f4d0e",
-        "right": "0158f55564c81ed4"
-      }
-    },
-    {
-      "name": "Orange ball dome none lights",
-      "frames": {
-        "active": "eadefdf51b0f62dc",
-        "needs": "f55416500a77e324",
-        "waiting": "b6c89da95957d3a9",
-        "front": "46c768d11a5ae0e3",
-        "back": "4bdc0889fb1fcbaa",
-        "left": "c9e7b2c2ca849925",
-        "right": "12649e21742e6fe5"
-      }
-    },
-    {
-      "name": "Orange ball dome none core",
-      "frames": {
-        "active": "b3a750fce2bfaa30",
-        "needs": "04d4150989458b3f",
-        "waiting": "e342990350feea81",
-        "front": "6bf241179c8a5516",
-        "back": "4ff179022a6c186b",
-        "left": "94fc49a81b894180",
-        "right": "b664628ea880cdba"
-      }
-    },
-    {
-      "name": "Orange ball dome none grille",
-      "frames": {
-        "active": "82f3f35a141b0809",
-        "needs": "e802904e3de2e926",
-        "waiting": "a629bc4e9d83a6d3",
-        "front": "37ee771ada70050b",
-        "back": "b3c30910c1e5bfbb",
-        "left": "18f0abed805b9fe0",
-        "right": "5788dae17f088a46"
-      }
-    },
-    {
-      "name": "Pink walker mast bolt lights",
-      "frames": {
-        "active": "44119867f27ca17c",
-        "needs": "2d214d168277a026",
-        "waiting": "a8511bb23a09a515",
-        "front": "8205ae502a7016e5",
-        "back": "2650b1f61a13017a",
-        "left": "64731854393221db",
-        "right": "815ab5c3aea1d8e5"
-      }
-    },
-    {
-      "name": "Blue walker mast bolt lights",
-      "frames": {
-        "active": "d63466f81049d168",
-        "needs": "6734c95f9169d5ca",
-        "waiting": "bb5c8edac5d71d06",
-        "front": "6aea20e99883bd62",
-        "back": "efaf23eaa7054423",
-        "left": "a1afbefa9363c471",
-        "right": "c18534dc3bdcf84f"
-      }
-    },
-    {
-      "name": "Cream walker mast bolt lights",
-      "frames": {
-        "active": "6be5fb937ab6be49",
-        "needs": "f537f75bbbdd5028",
-        "waiting": "aa0f7ecfa37dd12e",
-        "front": "3e8bb75d63d63995",
-        "back": "7a51d9e11f16e1bb",
-        "left": "ca3ebb302da36409",
-        "right": "d4795dd726d9adf8"
-      }
-    },
-    {
-      "name": "Red walker mast bolt lights",
-      "frames": {
-        "active": "97080266dc4f4cea",
-        "needs": "7fc413a1107b36ac",
-        "waiting": "3c2b18e0d4c4960b",
-        "front": "7cb9247e44e8e764",
-        "back": "8acf82e2b4d9c7eb",
-        "left": "515ee6e6a68c87d8",
-        "right": "bf9525af2bbe7765"
-      }
-    },
-    {
-      "name": "Lime walker mast bolt lights",
-      "frames": {
-        "active": "d126f1fecb5e1021",
-        "needs": "d507930240a5f4d1",
-        "waiting": "1f055f173e03af76",
-        "front": "595b7e0f88aacc16",
-        "back": "2c737d42437add1c",
-        "left": "5f7e02e9bfc16aa0",
-        "right": "9c603744aa17073c"
-      }
-    },
-    {
-      "name": "Dark gray walker mast bolt lights",
-      "frames": {
-        "active": "30efff932690783e",
-        "needs": "543a25a3309dadbe",
-        "waiting": "6094339d8bd11cd4",
-        "front": "40bbcfaae4610422",
-        "back": "1a0f8700e9af51ac",
-        "left": "19b58b515335c526",
-        "right": "cfe90e76b2012756"
+      "name": "Orange walker",
+      "frames": {
+        "active": "3a54035d545c4c77",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker head=round",
+      "frames": {
+        "active": "f1240ebb71b45539",
+        "needs": "7ab4311c1d508066",
+        "waiting": "4e1e0c602c26214b",
+        "celebrate": "c60295e9010716ac",
+        "angry": "2c54e239c42d403d",
+        "confused": "d80144f1d6c8f8cf",
+        "thinking": "d80db3f2343f053b",
+        "surprised": "c357e0ff38173998",
+        "destroyed": "da80387213e36c64",
+        "front": "f8167658832524b4",
+        "back": "9d9273748ecd7122",
+        "left": "0f0bb192cbc8fcd7",
+        "right": "e6794b5b144c8aca"
+      }
+    },
+    {
+      "name": "Orange walker head=cone",
+      "frames": {
+        "active": "08b8d073084902fa",
+        "needs": "d9c1ee4017cb8120",
+        "waiting": "bfc004f56d59ecf1",
+        "celebrate": "7c0432051d8e8505",
+        "angry": "0e02f593700955a6",
+        "confused": "a509b27af14cfa1c",
+        "thinking": "e1d4d8e606fef383",
+        "surprised": "651ab09b4fda37e6",
+        "destroyed": "e466e0c2a25c36e8",
+        "front": "1034c5c15f2ad900",
+        "back": "e97722c31ee2392c",
+        "left": "97273507d9d34fdb",
+        "right": "b3d858e0d3d0a7f9"
+      }
+    },
+    {
+      "name": "Orange walker head=taper",
+      "frames": {
+        "active": "3a54035d545c4c77",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker eyes=dot",
+      "frames": {
+        "active": "3a54035d545c4c77",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker eyes=slant",
+      "frames": {
+        "active": "b6bb1998018239ba",
+        "needs": "caf2baf35ee2bc5e",
+        "waiting": "d5e80bc0a92f0c40",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "2c7a6cd1965cd6b9",
+        "confused": "9affe2f3d47f6a1f",
+        "thinking": "7c60de6f5f0cda98",
+        "surprised": "c309a20f631694ae",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "ac7d8e43fd518132",
+        "back": "6830d9e87c73bcd2",
+        "left": "8cef86bcd8b8f57d",
+        "right": "265718486bd9fe49"
+      }
+    },
+    {
+      "name": "Orange walker eyes=visor",
+      "frames": {
+        "active": "f9759878e0122e9f",
+        "needs": "68ae69f4246d8b42",
+        "waiting": "48ed2f470dc3a229",
+        "celebrate": "fba3cbe50fd220e0",
+        "angry": "80ac21135d099ceb",
+        "confused": "78743b95d59bc47a",
+        "thinking": "8fcde299e27a8b41",
+        "surprised": "92df4a6fbef57374",
+        "destroyed": "05bdc748b5bac78c",
+        "front": "a3b82756193e299c",
+        "back": "6830d9e87c73bcd2",
+        "left": "90503d1d79a5b0ae",
+        "right": "ba2d3f219411108a"
+      }
+    },
+    {
+      "name": "Orange walker eyeColor=aqua",
+      "frames": {
+        "active": "3f97fd0c378672f6",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "009aceea97e1bfe9",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "7cfc31af074193e2",
+        "thinking": "6b352eca684b993e",
+        "surprised": "41c85dbec1606d79",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "9b4f107c48069edf",
+        "back": "6830d9e87c73bcd2",
+        "left": "9e3fc9e1ec3afd85",
+        "right": "a10d9a24a03e890f"
+      }
+    },
+    {
+      "name": "Orange walker eyeColor=sand",
+      "frames": {
+        "active": "3a54035d545c4c77",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker mouth=zigzag",
+      "frames": {
+        "active": "55fb7fafe88b087c",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker mouth=grin",
+      "frames": {
+        "active": "473f0c3176e0318f",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker mouth=none",
+      "frames": {
+        "active": "70c525e4c6dcef9c",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker antenna=twin",
+      "frames": {
+        "active": "d1a4d38736e704eb",
+        "needs": "250ea5e042536097",
+        "waiting": "688325b2ec091766",
+        "celebrate": "e763ce88b6860254",
+        "angry": "3ed93cda4d496ce6",
+        "confused": "48a361daf00455ad",
+        "thinking": "4a650aecf3ef5bb8",
+        "surprised": "1adb85b593eb1bca",
+        "destroyed": "6cffe530f54a9fdf",
+        "front": "c9c876de363ead71",
+        "back": "670c04f5c80b348a",
+        "left": "dda7ea2c8bec07e8",
+        "right": "f4635c068bd208db"
+      }
+    },
+    {
+      "name": "Orange walker antenna=dome",
+      "frames": {
+        "active": "e984545290161ac8",
+        "needs": "e863bd8e4b2732a0",
+        "waiting": "6b256c4c6370285a",
+        "celebrate": "2a57b21ee2087651",
+        "angry": "386c987bb8c9d40f",
+        "confused": "b3f535cdee1d56ed",
+        "thinking": "f06b231b3a11b072",
+        "surprised": "90bef8796bf99a08",
+        "destroyed": "d6b79532e93d01eb",
+        "front": "bbd8561b58b07214",
+        "back": "e5c75aa030e6df8e",
+        "left": "338e3fb603e06244",
+        "right": "6d20652fa6538e5b"
+      }
+    },
+    {
+      "name": "Orange walker antenna=none",
+      "frames": {
+        "active": "6d09c603512bb6af",
+        "needs": "bf1e4389943af546",
+        "waiting": "f5e690e6e68a5a1c",
+        "celebrate": "d7a53aec37b1b8b2",
+        "angry": "03bd9ed1145da194",
+        "confused": "a7520de9e35001dc",
+        "thinking": "4a5b2373321e0a81",
+        "surprised": "fda2911a1d06e574",
+        "destroyed": "9524c47dc1686eea",
+        "front": "91c5f6c27d195bdc",
+        "back": "7d0ce4a6f8f7c6cf",
+        "left": "dd2b373da46d123a",
+        "right": "d5a2f8c5541bb2ac"
+      }
+    },
+    {
+      "name": "Orange walker antenna=bulb",
+      "frames": {
+        "active": "c1b63b3fdc1a24eb",
+        "needs": "144eb2d456212098",
+        "waiting": "1e2aad45fcd0736e",
+        "celebrate": "91a2ad74474044e5",
+        "angry": "8d42194bee41211e",
+        "confused": "87a07b47266ade41",
+        "thinking": "61c62b7f5e6b9fb5",
+        "surprised": "7ff337ec58f5bc21",
+        "destroyed": "cbd7957ca8678a7e",
+        "front": "cc10547a4a931c19",
+        "back": "6144a78688bd2716",
+        "left": "2271439d6efb57ec",
+        "right": "d5c7a98c40d1f9d0"
+      }
+    },
+    {
+      "name": "Orange walker antenna=horns",
+      "frames": {
+        "active": "645621699a46fb4c",
+        "needs": "38d6b43cfe1ea272",
+        "waiting": "e9d71825fa3fe343",
+        "celebrate": "a5175f2ce2b5de6a",
+        "angry": "324b22fa57454374",
+        "confused": "b9bc9ed4546c1a1b",
+        "thinking": "969ea4db4337b5ec",
+        "surprised": "f23dfbb235dc74e7",
+        "destroyed": "516c3cc570abd1c8",
+        "front": "a1265a8c999f44e5",
+        "back": "5da412e790489b8c",
+        "left": "bc3ba4ffcbe6370e",
+        "right": "b00d0c895dac5570"
+      }
+    },
+    {
+      "name": "Orange walker antenna=bar",
+      "frames": {
+        "active": "3a54035d545c4c77",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker ears=fin",
+      "frames": {
+        "active": "4a74174942469da1",
+        "needs": "5b535680145fbdba",
+        "waiting": "f6b6737a3733d2eb",
+        "celebrate": "10adfaf4fbe5a070",
+        "angry": "4be5676aaceb81cb",
+        "confused": "26947ffc3be1e09c",
+        "thinking": "5ffd7b7e8ae075d2",
+        "surprised": "92a41e9170b69a9f",
+        "destroyed": "af1a5b5232086833",
+        "front": "849a269739f0108d",
+        "back": "4cfe2e8e1a8b2cd6",
+        "left": "54081538b05a8c79",
+        "right": "8540d80c839be02c"
+      }
+    },
+    {
+      "name": "Orange walker ears=none",
+      "frames": {
+        "active": "17a9df531d144be0",
+        "needs": "06dc0bfb288cdbdd",
+        "waiting": "75833029949f7ca3",
+        "celebrate": "ad5a99c82194332e",
+        "angry": "081a50b33c16268a",
+        "confused": "673b485ef4b4298c",
+        "thinking": "f620031c3e655798",
+        "surprised": "5218a0c076db5276",
+        "destroyed": "74bad44115b7fdf9",
+        "front": "fbaae63875b4089a",
+        "back": "1c8a2ffd92cd6d96",
+        "left": "7cdd798633732924",
+        "right": "2793fc40fe960089"
+      }
+    },
+    {
+      "name": "Orange walker ears=plug",
+      "frames": {
+        "active": "99b26a1aa11767e4",
+        "needs": "c9ffe1d0c10a29d3",
+        "waiting": "6804bbd08e47f73a",
+        "celebrate": "f6df7c550c276cb6",
+        "angry": "c5b717d4f2df6335",
+        "confused": "4d11f960ac415cc5",
+        "thinking": "44e8cbf1a59093d2",
+        "surprised": "d60c3939d8bf99b3",
+        "destroyed": "bac1458c2e47581d",
+        "front": "71106105d92511e5",
+        "back": "acf13382f07ebfbb",
+        "left": "48c89e51aacd8956",
+        "right": "76317c9b501b3c87"
+      }
+    },
+    {
+      "name": "Orange walker ears=floating",
+      "frames": {
+        "active": "d1c07f3bfe0fc1f1",
+        "needs": "bb872801bd04d73a",
+        "waiting": "53c58fb15653dc8f",
+        "celebrate": "e5a38499db45c22e",
+        "angry": "3162d9e06fe69275",
+        "confused": "b1fd35e4650db6ff",
+        "thinking": "8287dae9c6112924",
+        "surprised": "40356129028b29d5",
+        "destroyed": "83ffcaff4c10d2df",
+        "front": "1477658241c3d3ca",
+        "back": "de5dbde9ef9b34f7",
+        "left": "fcdbbd5a488c0e43",
+        "right": "f6df40621d54cb25"
+      }
+    },
+    {
+      "name": "Orange walker chest=core",
+      "frames": {
+        "active": "c555ad848b3ec75b",
+        "needs": "2276d6c845b80583",
+        "waiting": "d787988ac2a3bc95",
+        "celebrate": "256917ba07f06116",
+        "angry": "2d257ee798e6ecb5",
+        "confused": "da600e1046485523",
+        "thinking": "0192413329900bb7",
+        "surprised": "1a03c742f122047b",
+        "destroyed": "9efabe51427661b4",
+        "front": "4a3a0e18273d31e8",
+        "back": "6830d9e87c73bcd2",
+        "left": "e676515e922bd9fb",
+        "right": "3fd81edb588b70ec"
+      }
+    },
+    {
+      "name": "Orange walker chest=grille",
+      "frames": {
+        "active": "1ab7e9c69aac7a02",
+        "needs": "2720663558ea7511",
+        "waiting": "5c9f0cee937af69e",
+        "celebrate": "b68082263a2fa198",
+        "angry": "240179f1c996bd4a",
+        "confused": "ec22266271fe77a4",
+        "thinking": "4be2df07077e233e",
+        "surprised": "c61206ed057abb9a",
+        "destroyed": "7e9cf8853c356632",
+        "front": "fde7bf44d17d5cfa",
+        "back": "6830d9e87c73bcd2",
+        "left": "e676515e922bd9fb",
+        "right": "3fd81edb588b70ec"
+      }
+    },
+    {
+      "name": "Orange walker chest=none",
+      "frames": {
+        "active": "49c2ee7c806b5c66",
+        "needs": "786bbd293490fa15",
+        "waiting": "bb8016c39434283a",
+        "celebrate": "81805d9101879a24",
+        "angry": "2815944c5ca5e9c1",
+        "confused": "ff364a58214b0f3f",
+        "thinking": "01693f77620b6bd2",
+        "surprised": "87f9d303d3ef568f",
+        "destroyed": "1f687a8b09d76410",
+        "front": "7fa21b22d1e2a381",
+        "back": "6830d9e87c73bcd2",
+        "left": "d4c56798ee15be5d",
+        "right": "e321f8c6a2d67c82"
+      }
+    },
+    {
+      "name": "Orange walker chest=stripe",
+      "frames": {
+        "active": "ef8ad0e8240f8ead",
+        "needs": "df911ae1e7e7e6e1",
+        "waiting": "2337f65c94529527",
+        "celebrate": "6a52e4189a05fe71",
+        "angry": "a82c6c0c02b9955d",
+        "confused": "49c3e17ffa6bf183",
+        "thinking": "74b8b68d8a32e893",
+        "surprised": "f58440ac32a289ed",
+        "destroyed": "7eec9fb814bb1cb3",
+        "front": "20e09af360285218",
+        "back": "ea2ece5adf7e2821",
+        "left": "22cbca42107f5e87",
+        "right": "344ad6d1f6723cb0"
+      }
+    },
+    {
+      "name": "Orange walker chest=zigzag",
+      "frames": {
+        "active": "bab74ba36cd1ab57",
+        "needs": "568c2932fab09190",
+        "waiting": "cd7837f6f05d557b",
+        "celebrate": "1345598e60d917c4",
+        "angry": "a7aacac37c686b70",
+        "confused": "301efa929b9688d2",
+        "thinking": "4fe2e9873a3ee84b",
+        "surprised": "bf76c7d3fc6daec4",
+        "destroyed": "678cde0da91b511d",
+        "front": "ca38b65d53ea35de",
+        "back": "ce7539f767ced590",
+        "left": "a46fc4f1174035b4",
+        "right": "4058562b39f4ddd2"
+      }
+    },
+    {
+      "name": "Orange walker chest=tuxedo",
+      "frames": {
+        "active": "3a54035d545c4c77",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange tank",
+      "frames": {
+        "active": "71afcc5f33921522",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange tank head=round",
+      "frames": {
+        "active": "e2baf2a4825e4c0b",
+        "needs": "2b550a08415b2ed0",
+        "waiting": "df62600f9a16ab2b",
+        "celebrate": "2f99593a9f372ddc",
+        "angry": "fcd7c1e15c090622",
+        "confused": "874194fff572e3d9",
+        "thinking": "6639758b527fe64a",
+        "surprised": "ad98cd36f065720d",
+        "destroyed": "8da9eddeb2ea21f4",
+        "front": "f37871ee44e8ad51",
+        "back": "f317eb93ec5c07cd",
+        "left": "33d3bd5e0cbc36d1",
+        "right": "44eafccbdc94cb83"
+      }
+    },
+    {
+      "name": "Orange tank head=cone",
+      "frames": {
+        "active": "5cdd67980ee33a2b",
+        "needs": "b44e43f6a61f4063",
+        "waiting": "c55955d4e16ce9ee",
+        "celebrate": "d694b3591b66846a",
+        "angry": "38f741cf34050f15",
+        "confused": "689789dc9b34d71f",
+        "thinking": "99acf4bb01965eee",
+        "surprised": "800f17df99256d78",
+        "destroyed": "1129f9cc60ead303",
+        "front": "d5cb5c675f6c9181",
+        "back": "df866d7163918a9a",
+        "left": "52a4323954ae0644",
+        "right": "b8d5dd9b23ef4963"
+      }
+    },
+    {
+      "name": "Orange tank head=taper",
+      "frames": {
+        "active": "71afcc5f33921522",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange tank eyes=dot",
+      "frames": {
+        "active": "71afcc5f33921522",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange tank eyes=slant",
+      "frames": {
+        "active": "9556cda4cd612f01",
+        "needs": "73becfbef7b50c1d",
+        "waiting": "3d1220dd83d9a267",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "7dc4eba724274119",
+        "confused": "64624aef4a58ed6b",
+        "thinking": "20c0334dc3f5b998",
+        "surprised": "f2714500bff547e5",
+        "destroyed": "7bde3865d918bed9",
+        "front": "97ff826ae10d664f",
+        "back": "a838489cfd0cce05",
+        "left": "4e7408c27f8d869a",
+        "right": "1c7e85a17a421e1c"
+      }
+    },
+    {
+      "name": "Orange tank eyes=visor",
+      "frames": {
+        "active": "a73251b127466245",
+        "needs": "2af58f458f8130db",
+        "waiting": "d1704b63762644e4",
+        "celebrate": "d1ab78b828ba81e7",
+        "angry": "5fafa34149fe7376",
+        "confused": "37fe98c905e2a768",
+        "thinking": "39a1bc464ae753b2",
+        "surprised": "b99d350c52176021",
+        "destroyed": "86f578cbe1149295",
+        "front": "63ccb5a1c691620d",
+        "back": "a838489cfd0cce05",
+        "left": "06ee5438f9d17b48",
+        "right": "13b299a4b389491e"
+      }
+    },
+    {
+      "name": "Orange tank eyeColor=aqua",
+      "frames": {
+        "active": "b14f799678b7ce48",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "2804435da83184e9",
+        "angry": "93a940eeac084b79",
+        "confused": "2bced5d9ff024a65",
+        "thinking": "6521d2d1cbd79051",
+        "surprised": "60218514be6a9fae",
+        "destroyed": "7bde3865d918bed9",
+        "front": "9bd87879261789c2",
+        "back": "a838489cfd0cce05",
+        "left": "7b0d35d10f0ab274",
+        "right": "faf2d9fbdb2c90cd"
+      }
+    },
+    {
+      "name": "Orange tank eyeColor=sand",
+      "frames": {
+        "active": "71afcc5f33921522",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange tank mouth=zigzag",
+      "frames": {
+        "active": "51ef732fa0f68d4a",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange tank mouth=grin",
+      "frames": {
+        "active": "595544b5bf76df70",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange tank mouth=none",
+      "frames": {
+        "active": "3d3a8e8c14a34fac",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange tank antenna=twin",
+      "frames": {
+        "active": "0881c821ed5303a0",
+        "needs": "1cc599f4875ea294",
+        "waiting": "9c8f9c791c2406a5",
+        "celebrate": "6a879b5a4593615f",
+        "angry": "9481181cc1ee1465",
+        "confused": "8755920b5451aaaf",
+        "thinking": "031e43582e6330a8",
+        "surprised": "b04301800cbef6f8",
+        "destroyed": "7ba4e0372d9e9686",
+        "front": "45b29f0e7af50960",
+        "back": "34a75ce5d7133bcd",
+        "left": "0c32e72224c41bae",
+        "right": "3be9698723b4f048"
+      }
+    },
+    {
+      "name": "Orange tank antenna=dome",
+      "frames": {
+        "active": "ae56670343e0bcd8",
+        "needs": "b1506745fd43732f",
+        "waiting": "b30991be51050c2f",
+        "celebrate": "523c4d157b37fd99",
+        "angry": "5df6f495e0fbaa27",
+        "confused": "1f580cf6b5946c52",
+        "thinking": "6f3a6da40ca7fa58",
+        "surprised": "dcdeb3df612f520a",
+        "destroyed": "b1319e87142e279e",
+        "front": "def99626f2cdebed",
+        "back": "1bf29b038a55452e",
+        "left": "9bdd0fdb080d8703",
+        "right": "79e57b85c7d84647"
+      }
+    },
+    {
+      "name": "Orange tank antenna=none",
+      "frames": {
+        "active": "6e7a4ea3fbef151e",
+        "needs": "ab3ebffbaae044b9",
+        "waiting": "464adb2d902aa516",
+        "celebrate": "21773b330e995305",
+        "angry": "b12a47d6cda611d6",
+        "confused": "0e303cf74b2cd3ef",
+        "thinking": "368954a30df27d52",
+        "surprised": "b332e67fb67a30df",
+        "destroyed": "d4cd4a99ed05b477",
+        "front": "8e58761ce85b7549",
+        "back": "f18eae0c96a5ff55",
+        "left": "33ee765b8765ed41",
+        "right": "14263c1a20d18064"
+      }
+    },
+    {
+      "name": "Orange tank antenna=bulb",
+      "frames": {
+        "active": "9ef7a3d07d2da089",
+        "needs": "0000be61b2a47a5d",
+        "waiting": "2517da7e3d2d04c1",
+        "celebrate": "cdac16a455549d7e",
+        "angry": "84372e524697d3e8",
+        "confused": "38dd34193c4cc17b",
+        "thinking": "6779be3be74983fc",
+        "surprised": "8534d595c1b88621",
+        "destroyed": "600ed3b8c608b4b4",
+        "front": "044ada704ef62edc",
+        "back": "356226a38b29de52",
+        "left": "883a082b06259c25",
+        "right": "7b7f1b00a9044859"
+      }
+    },
+    {
+      "name": "Orange tank antenna=horns",
+      "frames": {
+        "active": "1ca279413c50905a",
+        "needs": "6a8eadf97c5b5120",
+        "waiting": "75e29b25a4f2ade7",
+        "celebrate": "bfce7904c14c36b1",
+        "angry": "5e5ee6811bef5b3c",
+        "confused": "a1538de569b688c6",
+        "thinking": "7c00d60a2d79bc10",
+        "surprised": "39b502a1faf9bd4c",
+        "destroyed": "6cff3e69d5305502",
+        "front": "c9be43689350536c",
+        "back": "22539278bbd82404",
+        "left": "2667387ebdf227fe",
+        "right": "b45d78de5fcf76eb"
+      }
+    },
+    {
+      "name": "Orange tank antenna=bar",
+      "frames": {
+        "active": "71afcc5f33921522",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange tank ears=fin",
+      "frames": {
+        "active": "78f4d934d01109ea",
+        "needs": "4d64506976e6e8c3",
+        "waiting": "9d04253e736e6d88",
+        "celebrate": "a38de7f784c96613",
+        "angry": "74810eab42f62cb9",
+        "confused": "f2dfff94ed2dfb95",
+        "thinking": "1300599122d22820",
+        "surprised": "84fd7a5b2ca0ba42",
+        "destroyed": "7ac56be91e3a06b5",
+        "front": "b496726636c88b95",
+        "back": "0cb56cd4f48a4615",
+        "left": "c515fa945c2eddda",
+        "right": "5d819cc62757128c"
+      }
+    },
+    {
+      "name": "Orange tank ears=none",
+      "frames": {
+        "active": "02ad3bae69a1dbd3",
+        "needs": "c76636085521157e",
+        "waiting": "a54fcd4450509cfc",
+        "celebrate": "bc47afbbf255c5a1",
+        "angry": "e2f3d105e502ef3b",
+        "confused": "7dffd50ef4689114",
+        "thinking": "f20bbed083d702d9",
+        "surprised": "dce555689a53ad4f",
+        "destroyed": "fd4ee0eab66640a2",
+        "front": "9b7705d8a7628865",
+        "back": "949fe8a0295758ed",
+        "left": "48b9a28efc6761b5",
+        "right": "b85cb5d585873a41"
+      }
+    },
+    {
+      "name": "Orange tank ears=plug",
+      "frames": {
+        "active": "594010b1c2f1ca8d",
+        "needs": "0274db9982727d01",
+        "waiting": "3a97d5240c772e6b",
+        "celebrate": "b25368e79a8bc16e",
+        "angry": "f1afe82163e91f04",
+        "confused": "03769bd6423ac6a1",
+        "thinking": "88ee7f07a5e4fa31",
+        "surprised": "637f25d7171c6150",
+        "destroyed": "df6af13e9d946161",
+        "front": "f031dbed6e3502e8",
+        "back": "4dab0f00b228f864",
+        "left": "78950781ea314410",
+        "right": "d734385671d45533"
+      }
+    },
+    {
+      "name": "Orange tank ears=floating",
+      "frames": {
+        "active": "8af8a7253622ef11",
+        "needs": "1f23c2fa76caf0bb",
+        "waiting": "7cec48605fd3778b",
+        "celebrate": "0f58818fbab204b7",
+        "angry": "5b93790ec93a6af7",
+        "confused": "72d7d69a77ed097e",
+        "thinking": "19081e4a86e8cb3f",
+        "surprised": "ba37bfe8867e9dc3",
+        "destroyed": "101bb522c233e73a",
+        "front": "99345477e74cfd2e",
+        "back": "959566f79555c95c",
+        "left": "1021aeaa873a950d",
+        "right": "038d790d86937b64"
+      }
+    },
+    {
+      "name": "Orange tank chest=core",
+      "frames": {
+        "active": "ea91377d55d938c8",
+        "needs": "09649262e41b1c1e",
+        "waiting": "db19e7cc89251209",
+        "celebrate": "9032a6e003c06ee1",
+        "angry": "4cf21955f59fc686",
+        "confused": "a9993c589bb59ee2",
+        "thinking": "d175a7f254e22aaf",
+        "surprised": "46308ccf580ba6b6",
+        "destroyed": "55fa0e4df73886ef",
+        "front": "17e159a0aef1383f",
+        "back": "a838489cfd0cce05",
+        "left": "f685599395ea63ed",
+        "right": "bad060507780ad64"
+      }
+    },
+    {
+      "name": "Orange tank chest=grille",
+      "frames": {
+        "active": "47f8f2dfde068e3f",
+        "needs": "c5e28adf035724e0",
+        "waiting": "f8485108166c25ba",
+        "celebrate": "5954b8b1b53bc74f",
+        "angry": "af771bd570486c9f",
+        "confused": "22900fd0f8efb6f9",
+        "thinking": "1dcb33374f713e0b",
+        "surprised": "3ff2724181f929d0",
+        "destroyed": "0fd2afdcd0953f8f",
+        "front": "fb9d6ea90c33bc95",
+        "back": "a838489cfd0cce05",
+        "left": "f685599395ea63ed",
+        "right": "bad060507780ad64"
+      }
+    },
+    {
+      "name": "Orange tank chest=none",
+      "frames": {
+        "active": "1d8a7ef6dba8ab27",
+        "needs": "e85bc5199a9a68fe",
+        "waiting": "45f13e28e2575e7e",
+        "celebrate": "9f853acd613d1f1d",
+        "angry": "65fb5a22c7b49c1e",
+        "confused": "dfbb829391426268",
+        "thinking": "44c2bd442f06627d",
+        "surprised": "d6ccdf7b4ebf83ab",
+        "destroyed": "f4abd486e783539e",
+        "front": "df748c109736a1f2",
+        "back": "a838489cfd0cce05",
+        "left": "092e53ceac40645e",
+        "right": "8e4268c5fbc29cbe"
+      }
+    },
+    {
+      "name": "Orange tank chest=stripe",
+      "frames": {
+        "active": "f1731864a4a68a68",
+        "needs": "f20062cec885c65c",
+        "waiting": "2996655d0f18b8df",
+        "celebrate": "c841032993da138f",
+        "angry": "8a5bc4364162aa74",
+        "confused": "d8ed0211510458a0",
+        "thinking": "209c7b491e79a6f5",
+        "surprised": "45ce731202241ab1",
+        "destroyed": "468cc59d18057a9a",
+        "front": "de22b628f980234b",
+        "back": "fcd6c69b7d615905",
+        "left": "2551609266e3bd86",
+        "right": "8f71687543db46a8"
+      }
+    },
+    {
+      "name": "Orange tank chest=zigzag",
+      "frames": {
+        "active": "c29a4a4c89f9c5e6",
+        "needs": "bae1a5e01eb16eaf",
+        "waiting": "c7f9799c7e56e073",
+        "celebrate": "45282de60e5bbb1a",
+        "angry": "a0816c0e9eeb6e77",
+        "confused": "5d501e44326407ee",
+        "thinking": "eb464885e37a7b85",
+        "surprised": "15639c97bdc7d716",
+        "destroyed": "851d9b647b6e5c15",
+        "front": "acd8b5a03897ed6b",
+        "back": "1f2961be80139b55",
+        "left": "196b3204c58c672d",
+        "right": "44813893d140ca6a"
+      }
+    },
+    {
+      "name": "Orange tank chest=tuxedo",
+      "frames": {
+        "active": "71afcc5f33921522",
+        "needs": "44fc6174e33670ef",
+        "waiting": "6740139d80b69bb0",
+        "celebrate": "a4a5aa861fafc2e2",
+        "angry": "93a940eeac084b79",
+        "confused": "926cc29bd2d22ca0",
+        "thinking": "c830043ea5e64d5c",
+        "surprised": "80c48b7f9da4a6fd",
+        "destroyed": "7bde3865d918bed9",
+        "front": "92a1910b4d9dc553",
+        "back": "a838489cfd0cce05",
+        "left": "3c0b2a2884b170ed",
+        "right": "2bad105d8db776ff"
+      }
+    },
+    {
+      "name": "Orange ball",
+      "frames": {
+        "active": "ac2da8762bdb9e1f",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball head=round",
+      "frames": {
+        "active": "2dd9cae5b046a523",
+        "needs": "f360869fae15cb31",
+        "waiting": "133fd9717a0c37a2",
+        "celebrate": "285766095e8e5894",
+        "angry": "dc51071ab9f6b0d4",
+        "confused": "090f120ddda4d006",
+        "thinking": "2ad0d504e4a4a77a",
+        "surprised": "6863b03ce01bd5cf",
+        "destroyed": "79e57a6e0b394318",
+        "front": "42f080969e573592",
+        "back": "300f0e6551475644",
+        "left": "78c0ef7eb1fcc584",
+        "right": "32ce5fc79b48daaa"
+      }
+    },
+    {
+      "name": "Orange ball head=cone",
+      "frames": {
+        "active": "4b32efbf5b08883c",
+        "needs": "c321ad7f9e5bb5ee",
+        "waiting": "69b1a20eab81038e",
+        "celebrate": "5d4cafae88832a01",
+        "angry": "74e9ff19cc6f4320",
+        "confused": "1ff31cb90ef82400",
+        "thinking": "365b16f4411e7d6a",
+        "surprised": "d42e14caaa84457e",
+        "destroyed": "143402241f847783",
+        "front": "a2b714f4652d8f9a",
+        "back": "430de1c7d282eed7",
+        "left": "41c54130480f8f56",
+        "right": "908b98a0e8a13b4a"
+      }
+    },
+    {
+      "name": "Orange ball head=taper",
+      "frames": {
+        "active": "ac2da8762bdb9e1f",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball eyes=dot",
+      "frames": {
+        "active": "ac2da8762bdb9e1f",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball eyes=slant",
+      "frames": {
+        "active": "efb3a1f84f7ce1d4",
+        "needs": "773626cb111b8759",
+        "waiting": "50ea9c1c48ff0371",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "7106159ca4bfd85d",
+        "confused": "3fd3cb4b6c179528",
+        "thinking": "b05b3bc4d9b858f4",
+        "surprised": "628941ad91af6513",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "e0b47fc6d06481c9",
+        "back": "7df45ce1b737eb20",
+        "left": "88270d62ed52670a",
+        "right": "d2f56fb3d16078db"
+      }
+    },
+    {
+      "name": "Orange ball eyes=visor",
+      "frames": {
+        "active": "eba793771a40c428",
+        "needs": "ce5efcadeffad005",
+        "waiting": "8bc0518fedf677a7",
+        "celebrate": "491538c40bd6593c",
+        "angry": "a046a452663d2bcc",
+        "confused": "78ad2e6e55d4a393",
+        "thinking": "025030fc84b09f57",
+        "surprised": "e5dca8de434347f6",
+        "destroyed": "f90a8a9cdc5a7c5d",
+        "front": "ea693115cee65a3e",
+        "back": "7df45ce1b737eb20",
+        "left": "b6ddddf8ff851d1c",
+        "right": "532d0ebcd3d3d52e"
+      }
+    },
+    {
+      "name": "Orange ball eyeColor=aqua",
+      "frames": {
+        "active": "95743eb2cf8497ea",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "8d2805e4db4af88f",
+        "angry": "90513c2b2a072da9",
+        "confused": "53c828a07f79edb0",
+        "thinking": "bd1e0ed1ffc06184",
+        "surprised": "410121d6f34bceaa",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "f2c275b9c1dbe900",
+        "back": "7df45ce1b737eb20",
+        "left": "c507803b86e9f2ea",
+        "right": "09c3cc2eaf79e3de"
+      }
+    },
+    {
+      "name": "Orange ball eyeColor=sand",
+      "frames": {
+        "active": "ac2da8762bdb9e1f",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball mouth=zigzag",
+      "frames": {
+        "active": "89f9e9f7a1bfdb38",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball mouth=grin",
+      "frames": {
+        "active": "bbcfc59791eccd3c",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball mouth=none",
+      "frames": {
+        "active": "9fd1744638474df0",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball antenna=twin",
+      "frames": {
+        "active": "b18b7f0b030e45ad",
+        "needs": "b2af3ab229f784df",
+        "waiting": "c5c7cac3ab76c235",
+        "celebrate": "c3315e0c34dd61d6",
+        "angry": "7e7bb3f5e6dad0de",
+        "confused": "091ba781f842f63e",
+        "thinking": "64fe841654a7fc1d",
+        "surprised": "3cba658037e1430f",
+        "destroyed": "eb43a492d89a3d68",
+        "front": "294bdb0592984b3d",
+        "back": "e688d4d048658dca",
+        "left": "b0d68683b9116e25",
+        "right": "5a6e2409cc417a4e"
+      }
+    },
+    {
+      "name": "Orange ball antenna=dome",
+      "frames": {
+        "active": "8fdc3d256d22e179",
+        "needs": "cf90aac28317960a",
+        "waiting": "046d40f993d0265c",
+        "celebrate": "2dca6536eb286aeb",
+        "angry": "53aba6b50e85d355",
+        "confused": "1eb4edacd5ab34e3",
+        "thinking": "fa886ada8a70ce00",
+        "surprised": "77585fbc2ec516a4",
+        "destroyed": "e9c62fb949b8a973",
+        "front": "f12c6b437fbefb59",
+        "back": "cdb136957a84439e",
+        "left": "66a04ce5a41eb56e",
+        "right": "a9210a254a9320e8"
+      }
+    },
+    {
+      "name": "Orange ball antenna=none",
+      "frames": {
+        "active": "89ca8292fb863b47",
+        "needs": "43a250e547e0d435",
+        "waiting": "1f01b0b94cd3a715",
+        "celebrate": "658668a312f04e6f",
+        "angry": "0044ef37f49e639a",
+        "confused": "ba7188ca6c3128a1",
+        "thinking": "0e7a208c765bcd11",
+        "surprised": "cf6ce24904c97831",
+        "destroyed": "9f9bfa48f8338eee",
+        "front": "ab074bbc2e5c79aa",
+        "back": "ccae69f616d01900",
+        "left": "966f3c2bf39de9f4",
+        "right": "a0ad5bdfb83bb443"
+      }
+    },
+    {
+      "name": "Orange ball antenna=bulb",
+      "frames": {
+        "active": "7ac280836c5c5f6b",
+        "needs": "e0db0f373afde9f0",
+        "waiting": "b62ecbe93f78fe21",
+        "celebrate": "14c86eb985bd29a2",
+        "angry": "736cce661dbf8bf8",
+        "confused": "d8d7c10f8acc91f5",
+        "thinking": "10a73e1b2bbb833d",
+        "surprised": "526f147cb820245b",
+        "destroyed": "e5f331fa6f321ef3",
+        "front": "b1575aa6a51bdcd2",
+        "back": "b536f9b3151e8ec5",
+        "left": "48c00112a66d36e0",
+        "right": "af443b2a45d8e5e5"
+      }
+    },
+    {
+      "name": "Orange ball antenna=horns",
+      "frames": {
+        "active": "193975a7044f902a",
+        "needs": "c7aa238763a1d6d6",
+        "waiting": "956816a41201035c",
+        "celebrate": "4239182fc94b40de",
+        "angry": "235de8bf2df081b0",
+        "confused": "5eb1c8180dc78892",
+        "thinking": "62e6b1f7fe6ed437",
+        "surprised": "664fd0a319ab742e",
+        "destroyed": "689d0bb3b325ac32",
+        "front": "c2802d113e692b7e",
+        "back": "12030685bf04d0db",
+        "left": "fd25703568b52dec",
+        "right": "14746667995d9ad0"
+      }
+    },
+    {
+      "name": "Orange ball antenna=bar",
+      "frames": {
+        "active": "ac2da8762bdb9e1f",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball ears=fin",
+      "frames": {
+        "active": "67dccbd05f1dc1dd",
+        "needs": "df2ba8920c778cab",
+        "waiting": "e76058a46884e370",
+        "celebrate": "92e28efa34043a73",
+        "angry": "fc45097d303d1cb2",
+        "confused": "93b5807ffd203203",
+        "thinking": "dc0c561a5e5d9206",
+        "surprised": "f5170331ee2d7aa5",
+        "destroyed": "a72edf9973c0e3ba",
+        "front": "be27cc71d53a9add",
+        "back": "cb6e7e4ba651a2cc",
+        "left": "841eaed4670c4b45",
+        "right": "9df6807833be138b"
+      }
+    },
+    {
+      "name": "Orange ball ears=none",
+      "frames": {
+        "active": "065b64c4189e3cc7",
+        "needs": "99a0e209b65a7c03",
+        "waiting": "9ed59bcae1273191",
+        "celebrate": "e93a05e5c22d279e",
+        "angry": "44424fa24c7f1f64",
+        "confused": "0f34045e8fd8dc55",
+        "thinking": "85cd5468e22c6da7",
+        "surprised": "5acd575f7501dbbe",
+        "destroyed": "ad883a8d06d75c5d",
+        "front": "398c5fdd50a74e87",
+        "back": "ec1d7645af39d447",
+        "left": "46e2ef580f52afb6",
+        "right": "cdd9925e5865ab93"
+      }
+    },
+    {
+      "name": "Orange ball ears=plug",
+      "frames": {
+        "active": "3fddb45457a039a7",
+        "needs": "8950626e4c86a6e7",
+        "waiting": "af7cf4a751688346",
+        "celebrate": "88aabbdf835683a4",
+        "angry": "5261c93b3225a8c8",
+        "confused": "47c04e984bc38ba1",
+        "thinking": "a7e6ff4d3e32cd33",
+        "surprised": "8aa0c871c0994f5a",
+        "destroyed": "260efa7b5b1d84e0",
+        "front": "2ecdc6a64a2ea9c1",
+        "back": "5cf926ce6ba34185",
+        "left": "9ea7c83173db17a5",
+        "right": "7fc39bc6beb0fbde"
+      }
+    },
+    {
+      "name": "Orange ball ears=floating",
+      "frames": {
+        "active": "da2d1ba0340bc068",
+        "needs": "a9ea57db0878d1f4",
+        "waiting": "5efd40aede952a80",
+        "celebrate": "575c75ed41007006",
+        "angry": "c74b4d358f36c61d",
+        "confused": "c0a0414dfb92595d",
+        "thinking": "4ec938c4695c9f28",
+        "surprised": "b39bf73bf459abe1",
+        "destroyed": "b71380aa57e8d339",
+        "front": "34170a3d2cb3957e",
+        "back": "fea5161ab9d7b025",
+        "left": "1075b972ca0235c1",
+        "right": "3a7fabea9c2a13ce"
+      }
+    },
+    {
+      "name": "Orange ball chest=core",
+      "frames": {
+        "active": "492416e2ff7f17b1",
+        "needs": "74fe621f751fccc8",
+        "waiting": "3aef9fa044362588",
+        "celebrate": "e43c47be20738498",
+        "angry": "6b20c7d91f7772a3",
+        "confused": "4128f55c2332fe9f",
+        "thinking": "104156f15bb2d6fe",
+        "surprised": "cfaa2b40b471bc37",
+        "destroyed": "520d57fdf5edd5ac",
+        "front": "5637d9e6b97f4d36",
+        "back": "f356e98514c56b12",
+        "left": "fe068d8cdf061dbe",
+        "right": "fb2b16b12cfea3c6"
+      }
+    },
+    {
+      "name": "Orange ball chest=grille",
+      "frames": {
+        "active": "735472fc28622585",
+        "needs": "3b47195422b6f71b",
+        "waiting": "a396182f39c76dbd",
+        "celebrate": "0d9475aea75a1305",
+        "angry": "cb88b88f115ba5c1",
+        "confused": "238074a254cc2536",
+        "thinking": "5c75b4db2f9d7373",
+        "surprised": "7606491bacd661ee",
+        "destroyed": "b2a30e3fa86b4122",
+        "front": "c8e954dc34522dd0",
+        "back": "4b1ab3141cde6643",
+        "left": "347ab02f46337df4",
+        "right": "3d7dcc5e9bcdce05"
+      }
+    },
+    {
+      "name": "Orange ball chest=none",
+      "frames": {
+        "active": "626f24afda71507b",
+        "needs": "001b45dadf59f93c",
+        "waiting": "63316a1b44126856",
+        "celebrate": "abd9471f01734abf",
+        "angry": "e1226750f35d8fa5",
+        "confused": "bbe9a48b3cd69886",
+        "thinking": "d7d92029fbf16419",
+        "surprised": "b244241a029566f0",
+        "destroyed": "85084a47f613060c",
+        "front": "641e3cfd81366166",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange ball chest=stripe",
+      "frames": {
+        "active": "12f5a3f02d2b2bd5",
+        "needs": "57b3e40f45fb2efb",
+        "waiting": "af501e91a6bf5680",
+        "celebrate": "018788ab4fcc88a6",
+        "angry": "a1416148ffa7cd99",
+        "confused": "3ede72db1003d377",
+        "thinking": "fb9c4a16aaa0c02a",
+        "surprised": "a97ae379788ba47e",
+        "destroyed": "630c770737830e4d",
+        "front": "035f94533cf1d7bd",
+        "back": "b3b00c1a96e0cd40",
+        "left": "0068abf57f688b89",
+        "right": "58e6e6a835bf3687"
+      }
+    },
+    {
+      "name": "Orange ball chest=zigzag",
+      "frames": {
+        "active": "460dafc91cfca266",
+        "needs": "489907932f15217e",
+        "waiting": "b7ad55a5de3e5aa9",
+        "celebrate": "348dbbdc6df11ba5",
+        "angry": "163454dc06902a87",
+        "confused": "ebd401e6c0a25b81",
+        "thinking": "ce20dbb03c2950bb",
+        "surprised": "3fbbb6a9e74ce275",
+        "destroyed": "c23dc0f88884c6bc",
+        "front": "185590e89b54a9a4",
+        "back": "43f54c4fde3a8636",
+        "left": "3747fec596aa1407",
+        "right": "52f86242ac363f99"
+      }
+    },
+    {
+      "name": "Orange ball chest=tuxedo",
+      "frames": {
+        "active": "ac2da8762bdb9e1f",
+        "needs": "e405ea04dc8f2ff1",
+        "waiting": "465022d43b9f443e",
+        "celebrate": "e72afbcad2b0b48b",
+        "angry": "90513c2b2a072da9",
+        "confused": "8f4d51493037c47c",
+        "thinking": "25d8017a30f408a5",
+        "surprised": "ee17a647a1df1514",
+        "destroyed": "353f14cfed45f0ff",
+        "front": "cc50e77e5bb2463b",
+        "back": "7df45ce1b737eb20",
+        "left": "02b00956f8b4d840",
+        "right": "7cb626f2c1e16e2a"
+      }
+    },
+    {
+      "name": "Orange float",
+      "frames": {
+        "active": "983203603e091706",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange float head=round",
+      "frames": {
+        "active": "56a3cf4a2e96fc4b",
+        "needs": "c2c87f47fa93911e",
+        "waiting": "18b5b9bfdc04d75d",
+        "celebrate": "3f1dc7857f8375a3",
+        "angry": "b7831713caec8917",
+        "confused": "058ace3e4fc739fe",
+        "thinking": "410e8586c6c696dc",
+        "surprised": "71f65040bf80ffc4",
+        "destroyed": "f10f6f43ba9a1621",
+        "front": "73e28ea262f56b50",
+        "back": "82ee9fdeafd583c2",
+        "left": "8da1063ee8fc215b",
+        "right": "6a105e763bbde6bc"
+      }
+    },
+    {
+      "name": "Orange float head=cone",
+      "frames": {
+        "active": "68fa3e857db0dcff",
+        "needs": "3acfde4bdc05ccb1",
+        "waiting": "4f8870bc7f323752",
+        "celebrate": "25a72cfb8ff53ff6",
+        "angry": "b7e53031cf7d53f6",
+        "confused": "0d94b543ee64f85b",
+        "thinking": "333894044aa6ad99",
+        "surprised": "c629db2e8671984a",
+        "destroyed": "bc31b8a6aafd98c4",
+        "front": "0edf759e5701ee46",
+        "back": "2b63ce4cf4ee10dd",
+        "left": "9d2df3eab2c1dd60",
+        "right": "1485b7f776fcf20d"
+      }
+    },
+    {
+      "name": "Orange float head=taper",
+      "frames": {
+        "active": "983203603e091706",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange float eyes=dot",
+      "frames": {
+        "active": "983203603e091706",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange float eyes=slant",
+      "frames": {
+        "active": "7d92974dc484620f",
+        "needs": "73da04156b43817b",
+        "waiting": "39ccbbe944d56523",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ea90892f0ab0b9a8",
+        "confused": "ccb2fb645b8afda7",
+        "thinking": "cbdc983baa8f8184",
+        "surprised": "49b9e61dab320062",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "fb6d07d4ce579dbd",
+        "back": "a210fb93faba21a8",
+        "left": "f1dfb5cd650d00df",
+        "right": "e3ff689827fc614a"
+      }
+    },
+    {
+      "name": "Orange float eyes=visor",
+      "frames": {
+        "active": "b21d179f57b3f631",
+        "needs": "7a9ae5f95ea20b4b",
+        "waiting": "9ef0e0fec74e2c2b",
+        "celebrate": "c4fa9dc45e7ac59a",
+        "angry": "29e0c51b1d7819e1",
+        "confused": "b6712050624b4989",
+        "thinking": "2c5eaff400736015",
+        "surprised": "52c10e9970d19fcc",
+        "destroyed": "8c62803829789b3e",
+        "front": "19a6ecb8512e1dca",
+        "back": "a210fb93faba21a8",
+        "left": "de660c042fa11eca",
+        "right": "638810e573f716e0"
+      }
+    },
+    {
+      "name": "Orange float eyeColor=aqua",
+      "frames": {
+        "active": "49643fed2e64f977",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "e2d01102564c63c2",
+        "angry": "ce154bfb6064008c",
+        "confused": "0041cf6a3b071a71",
+        "thinking": "7e35ea5899377301",
+        "surprised": "16af619141539d03",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "3e421902ef76446c",
+        "back": "a210fb93faba21a8",
+        "left": "e4fd43da2d27897c",
+        "right": "a59db5b06a642c3e"
+      }
+    },
+    {
+      "name": "Orange float eyeColor=sand",
+      "frames": {
+        "active": "983203603e091706",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange float mouth=zigzag",
+      "frames": {
+        "active": "7bc4043138e543bf",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange float mouth=grin",
+      "frames": {
+        "active": "0c0dda8d237c3555",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange float mouth=none",
+      "frames": {
+        "active": "ef313211a084b7ae",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange float antenna=twin",
+      "frames": {
+        "active": "2c05adb9787a5b05",
+        "needs": "938abd3a8a84fff9",
+        "waiting": "df06b6f6f33cbe65",
+        "celebrate": "a6a2f28ebddbb6c5",
+        "angry": "e0fc6fc710b2989d",
+        "confused": "3b1e874b2968e6ff",
+        "thinking": "580514de195bb44f",
+        "surprised": "8c97c551d0e9f45c",
+        "destroyed": "8ff0a8108a4f4e63",
+        "front": "0f8da1928cc19084",
+        "back": "87785263b28e7e6e",
+        "left": "74677cc7a883e884",
+        "right": "14b18a5c2cbca8b5"
+      }
+    },
+    {
+      "name": "Orange float antenna=dome",
+      "frames": {
+        "active": "2df2b6bb278d59dd",
+        "needs": "9b9a0d4b2c1b83fd",
+        "waiting": "7b4aeecf6d91904f",
+        "celebrate": "d335015a1176e448",
+        "angry": "227fe3ed8ad63a0a",
+        "confused": "e42bafbcf68399ae",
+        "thinking": "8658836e1d0ab567",
+        "surprised": "a5b3d997e6ed3084",
+        "destroyed": "1f276698eb890a8e",
+        "front": "3fd6395e94b87c6f",
+        "back": "aad88a93fe35357d",
+        "left": "a5cf324eea1d8b4f",
+        "right": "d3b0af515ce6fc8b"
+      }
+    },
+    {
+      "name": "Orange float antenna=none",
+      "frames": {
+        "active": "1501c23dc98aafd9",
+        "needs": "ee675135e928ff5e",
+        "waiting": "409df186eb651487",
+        "celebrate": "55a4be051a7ceb6d",
+        "angry": "febfc0390fe678ae",
+        "confused": "f91bf1722f1b7b0b",
+        "thinking": "3bb9084844e4df07",
+        "surprised": "bf490ee9fde19a1c",
+        "destroyed": "1b5ebb97ad3bf28b",
+        "front": "f2cebf538cbc544e",
+        "back": "1f17617d453cc80b",
+        "left": "c9e5ba9ffeec0b26",
+        "right": "9074559646b00a7f"
+      }
+    },
+    {
+      "name": "Orange float antenna=bulb",
+      "frames": {
+        "active": "0e203365d23a5484",
+        "needs": "ef7bd17e90b0b0c7",
+        "waiting": "d88eed5ff416c067",
+        "celebrate": "3509191682c9a988",
+        "angry": "43c0957967dc3182",
+        "confused": "95d5ebd0780290ce",
+        "thinking": "3154728d86e2e309",
+        "surprised": "7863cc7dd41a6408",
+        "destroyed": "1fc8a786cdb2f54f",
+        "front": "197c93ebb4b6c245",
+        "back": "21e57cd9cd3bd40b",
+        "left": "a85d20d22e0099b3",
+        "right": "a4c191586cf175c4"
+      }
+    },
+    {
+      "name": "Orange float antenna=horns",
+      "frames": {
+        "active": "305da41bf8b3d73a",
+        "needs": "a8a6aea5e3085df9",
+        "waiting": "8b6b94e34fb5b43b",
+        "celebrate": "fb42e47a367c779f",
+        "angry": "326d2e5326cdf02d",
+        "confused": "0cb77efac2a4d8bb",
+        "thinking": "31373b9e5f10e2c4",
+        "surprised": "66c8390bcb0e2db8",
+        "destroyed": "2ba4fa5cd49466ef",
+        "front": "0740cae81dd766a0",
+        "back": "b936bb6b3fe0ceef",
+        "left": "affe6b0b7750a4cd",
+        "right": "f0c2e023cdc88e53"
+      }
+    },
+    {
+      "name": "Orange float antenna=bar",
+      "frames": {
+        "active": "983203603e091706",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange float ears=fin",
+      "frames": {
+        "active": "ab101b7ad5481282",
+        "needs": "07d4da1e2128956a",
+        "waiting": "9ce8d6c29950a0ac",
+        "celebrate": "34a39827885572fe",
+        "angry": "4b77eca2901a710c",
+        "confused": "0a305da6161d32ce",
+        "thinking": "696112ae2fab19d3",
+        "surprised": "73668d391f6f54be",
+        "destroyed": "a8efc5ee20e17f9e",
+        "front": "401275e6a69174f8",
+        "back": "5171a1fe6af581a0",
+        "left": "dda2b6c9f347826b",
+        "right": "449db87b7c9007b4"
+      }
+    },
+    {
+      "name": "Orange float ears=none",
+      "frames": {
+        "active": "ac76b500d8e7b62d",
+        "needs": "ddf14ec3bdeb878c",
+        "waiting": "83fbbeb622133503",
+        "celebrate": "989eefd2711ca6ab",
+        "angry": "1f48b8210d426615",
+        "confused": "9e286982d29fde04",
+        "thinking": "1946ad4cfbae148b",
+        "surprised": "f46970cae3c0291e",
+        "destroyed": "e4717802c64f70bc",
+        "front": "59fa7247aee8aacd",
+        "back": "e44282d7c4c12354",
+        "left": "a75fa45a24764bd5",
+        "right": "5a92ab940bca5627"
+      }
+    },
+    {
+      "name": "Orange float ears=plug",
+      "frames": {
+        "active": "222c051ecd2d5fa0",
+        "needs": "ea7bd5e9112b924e",
+        "waiting": "6659c74346f677c8",
+        "celebrate": "5d79b35337b6c90c",
+        "angry": "4369d1ee04fa8e59",
+        "confused": "e477caeb6c66b9dc",
+        "thinking": "32267a53b1411301",
+        "surprised": "110627cc1fcd4292",
+        "destroyed": "076f1f5254ccbb0e",
+        "front": "b6f43d98a38a2f1e",
+        "back": "f8560481aac94035",
+        "left": "413b76c153d8fd10",
+        "right": "eea0bde574cb6820"
+      }
+    },
+    {
+      "name": "Orange float ears=floating",
+      "frames": {
+        "active": "e5eb3e2e8500e5cf",
+        "needs": "4bf9bb9124bc4441",
+        "waiting": "9c85c5b01e95f701",
+        "celebrate": "06e4b51808e525cf",
+        "angry": "ee93a13768ba1bf5",
+        "confused": "22c32365b6d2f686",
+        "thinking": "472b4a368fcdb41f",
+        "surprised": "0ca9a2b32490b73f",
+        "destroyed": "a916a88cc319acfe",
+        "front": "0b9fcdea0198db3d",
+        "back": "6dacc767fc5bd612",
+        "left": "09bbdc3186ef101a",
+        "right": "70e7ef7ef8ca8f9a"
+      }
+    },
+    {
+      "name": "Orange float chest=core",
+      "frames": {
+        "active": "423eb03f18b5cdd5",
+        "needs": "74f6d6897d0a9e89",
+        "waiting": "cdb2fa03e8a72d4a",
+        "celebrate": "4436850db0006846",
+        "angry": "41a1e29e8e9b51dd",
+        "confused": "caf050613e131160",
+        "thinking": "5bc713884a88ff35",
+        "surprised": "063c311a1a527b3c",
+        "destroyed": "8e98e303167a82b6",
+        "front": "1aa6aa2219c2358a",
+        "back": "a210fb93faba21a8",
+        "left": "5679e229bdc03fd7",
+        "right": "39de6dfb7ac5dd38"
+      }
+    },
+    {
+      "name": "Orange float chest=grille",
+      "frames": {
+        "active": "fb607bc9ac0e7963",
+        "needs": "82b4d6d51c81d227",
+        "waiting": "907279083bd93aae",
+        "celebrate": "f586142690949d49",
+        "angry": "8d279874e1ac1f5e",
+        "confused": "d901e72050704f3d",
+        "thinking": "5bbd1b6cd194a406",
+        "surprised": "2e9a29ee6f76020a",
+        "destroyed": "923c84cdb253bea0",
+        "front": "e1df1731dbdf2dc1",
+        "back": "a210fb93faba21a8",
+        "left": "5679e229bdc03fd7",
+        "right": "39de6dfb7ac5dd38"
+      }
+    },
+    {
+      "name": "Orange float chest=none",
+      "frames": {
+        "active": "32d50484c4445986",
+        "needs": "3f1f2c234f90aaa9",
+        "waiting": "07bf2200c933271d",
+        "celebrate": "6b846a5525798fe4",
+        "angry": "a061bb84459c6351",
+        "confused": "3184ff477d0d92ec",
+        "thinking": "6127a2e6fc141279",
+        "surprised": "7272265a08a5461e",
+        "destroyed": "8429b707efea0837",
+        "front": "64ea9c4c03be1780",
+        "back": "a210fb93faba21a8",
+        "left": "104b022e7a63d405",
+        "right": "72763c0fd9209993"
+      }
+    },
+    {
+      "name": "Orange float chest=stripe",
+      "frames": {
+        "active": "0cf9440296f8f69a",
+        "needs": "679e8262a0b4cb6c",
+        "waiting": "e8c6ddb875d25a7e",
+        "celebrate": "97e9396ebd761a2a",
+        "angry": "25a8b3257148402c",
+        "confused": "bf1909802c3f8c4b",
+        "thinking": "c866bab9abb2930d",
+        "surprised": "f5e0c707acfa035b",
+        "destroyed": "5bf773e0eac5fed2",
+        "front": "d53883e196a56f45",
+        "back": "3d5b3691e91511fe",
+        "left": "587406fbbba62839",
+        "right": "8340e8c3660c042f"
+      }
+    },
+    {
+      "name": "Orange float chest=zigzag",
+      "frames": {
+        "active": "29479267826810fc",
+        "needs": "898ca1350d2c7670",
+        "waiting": "8f1cfd3ae84b38a6",
+        "celebrate": "ad1273b278b206ed",
+        "angry": "338213f5ae977759",
+        "confused": "1ef0994c69b5a69a",
+        "thinking": "183074b1f3ee5160",
+        "surprised": "4b81f653b01ac552",
+        "destroyed": "d8b21317d8ef72e2",
+        "front": "614fd7019e10a09d",
+        "back": "e8dd1bb27456c3de",
+        "left": "65121fbc8c54aff7",
+        "right": "11aa54d833bd7be8"
+      }
+    },
+    {
+      "name": "Orange float chest=tuxedo",
+      "frames": {
+        "active": "983203603e091706",
+        "needs": "a7fde1c67cb14687",
+        "waiting": "45643dd329bd1f38",
+        "celebrate": "3eee9354fa764da0",
+        "angry": "ce154bfb6064008c",
+        "confused": "ef11af71a5eaea09",
+        "thinking": "df8446f73851495a",
+        "surprised": "427b9fdc9cfd43da",
+        "destroyed": "98468eef88eb3fe4",
+        "front": "9a4bf6aae109f50a",
+        "back": "a210fb93faba21a8",
+        "left": "0a161ee8b8212497",
+        "right": "22519c084fb5da68"
+      }
+    },
+    {
+      "name": "Orange walker head=round eyes=dot",
+      "frames": {
+        "active": "f1240ebb71b45539",
+        "needs": "7ab4311c1d508066",
+        "waiting": "4e1e0c602c26214b",
+        "celebrate": "c60295e9010716ac",
+        "angry": "2c54e239c42d403d",
+        "confused": "d80144f1d6c8f8cf",
+        "thinking": "d80db3f2343f053b",
+        "surprised": "c357e0ff38173998",
+        "destroyed": "da80387213e36c64",
+        "front": "f8167658832524b4",
+        "back": "9d9273748ecd7122",
+        "left": "0f0bb192cbc8fcd7",
+        "right": "e6794b5b144c8aca"
+      }
+    },
+    {
+      "name": "Orange walker head=round eyes=slant",
+      "frames": {
+        "active": "a1f2f63bbec899a7",
+        "needs": "40b779d6f37a86c0",
+        "waiting": "56052118c93d1793",
+        "celebrate": "c60295e9010716ac",
+        "angry": "067b33c766a513f0",
+        "confused": "05e248fa1a8e7c53",
+        "thinking": "d9b8745bc4a6579e",
+        "surprised": "6ca21667fd2da1b4",
+        "destroyed": "da80387213e36c64",
+        "front": "ba2e0a70d7e33ab5",
+        "back": "9d9273748ecd7122",
+        "left": "1cc17084e509d758",
+        "right": "77afb2373dfa0735"
+      }
+    },
+    {
+      "name": "Orange walker head=round eyes=visor",
+      "frames": {
+        "active": "9811552b041c6ca2",
+        "needs": "f530c13af0e01196",
+        "waiting": "ad1e71bf39b7cc7f",
+        "celebrate": "0277ec97f4fff258",
+        "angry": "12157cd89bf7d901",
+        "confused": "99ad73f7352fc025",
+        "thinking": "b4468369cae85e77",
+        "surprised": "17a2e74d875b1452",
+        "destroyed": "42747a10a367d534",
+        "front": "e4581f5de56fd945",
+        "back": "9d9273748ecd7122",
+        "left": "e7fcc72dbc025c8f",
+        "right": "4b52f1ed1af8d972"
+      }
+    },
+    {
+      "name": "Orange walker head=round antenna=twin",
+      "frames": {
+        "active": "7fd608a96cea3a5c",
+        "needs": "4781485d0fd56941",
+        "waiting": "082e8b0d9a3b79dd",
+        "celebrate": "4c79f9b800ae9951",
+        "angry": "4f5435c872c21174",
+        "confused": "e9de3abb4bea6269",
+        "thinking": "653497847a3c6254",
+        "surprised": "ff0244f4a4afa9ef",
+        "destroyed": "489df8f3e0cf5f3f",
+        "front": "ae295390e65e2183",
+        "back": "726b0e1c7340dda9",
+        "left": "8c4c682ac3122ae4",
+        "right": "0d150f719267c288"
+      }
+    },
+    {
+      "name": "Orange walker head=round antenna=dome",
+      "frames": {
+        "active": "fcc1d771d0181dde",
+        "needs": "8e587ab4da8c1a86",
+        "waiting": "21177be10cf57b88",
+        "celebrate": "e7c4d57aefa24c0a",
+        "angry": "dd3082838aad2b7d",
+        "confused": "f6f062623346850f",
+        "thinking": "ff8d0b89fdfef85e",
+        "surprised": "1e3a73e676f3c5c5",
+        "destroyed": "b39cf62d36be76b7",
+        "front": "2390fe5e1a73d13b",
+        "back": "bfcc2ffc91bc01dd",
+        "left": "a3ed08fd2fbe2ed7",
+        "right": "0a9764d096843de5"
+      }
+    },
+    {
+      "name": "Orange walker head=round antenna=none",
+      "frames": {
+        "active": "d9b8c4ae3682a397",
+        "needs": "7ea5c8a79f5faaeb",
+        "waiting": "f1d9d706a186430a",
+        "celebrate": "554bcd915b7b84b4",
+        "angry": "152e0ee8d8aa9f42",
+        "confused": "58e886d760705ddb",
+        "thinking": "b35f012e676c1bee",
+        "surprised": "eca617d326f87a42",
+        "destroyed": "a0c62e3d7315fb4a",
+        "front": "9c45c28c5e509092",
+        "back": "25e6967fc555cece",
+        "left": "b49e4cbf4077fb64",
+        "right": "ad6d04acdb17e54f"
+      }
+    },
+    {
+      "name": "Orange walker head=round antenna=bulb",
+      "frames": {
+        "active": "96d44ed34d0427fa",
+        "needs": "8221ca7329bf4194",
+        "waiting": "cf030bb65809f0c1",
+        "celebrate": "edf4ed8f207aebfa",
+        "angry": "819a4070df99450f",
+        "confused": "2c72a7e800bc6775",
+        "thinking": "18e59576d2011cc4",
+        "surprised": "44850b6ad6873e19",
+        "destroyed": "8bcf4392f8aa40fa",
+        "front": "8d46404d27069c30",
+        "back": "1e78ba5bd462728f",
+        "left": "9bf62eba10a1f6ba",
+        "right": "c309885588795bf9"
+      }
+    },
+    {
+      "name": "Orange walker head=round antenna=horns",
+      "frames": {
+        "active": "d901f01b8c3623a7",
+        "needs": "3480ecfc8363ff37",
+        "waiting": "3977f497b02ee704",
+        "celebrate": "7909cacfc869da8d",
+        "angry": "30c9f93ab940132d",
+        "confused": "50132035b03b2a65",
+        "thinking": "62ffbca66a200e95",
+        "surprised": "47f6433ebbb3d778",
+        "destroyed": "d1e9e9e95f79ccc2",
+        "front": "6955422c38f2b1da",
+        "back": "32cca429d0cc5b64",
+        "left": "b9b4fc99260d11bc",
+        "right": "56aafc5f8eaf2aee"
+      }
+    },
+    {
+      "name": "Orange walker head=round antenna=bar",
+      "frames": {
+        "active": "f1240ebb71b45539",
+        "needs": "7ab4311c1d508066",
+        "waiting": "4e1e0c602c26214b",
+        "celebrate": "c60295e9010716ac",
+        "angry": "2c54e239c42d403d",
+        "confused": "d80144f1d6c8f8cf",
+        "thinking": "d80db3f2343f053b",
+        "surprised": "c357e0ff38173998",
+        "destroyed": "da80387213e36c64",
+        "front": "f8167658832524b4",
+        "back": "9d9273748ecd7122",
+        "left": "0f0bb192cbc8fcd7",
+        "right": "e6794b5b144c8aca"
+      }
+    },
+    {
+      "name": "Orange walker head=round ears=fin",
+      "frames": {
+        "active": "670f907b9f43f314",
+        "needs": "9baec2e878a2a3d8",
+        "waiting": "11155c89002c5f76",
+        "celebrate": "fa2169cadfd64ab8",
+        "angry": "0aeaa8ff6ab59c14",
+        "confused": "4fe04f0b5e9e0c00",
+        "thinking": "102cb497c02113dd",
+        "surprised": "a30f606d9c6747a3",
+        "destroyed": "c4e61eedc382b253",
+        "front": "829ce9e41c9456d6",
+        "back": "d6832879445dfdf8",
+        "left": "a10e5cd20394feee",
+        "right": "6cad67a3dd9c887b"
+      }
+    },
+    {
+      "name": "Orange walker head=round ears=none",
+      "frames": {
+        "active": "670e52764655c39c",
+        "needs": "13d8d8200c618f8d",
+        "waiting": "05d49109fdee0f1b",
+        "celebrate": "83d38fc6e2be0df6",
+        "angry": "0b9809d9b3eea309",
+        "confused": "51bc5f2a004f1d65",
+        "thinking": "3f972b79af766fa3",
+        "surprised": "1f34f37826528f29",
+        "destroyed": "1408ff67a36affc7",
+        "front": "75d637c3a0c2017a",
+        "back": "e601f835587110b2",
+        "left": "a26f9df88010de04",
+        "right": "c577b453f6b480a4"
+      }
+    },
+    {
+      "name": "Orange walker head=round ears=plug",
+      "frames": {
+        "active": "afc54515c7686012",
+        "needs": "e309345b97d1b003",
+        "waiting": "0d014107e3fcab1a",
+        "celebrate": "5d90430a1b9ac90c",
+        "angry": "c80f4687ef203ddc",
+        "confused": "6e5a62d79c99ca7f",
+        "thinking": "3ccaab34522fbdae",
+        "surprised": "3e2153e055198a1b",
+        "destroyed": "f1597441d377115f",
+        "front": "1d5d9a60f7969d6b",
+        "back": "fe05804dfab26af4",
+        "left": "2ba3482332ec346b",
+        "right": "f06e078a65341179"
+      }
+    },
+    {
+      "name": "Orange walker head=round ears=floating",
+      "frames": {
+        "active": "529c238780dedfb7",
+        "needs": "1f5d7d44244bba1c",
+        "waiting": "10696c434bee3ae5",
+        "celebrate": "bac479be4e622458",
+        "angry": "50377ed06a2cb473",
+        "confused": "5a57c139a1011014",
+        "thinking": "16d4df417a52a414",
+        "surprised": "b63c6d85cd281df2",
+        "destroyed": "6086a6eddeb2e399",
+        "front": "a69629555a0e04c1",
+        "back": "191c565f3dd30433",
+        "left": "2e91a927180d429c",
+        "right": "a14e146f8662fafa"
+      }
+    },
+    {
+      "name": "Orange walker head=cone eyes=dot",
+      "frames": {
+        "active": "08b8d073084902fa",
+        "needs": "d9c1ee4017cb8120",
+        "waiting": "bfc004f56d59ecf1",
+        "celebrate": "7c0432051d8e8505",
+        "angry": "0e02f593700955a6",
+        "confused": "a509b27af14cfa1c",
+        "thinking": "e1d4d8e606fef383",
+        "surprised": "651ab09b4fda37e6",
+        "destroyed": "e466e0c2a25c36e8",
+        "front": "1034c5c15f2ad900",
+        "back": "e97722c31ee2392c",
+        "left": "97273507d9d34fdb",
+        "right": "b3d858e0d3d0a7f9"
+      }
+    },
+    {
+      "name": "Orange walker head=cone eyes=slant",
+      "frames": {
+        "active": "efa76b9042d1353d",
+        "needs": "527894732b28212e",
+        "waiting": "18695e4c3bb4ad28",
+        "celebrate": "7c0432051d8e8505",
+        "angry": "cd38ef44573d0210",
+        "confused": "0a62beb88c4389fb",
+        "thinking": "25f7f8421f081db7",
+        "surprised": "9821ee20510a36a3",
+        "destroyed": "e466e0c2a25c36e8",
+        "front": "afd7bf9344baaffe",
+        "back": "e97722c31ee2392c",
+        "left": "0d0b2c182f7382c3",
+        "right": "85096d9eb16ae952"
+      }
+    },
+    {
+      "name": "Orange walker head=cone eyes=visor",
+      "frames": {
+        "active": "5b2dcac104bb8134",
+        "needs": "66c24a8a98743951",
+        "waiting": "a27abc1f715150f9",
+        "celebrate": "d148365162cbfc11",
+        "angry": "7b318b6ab4ebb0bc",
+        "confused": "4636c5f4680c867e",
+        "thinking": "d4681173fb8cd0df",
+        "surprised": "4f921640ce868fa6",
+        "destroyed": "736aeaf7dc8beb47",
+        "front": "e29edd9293b52252",
+        "back": "e97722c31ee2392c",
+        "left": "a0ff0e76e0cd24ba",
+        "right": "7a4f157bd2762323"
+      }
+    },
+    {
+      "name": "Orange walker head=cone antenna=twin",
+      "frames": {
+        "active": "251e51ae2c97847e",
+        "needs": "a900ebd9b0a29bae",
+        "waiting": "079a45d3300949b0",
+        "celebrate": "7fc919ce27fc9ffe",
+        "angry": "919ccc01b01a54d4",
+        "confused": "9b3c13032ef28fa8",
+        "thinking": "e8d127ee36320605",
+        "surprised": "0815430b4f6025c3",
+        "destroyed": "f3390fd0b0846941",
+        "front": "6ae1b43f65dda074",
+        "back": "3d7f24ab252f0415",
+        "left": "347435ddc403c097",
+        "right": "d8d3d1e332124f61"
+      }
+    },
+    {
+      "name": "Orange walker head=cone antenna=dome",
+      "frames": {
+        "active": "8ceceff522a8e1f6",
+        "needs": "3a6d3729f9f70778",
+        "waiting": "ac58419c41ce544b",
+        "celebrate": "7793551b2ee8b20f",
+        "angry": "fe18041c95003925",
+        "confused": "e2dc7868002736d2",
+        "thinking": "fe0bb44e909c81d5",
+        "surprised": "bd51e82671188b81",
+        "destroyed": "7cb039df28810140",
+        "front": "0ded0a2934186c5f",
+        "back": "10c4c0148222c632",
+        "left": "45c7c4b1b61911a0",
+        "right": "abbba2342e86b8a5"
+      }
+    },
+    {
+      "name": "Orange walker head=cone antenna=none",
+      "frames": {
+        "active": "c17640de05f48372",
+        "needs": "1d68d9c6c4da6e7d",
+        "waiting": "bd8175b3ae065172",
+        "celebrate": "ac05f65fae928590",
+        "angry": "aebec9501c8a0814",
+        "confused": "6c22f435eb919bc8",
+        "thinking": "a97b15b08cdf598e",
+        "surprised": "c546ffb859b42108",
+        "destroyed": "9b19e85de554c192",
+        "front": "f18281e3acd5254f",
+        "back": "8f1cb0d332bddfd8",
+        "left": "4cedd0e5d881883b",
+        "right": "0356f6699f849775"
+      }
+    },
+    {
+      "name": "Orange walker head=cone antenna=bulb",
+      "frames": {
+        "active": "6ef41c3b0242eae1",
+        "needs": "d598fd54004dd53d",
+        "waiting": "242b4581dac808db",
+        "celebrate": "bb2e16627d025c48",
+        "angry": "ddac323efa17736d",
+        "confused": "cbb3b732c475797a",
+        "thinking": "85553e1a82c32bed",
+        "surprised": "d0659fcb9cd3589a",
+        "destroyed": "1112bca250e0b520",
+        "front": "2e4b2bbd78b04edb",
+        "back": "96b65ebf95ed0094",
+        "left": "9b093b6b7e936ba9",
+        "right": "adbb0ce7bde6f0df"
+      }
+    },
+    {
+      "name": "Orange walker head=cone antenna=horns",
+      "frames": {
+        "active": "cc042ad05433810c",
+        "needs": "b004bd942d24b2e7",
+        "waiting": "6b4800fd9bdb88ff",
+        "celebrate": "70187d2f5b1ea0b4",
+        "angry": "fc43be6f47c667de",
+        "confused": "bfc43bc599ed0186",
+        "thinking": "133d96900cb436ba",
+        "surprised": "a80918915c73d62d",
+        "destroyed": "48ed90d7774a87d8",
+        "front": "da7bf6aeebe76841",
+        "back": "754c039962bcec63",
+        "left": "40caae7f2336e71d",
+        "right": "7972ecf5200251f0"
+      }
+    },
+    {
+      "name": "Orange walker head=cone antenna=bar",
+      "frames": {
+        "active": "08b8d073084902fa",
+        "needs": "d9c1ee4017cb8120",
+        "waiting": "bfc004f56d59ecf1",
+        "celebrate": "7c0432051d8e8505",
+        "angry": "0e02f593700955a6",
+        "confused": "a509b27af14cfa1c",
+        "thinking": "e1d4d8e606fef383",
+        "surprised": "651ab09b4fda37e6",
+        "destroyed": "e466e0c2a25c36e8",
+        "front": "1034c5c15f2ad900",
+        "back": "e97722c31ee2392c",
+        "left": "97273507d9d34fdb",
+        "right": "b3d858e0d3d0a7f9"
+      }
+    },
+    {
+      "name": "Orange walker head=cone ears=fin",
+      "frames": {
+        "active": "72a5c4e1177ed615",
+        "needs": "a37f8aab1bdb836c",
+        "waiting": "ad68cee31bf0dc37",
+        "celebrate": "2185e96864623b0d",
+        "angry": "58f21392990de4ae",
+        "confused": "0e8207a07e92c921",
+        "thinking": "2e16c6931a4fe269",
+        "surprised": "52a43cc72f68b46e",
+        "destroyed": "d739426adcb26751",
+        "front": "a0a9a9c8879cec7a",
+        "back": "3c024d5a32e66f8d",
+        "left": "84aebbd730a5bd00",
+        "right": "06d8b032ee44ace3"
+      }
+    },
+    {
+      "name": "Orange walker head=cone ears=none",
+      "frames": {
+        "active": "6e819868704ef16c",
+        "needs": "e8cc320ad50315b9",
+        "waiting": "b334206a6fa05eef",
+        "celebrate": "18d6d80c804f0915",
+        "angry": "bfe6ee424752e329",
+        "confused": "79b9f0690a450a42",
+        "thinking": "049351917f2f74a8",
+        "surprised": "eddae312866253d2",
+        "destroyed": "9495c32f60052d69",
+        "front": "0a11d43ac2c685d6",
+        "back": "59a3d15f39dae047",
+        "left": "36c7ff0b7f2ce4a0",
+        "right": "a8ea900f8cdf420e"
+      }
+    },
+    {
+      "name": "Orange walker head=cone ears=plug",
+      "frames": {
+        "active": "92bf6878ed9d59fb",
+        "needs": "9c04bb37389f8198",
+        "waiting": "ad1d727578c091bb",
+        "celebrate": "5532d5a1df424510",
+        "angry": "b2c5c97359cb8533",
+        "confused": "3045136bb8a1840e",
+        "thinking": "c80053c3dd1633cd",
+        "surprised": "da822d79afd7bbb0",
+        "destroyed": "6c4a8dc1ea1fa0c8",
+        "front": "cd0bdc9873208424",
+        "back": "2c6281c4d6c7dda0",
+        "left": "fab8b038b61759b8",
+        "right": "fd77a12c59b2cdd7"
+      }
+    },
+    {
+      "name": "Orange walker head=cone ears=floating",
+      "frames": {
+        "active": "7c6f18db2425b60c",
+        "needs": "88eb73c599cc019b",
+        "waiting": "407eba55c16a1b0c",
+        "celebrate": "332ad28981ff222f",
+        "angry": "75fe4dbd4532445e",
+        "confused": "6f0a1974cc3d1f0f",
+        "thinking": "8f464f34088d0b65",
+        "surprised": "ffa5fcd957be22da",
+        "destroyed": "8b74aa576cecabab",
+        "front": "0285b2e229fcf7ee",
+        "back": "bd8a8091c8779db3",
+        "left": "7b4576d7440335db",
+        "right": "ce87fa67081029fe"
+      }
+    },
+    {
+      "name": "Orange walker head=taper eyes=dot",
+      "frames": {
+        "active": "3a54035d545c4c77",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker head=taper eyes=slant",
+      "frames": {
+        "active": "b6bb1998018239ba",
+        "needs": "caf2baf35ee2bc5e",
+        "waiting": "d5e80bc0a92f0c40",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "2c7a6cd1965cd6b9",
+        "confused": "9affe2f3d47f6a1f",
+        "thinking": "7c60de6f5f0cda98",
+        "surprised": "c309a20f631694ae",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "ac7d8e43fd518132",
+        "back": "6830d9e87c73bcd2",
+        "left": "8cef86bcd8b8f57d",
+        "right": "265718486bd9fe49"
+      }
+    },
+    {
+      "name": "Orange walker head=taper eyes=visor",
+      "frames": {
+        "active": "f9759878e0122e9f",
+        "needs": "68ae69f4246d8b42",
+        "waiting": "48ed2f470dc3a229",
+        "celebrate": "fba3cbe50fd220e0",
+        "angry": "80ac21135d099ceb",
+        "confused": "78743b95d59bc47a",
+        "thinking": "8fcde299e27a8b41",
+        "surprised": "92df4a6fbef57374",
+        "destroyed": "05bdc748b5bac78c",
+        "front": "a3b82756193e299c",
+        "back": "6830d9e87c73bcd2",
+        "left": "90503d1d79a5b0ae",
+        "right": "ba2d3f219411108a"
+      }
+    },
+    {
+      "name": "Orange walker head=taper antenna=twin",
+      "frames": {
+        "active": "d1a4d38736e704eb",
+        "needs": "250ea5e042536097",
+        "waiting": "688325b2ec091766",
+        "celebrate": "e763ce88b6860254",
+        "angry": "3ed93cda4d496ce6",
+        "confused": "48a361daf00455ad",
+        "thinking": "4a650aecf3ef5bb8",
+        "surprised": "1adb85b593eb1bca",
+        "destroyed": "6cffe530f54a9fdf",
+        "front": "c9c876de363ead71",
+        "back": "670c04f5c80b348a",
+        "left": "dda7ea2c8bec07e8",
+        "right": "f4635c068bd208db"
+      }
+    },
+    {
+      "name": "Orange walker head=taper antenna=dome",
+      "frames": {
+        "active": "e984545290161ac8",
+        "needs": "e863bd8e4b2732a0",
+        "waiting": "6b256c4c6370285a",
+        "celebrate": "2a57b21ee2087651",
+        "angry": "386c987bb8c9d40f",
+        "confused": "b3f535cdee1d56ed",
+        "thinking": "f06b231b3a11b072",
+        "surprised": "90bef8796bf99a08",
+        "destroyed": "d6b79532e93d01eb",
+        "front": "bbd8561b58b07214",
+        "back": "e5c75aa030e6df8e",
+        "left": "338e3fb603e06244",
+        "right": "6d20652fa6538e5b"
+      }
+    },
+    {
+      "name": "Orange walker head=taper antenna=none",
+      "frames": {
+        "active": "6d09c603512bb6af",
+        "needs": "bf1e4389943af546",
+        "waiting": "f5e690e6e68a5a1c",
+        "celebrate": "d7a53aec37b1b8b2",
+        "angry": "03bd9ed1145da194",
+        "confused": "a7520de9e35001dc",
+        "thinking": "4a5b2373321e0a81",
+        "surprised": "fda2911a1d06e574",
+        "destroyed": "9524c47dc1686eea",
+        "front": "91c5f6c27d195bdc",
+        "back": "7d0ce4a6f8f7c6cf",
+        "left": "dd2b373da46d123a",
+        "right": "d5a2f8c5541bb2ac"
+      }
+    },
+    {
+      "name": "Orange walker head=taper antenna=bulb",
+      "frames": {
+        "active": "c1b63b3fdc1a24eb",
+        "needs": "144eb2d456212098",
+        "waiting": "1e2aad45fcd0736e",
+        "celebrate": "91a2ad74474044e5",
+        "angry": "8d42194bee41211e",
+        "confused": "87a07b47266ade41",
+        "thinking": "61c62b7f5e6b9fb5",
+        "surprised": "7ff337ec58f5bc21",
+        "destroyed": "cbd7957ca8678a7e",
+        "front": "cc10547a4a931c19",
+        "back": "6144a78688bd2716",
+        "left": "2271439d6efb57ec",
+        "right": "d5c7a98c40d1f9d0"
+      }
+    },
+    {
+      "name": "Orange walker head=taper antenna=horns",
+      "frames": {
+        "active": "645621699a46fb4c",
+        "needs": "38d6b43cfe1ea272",
+        "waiting": "e9d71825fa3fe343",
+        "celebrate": "a5175f2ce2b5de6a",
+        "angry": "324b22fa57454374",
+        "confused": "b9bc9ed4546c1a1b",
+        "thinking": "969ea4db4337b5ec",
+        "surprised": "f23dfbb235dc74e7",
+        "destroyed": "516c3cc570abd1c8",
+        "front": "a1265a8c999f44e5",
+        "back": "5da412e790489b8c",
+        "left": "bc3ba4ffcbe6370e",
+        "right": "b00d0c895dac5570"
+      }
+    },
+    {
+      "name": "Orange walker head=taper antenna=bar",
+      "frames": {
+        "active": "3a54035d545c4c77",
+        "needs": "c25fe96c4c6cef3b",
+        "waiting": "503550c32d5b478f",
+        "celebrate": "a9b0770e9927a14c",
+        "angry": "3ed4b0c1402088a7",
+        "confused": "3d59a2251e454021",
+        "thinking": "5b1fefd2421da547",
+        "surprised": "75cb988126737da2",
+        "destroyed": "3bd3222c8c4125d3",
+        "front": "1052e378932d7d4e",
+        "back": "6830d9e87c73bcd2",
+        "left": "40e00566245b0844",
+        "right": "e07efd7ccf3a6937"
+      }
+    },
+    {
+      "name": "Orange walker head=taper ears=fin",
+      "frames": {
+        "active": "4a74174942469da1",
+        "needs": "5b535680145fbdba",
+        "waiting": "f6b6737a3733d2eb",
+        "celebrate": "10adfaf4fbe5a070",
+        "angry": "4be5676aaceb81cb",
+        "confused": "26947ffc3be1e09c",
+        "thinking": "5ffd7b7e8ae075d2",
+        "surprised": "92a41e9170b69a9f",
+        "destroyed": "af1a5b5232086833",
+        "front": "849a269739f0108d",
+        "back": "4cfe2e8e1a8b2cd6",
+        "left": "54081538b05a8c79",
+        "right": "8540d80c839be02c"
+      }
+    },
+    {
+      "name": "Orange walker head=taper ears=none",
+      "frames": {
+        "active": "17a9df531d144be0",
+        "needs": "06dc0bfb288cdbdd",
+        "waiting": "75833029949f7ca3",
+        "celebrate": "ad5a99c82194332e",
+        "angry": "081a50b33c16268a",
+        "confused": "673b485ef4b4298c",
+        "thinking": "f620031c3e655798",
+        "surprised": "5218a0c076db5276",
+        "destroyed": "74bad44115b7fdf9",
+        "front": "fbaae63875b4089a",
+        "back": "1c8a2ffd92cd6d96",
+        "left": "7cdd798633732924",
+        "right": "2793fc40fe960089"
+      }
+    },
+    {
+      "name": "Orange walker head=taper ears=plug",
+      "frames": {
+        "active": "99b26a1aa11767e4",
+        "needs": "c9ffe1d0c10a29d3",
+        "waiting": "6804bbd08e47f73a",
+        "celebrate": "f6df7c550c276cb6",
+        "angry": "c5b717d4f2df6335",
+        "confused": "4d11f960ac415cc5",
+        "thinking": "44e8cbf1a59093d2",
+        "surprised": "d60c3939d8bf99b3",
+        "destroyed": "bac1458c2e47581d",
+        "front": "71106105d92511e5",
+        "back": "acf13382f07ebfbb",
+        "left": "48c89e51aacd8956",
+        "right": "76317c9b501b3c87"
+      }
+    },
+    {
+      "name": "Orange walker head=taper ears=floating",
+      "frames": {
+        "active": "d1c07f3bfe0fc1f1",
+        "needs": "bb872801bd04d73a",
+        "waiting": "53c58fb15653dc8f",
+        "celebrate": "e5a38499db45c22e",
+        "angry": "3162d9e06fe69275",
+        "confused": "b1fd35e4650db6ff",
+        "thinking": "8287dae9c6112924",
+        "surprised": "40356129028b29d5",
+        "destroyed": "83ffcaff4c10d2df",
+        "front": "1477658241c3d3ca",
+        "back": "de5dbde9ef9b34f7",
+        "left": "fcdbbd5a488c0e43",
+        "right": "f6df40621d54cb25"
+      }
+    },
+    {
+      "name": "Pink walker",
+      "frames": {
+        "active": "08588047386d97f5",
+        "needs": "a23646baad5567d0",
+        "waiting": "2ebd0167293e6abd",
+        "celebrate": "4039c927df100026",
+        "angry": "4010df1aae9ee8e6",
+        "confused": "5439a3880750826e",
+        "thinking": "4e1ec5147d08f13e",
+        "surprised": "8d590b41766f38fd",
+        "destroyed": "9a56168dc97d901f",
+        "front": "54443fb3ddf182f0",
+        "back": "60c71821a6a97053",
+        "left": "d320e18e3d73f35a",
+        "right": "99f8d1aa0c75f7ff"
+      }
+    },
+    {
+      "name": "Blue walker",
+      "frames": {
+        "active": "918ec08dc7c0cffa",
+        "needs": "614e235659a427e8",
+        "waiting": "b3a58f712daa9341",
+        "celebrate": "48e3fc380ee0be28",
+        "angry": "fb8995c674c28cb7",
+        "confused": "d75232c5ea9a017e",
+        "thinking": "cef868b093bbaf8f",
+        "surprised": "671a36db6262cb50",
+        "destroyed": "b626ddf25e260a21",
+        "front": "6db4c6fabfed6edf",
+        "back": "f39951d25cc7a793",
+        "left": "70c2c937b23d71d9",
+        "right": "ba37f52691644463"
+      }
+    },
+    {
+      "name": "Cream walker",
+      "frames": {
+        "active": "b3070411edb5c7d3",
+        "needs": "9dd4da9773e5eda9",
+        "waiting": "6d5d72edef08c5b8",
+        "celebrate": "a68cc43d51fbb17d",
+        "angry": "1cd29d6a8aeef100",
+        "confused": "2ade1beba4e6639e",
+        "thinking": "c16ba5e06d0bfd4d",
+        "surprised": "d2d5c90a78d1912a",
+        "destroyed": "6f4c90a5786ca9db",
+        "front": "0a23e193fc2fe5de",
+        "back": "f67ebd970fa3f7e6",
+        "left": "aab7abb04cae5fa2",
+        "right": "f7bd945e434d6bea"
+      }
+    },
+    {
+      "name": "Red walker",
+      "frames": {
+        "active": "b5c5de8703266152",
+        "needs": "b27d0767c0785a9d",
+        "waiting": "1827361a9907de92",
+        "celebrate": "e29328ea6a2ababc",
+        "angry": "d252846e508c67c8",
+        "confused": "adabd3445d007f9e",
+        "thinking": "cb1351e24030e75a",
+        "surprised": "97f9bca387530cf2",
+        "destroyed": "594850664c81ebbe",
+        "front": "2f97bf58e967eae9",
+        "back": "ae992bd6c79bc4db",
+        "left": "c9253fc6e059e303",
+        "right": "6dd6bdb80db0f4cc"
+      }
+    },
+    {
+      "name": "Lime walker",
+      "frames": {
+        "active": "758035d82cb92db6",
+        "needs": "e526464374f49b1c",
+        "waiting": "e066a0a3c95f1f5d",
+        "celebrate": "b89816af42badc34",
+        "angry": "1f276026e6a1ff64",
+        "confused": "7955663f4f77ca50",
+        "thinking": "53966caac3411516",
+        "surprised": "805d857a210f9d3c",
+        "destroyed": "51c1ef3daf29c30b",
+        "front": "6ed3ddec97284314",
+        "back": "314e0248c0948b5e",
+        "left": "436ad5769a5baa95",
+        "right": "7ef46143031a9339"
+      }
+    },
+    {
+      "name": "Dark gray walker",
+      "frames": {
+        "active": "35a7aa2eea4e7dca",
+        "needs": "f2ed0fca23e307bc",
+        "waiting": "db6399509583ed26",
+        "celebrate": "9eca46e6041b2811",
+        "angry": "ed38e4782953fd81",
+        "confused": "17a00077f2b49c8b",
+        "thinking": "464a1d9ae4539f50",
+        "surprised": "ae77ceb37068f04d",
+        "destroyed": "9df1258c0c1c114b",
+        "front": "c5b0567c142d147f",
+        "back": "af1a25611622e49b",
+        "left": "5704bebcbbf71349",
+        "right": "284a25b53cd882f8"
       }
     }
   ]

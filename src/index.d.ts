@@ -1,17 +1,29 @@
 export type FolkBodyName = 'Orange' | 'Pink' | 'Blue' | 'Cream' | 'Red' | 'Lime' | 'Dark gray';
-export type FolkBuild = 'walker' | 'tank' | 'ball';
-export type FolkAntenna = 'mast' | 'twin' | 'dome';
-export type FolkEars = 'bolt' | 'fin' | 'none';
-export type FolkChest = 'lights' | 'core' | 'grille';
+export type FolkBuild = 'walker' | 'tank' | 'ball' | 'float';
+export type FolkHead = 'box' | 'round' | 'cone' | 'taper';
+export type FolkEyes = 'wide' | 'dot' | 'slant' | 'visor';
+export type FolkEyeColor = 'green' | 'aqua' | 'sand';
+export type FolkMouth = 'line' | 'zigzag' | 'grin' | 'none';
+export type FolkAntenna = 'mast' | 'twin' | 'dome' | 'none' | 'bulb' | 'horns' | 'bar';
+export type FolkEars = 'bolt' | 'fin' | 'none' | 'plug' | 'floating';
+export type FolkChest = 'lights' | 'core' | 'grille' | 'none' | 'stripe' | 'zigzag' | 'tuxedo';
 export type FolkView = 'front' | 'back' | 'left' | 'right';
-/** active: working. needs: waiting on a person. waiting: idle. */
-export type FolkState = 'active' | 'needs' | 'waiting';
+/** active: working. needs: waiting on a person. waiting: idle. celebrate:
+ *  done. destroyed: crashed or failed for good. */
+export type FolkState =
+  | 'active' | 'needs' | 'waiting'
+  | 'celebrate' | 'angry' | 'confused' | 'thinking' | 'surprised' | 'destroyed';
 /** [highlight, base, shade] colors. */
 export type FolkPaint = readonly [string, string, string];
 
 export interface FolkTraits {
   body: FolkPaint;
   build: FolkBuild;
+  head: FolkHead;
+  eyes: FolkEyes;
+  /** Shows while the robot is up and about; `needs` is always yellow. */
+  eyeColor: FolkEyeColor;
+  mouth: FolkMouth;
   antenna: FolkAntenna;
   ears: FolkEars;
   chest: FolkChest;
@@ -23,13 +35,17 @@ export interface FolkTraits {
 export interface FolkOverrides {
   body?: FolkBodyName;
   build?: FolkBuild;
+  head?: FolkHead;
+  eyes?: FolkEyes;
+  eyeColor?: FolkEyeColor;
+  mouth?: FolkMouth;
   antenna?: FolkAntenna;
   ears?: FolkEars;
   chest?: FolkChest;
 }
 
 export interface FolkGlyph {
-  ch: '!' | 'z' | 'Z';
+  ch: '!' | 'z' | 'Z' | '?' | 'vein' | 'dot' | 'burstL' | 'burstR' | 'puff' | 'cloud' | 'spark' | 'bit' | 'bitw';
   col: number;
   row: number;
   color: string;
@@ -39,6 +55,8 @@ export interface FolkGlyph {
 export interface FolkFrame {
   /** FOLK_H rows of FOLK_W cells, one character per pixel ('.' is empty). */
   grid: string[][];
+  /** Horizontal offset in grid units. */
+  dx: number;
   /** Vertical offset in grid units. */
   dy: number;
   glyphs: FolkGlyph[];
@@ -46,6 +64,12 @@ export interface FolkFrame {
   light: string;
   /** Which chest light is on (0-2), 3 for all, -1 for none. */
   lit: number;
+  /** The chest lights' colour when on, if the state sets its own. */
+  on?: string;
+  /** The eye colour, if the state overrides the trait. */
+  eye?: string;
+  /** Highlights burnt off (destroyed). */
+  scorched?: boolean;
 }
 
 /** Anything with a 2D context: a canvas element, an OffscreenCanvas, node-canvas. */
@@ -66,12 +90,20 @@ export const FOLK_BODIES: FolkPaint[];
 export const FOLK_BODY_NAMES: FolkBodyName[];
 export const FOLK_PARTS: {
   build: FolkBuild[];
+  head: FolkHead[];
+  eyes: FolkEyes[];
+  eyeColor: FolkEyeColor[];
+  mouth: FolkMouth[];
   antenna: FolkAntenna[];
   ears: FolkEars[];
   chest: FolkChest[];
 };
 export const FOLK_PART_NAMES: {
   build: Record<FolkBuild, string>;
+  head: Record<FolkHead, string>;
+  eyes: Record<FolkEyes, string>;
+  eyeColor: Record<FolkEyeColor, string>;
+  mouth: Record<FolkMouth, string>;
   antenna: Record<FolkAntenna, string>;
   ears: Record<FolkEars, string>;
   chest: Record<FolkChest, string>;
@@ -86,8 +118,8 @@ export function folkTraits(seed: string, overrides?: FolkOverrides | null): Folk
 export function folkFrame(traits: FolkTraits, state: FolkState, tick: number): FolkFrame;
 /** One step of the walk cycle facing `view`. */
 export function folkWalkFrame(traits: FolkTraits, view: FolkView, frame: number): FolkFrame;
-/** The color for each grid character in a frame. */
-export function folkColors(traits: FolkTraits, state: FolkState, light: string, lit: number): Record<string, string>;
+/** The color for each grid character in a frame of `state`. */
+export function folkColors(traits: FolkTraits, state: FolkState, frame: FolkFrame): Record<string, string>;
 /** Walk a frame as merged horizontal runs, in grid units (a pixel is 1 wide, 2 tall). */
 export function eachFolkRect(
   frame: FolkFrame,
@@ -101,8 +133,9 @@ export function folkWalkSvg(traits: FolkTraits, view: FolkView, frame: number): 
 /** Paint a 4x4 walk-cycle sprite sheet (rows: views, columns: frames). */
 export function paintFolkSheet<C extends FolkCanvas>(canvas: C, traits: FolkTraits, scale?: number): C;
 
-/** A seed string, or traits for a specific build. */
-export type FolkWho = string | (Omit<FolkTraits, 'phase'> & { phase?: number });
+/** A seed string, or traits for a specific build. Parts left out get their
+ *  first option. */
+export type FolkWho = string | (Pick<FolkTraits, 'body'> & Partial<Omit<FolkTraits, 'body'>>);
 
 /** How many ticks each animation takes to come back round exactly. */
 export const FOLK_LOOP_TICKS: Record<FolkState | 'walk', number>;

@@ -1,7 +1,8 @@
 /* robofolks v2.0.0 blueprint — the master prototype.
 
    This is a DESIGN ARTEFACT, not part of the package. It draws every
-   variation approved for v2 by taking real frames from ../../src/core.js and
+   variation approved for v2 by taking real frames from ./core-v1.js (1.x's
+   src/core.js, frozen when v2 was implemented there) and
    patching them, so nothing in src/ has to change while the design is still
    being decided. `npm run blueprint` regenerates prototype.html next to this
    file; open it to see every option.
@@ -14,7 +15,7 @@
    exactly, for every build, state and tick. If it prints a mismatch, a patch
    here has drifted from the package -- fix the patch, not the check. */
 import { writeFileSync } from 'node:fs';
-import { FOLK_BODIES, FOLK_TICK_MS, FOLK_VIEWBOX, folkFrame, folkColors, eachFolkRect, eachGlyphRect } from '../../src/core.js';
+import { FOLK_BODIES, FOLK_TICK_MS, FOLK_VIEWBOX, folkFrame, folkColors, eachFolkRect, eachGlyphRect } from './core-v1.js';
 import { encodePng } from '../../src/png.js';
 const OUT = new URL('.', import.meta.url).pathname;
 const mirror = (x) => 31 - x;
@@ -807,7 +808,7 @@ table{border-collapse:collapse}td,th{padding:5px 8px;text-align:left;vertical-al
 th{color:#a89984;font-weight:normal;font-size:12px}td:first-child{color:#fabd2f;width:74px}
 svg{display:block}.mix{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}</style>
 <h1>robofolks v2.0.0 &mdash; blueprint</h1>
-<p class="note">All nine axes approved for v2, drawn by patching real frames from <code>src/core.js</code>; the package itself is untouched. Decisions and open work are in <code>blueprint/v2/plan.md</code>.
+<p class="note">All nine axes approved for v2, drawn by patching real frames from 1.x&rsquo;s core. Decisions and open work are in <code>blueprint/v2/plan.md</code>.
 build 4 &times; body 7 &times; antenna 7 &times; ears 5 &times; chest 7 &times; head 4 &times; eyes 4 &times; mouth 4 &times; eye colour 3 = <b>1,317,120</b> robots.</p>`;
 
 // States, playing. Every live cell is 24 ticks of rects -- "x y w h colour

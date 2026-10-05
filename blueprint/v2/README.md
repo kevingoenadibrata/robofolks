@@ -13,7 +13,9 @@ existing seed's robot and is a major version bump.
 | File | What it is |
 | --- | --- |
 | `plan.md` | The decisions: every approved option, every rejected one with the reason, the combination counts, and the versioning constraint. **Read this first.** |
-| `prototype.mjs` | Draws all of it, by patching real frames from `src/core.js`. The prototype, not the implementation. |
+| `prototype.mjs` | Draws all of it, by patching real frames from `core-v1.js`. The prototype, not the implementation. |
+| `core-v1.js` | A frozen copy of 1.x's `src/core.js`, which the prototype patches. `src/core.js` now implements v2 itself. |
+| `checklist.md` | Progress moving the plan into `src/`, and where the implementation departs from the prototype. |
 | `prototype.html` | Generated. Open it in a browser to see every variation. |
 | `prototype.png` | Generated. A contact sheet of the same sections, for a quick look. |
 

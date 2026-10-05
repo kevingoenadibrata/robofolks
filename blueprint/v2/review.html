@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>robofolks v2 review</title>
+<!--
+  A review bench for the v2 implementation. It imports the real package from
+  ../../src, so it always shows what the code does now, and 1.x from
+  ./core-v1.js for the seed comparison. ES modules need a server:
+
+    python3 -m http.server 8742      (from the repo root)
+    open http://localhost:8742/blueprint/v2/review.html
+
+  Verdicts are kept in this browser; "Copy review" puts them on the clipboard
+  as Markdown to paste back into a conversation or an issue.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1d2021; --panel: #282828; --cell: #32302f; --line: #3c3836;
+    --text: #ebdbb2; --muted: #a89984; --accent: #8ec07c; --warn: #fabd2f; --bad: #fb4934;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 'Geist Mono', ui-monospace, monospace; }
+  header { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center;
+    padding: 12px 16px; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+  h1, h2, h3 { font-family: 'Chakra Petch', system-ui, sans-serif; font-weight: 600; margin: 0; }
+  h1 { font-size: 20px; }
+  h1 small { color: var(--muted); font-weight: 500; font-size: 13px; margin-left: 8px; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 13px; }
+  nav a:hover { color: var(--text); }
+  .spacer { flex: 1; }
+  button, select, input { font: inherit; color: var(--text); background: var(--cell); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; }
+  button { cursor: pointer; }
+  button:hover { border-color: var(--muted); }
+  button.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 500; }
+  label { color: var(--muted); font-size: 12px; display: grid; gap: 3px; }
+  main { max-width: 1280px; margin: 0 auto; padding: 8px 16px 80px; }
+  section { padding: 28px 0 8px; border-bottom: 1px solid var(--line); }
+  section > h2 { font-size: 18px; margin-bottom: 4px; }
+  .lede { color: var(--muted); max-width: 820px; margin: 0 0 16px; }
+  .lede code, p code { color: var(--text); }
+  .robot { width: 72px; aspect-ratio: 36 / 44; display: block; }
+  .robot svg { display: block; width: 100%; height: 100%; }
+  .big .robot { width: 160px; }
+  .grid { display: grid; gap: 2px; overflow-x: auto; }
+  .row { display: contents; }
+  .head { color: var(--muted); font-size: 12px; padding: 4px 6px; align-self: end; }
+  .name { padding: 8px 10px; background: var(--panel); display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 150px; }
+  .name b { font-weight: 500; }
+  .name span { color: var(--muted); font-size: 12px; }
+  .cell { background: var(--cell); display: grid; place-items: center; padding: 6px; }
+  .verdict { background: var(--panel); padding: 8px; display: grid; gap: 6px; align-content: center; min-width: 210px; }
+  .verdict .opts { display: flex; gap: 4px; }
+  .verdict .opts button { flex: 1; padding: 3px 6px; font-size: 12px; }
+  .verdict .opts button[aria-pressed="true"][data-v="ok"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .verdict .opts button[aria-pressed="true"][data-v="change"] { background: var(--warn); color: var(--bg); border-color: var(--warn); }
+  .verdict .opts button[aria-pressed="true"][data-v="drop"] { background: var(--bad); color: var(--bg); border-color: var(--bad); }
+  .verdict textarea { font: 12px/1.4 'Geist Mono', monospace; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 7px; resize: vertical; min-height: 30px; }
+  .card { background: var(--panel); border-radius: 8px; padding: 16px; display: grid; gap: 12px; }
+  .cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+  .pair { display: flex; gap: 10px; flex-wrap: wrap; }
+  .pair figure { margin: 0; background: var(--cell); border-radius: 6px; padding: 8px; display: grid; justify-items: center; gap: 4px; }
+  figcaption { color: var(--muted); font-size: 12px; text-align: center; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 16px; }
+  .play { display: flex; flex-wrap: wrap; gap: 16px; align-items: start; }
+  .stat { color: var(--muted); font-size: 12px; }
+  .stat b { color: var(--text); font-weight: 500; }
+  table { border-collapse: collapse; font-size: 13px; }
+  td, th { padding: 4px 12px 4px 0; text-align: left; }
+  th { color: var(--muted); font-weight: 400; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .over { color: var(--warn); }
+  .toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--accent); color: var(--bg); padding: 8px 14px; border-radius: 6px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.show { opacity: 1; }
+  .error { background: #3c1f1e; border: 1px solid var(--bad); padding: 12px 16px; border-radius: 8px; margin: 16px 0; }
+  @media (max-width: 640px) { .verdict { min-width: 160px; } .name { min-width: 110px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>robofolks v2 <small>review bench</small></h1>
+  <nav>
+    <a href="#play">Playground</a><a href="#views">Side &amp; back</a><a href="#float">Float</a><a href="#stills">Stills</a>
+    <a href="#concerns">Concerns</a><a href="#seeds">Seeds 1.x → 2.0</a><a href="#sizes">SVG sizes</a>
+  </nav>
+  <span class="spacer"></span>
+  <span class="stat" id="tally"></span>
+  <button id="pause">Pause</button>
+  <button class="primary" id="copy">Copy review</button>
+</header>
+<main>
+  <div id="boot" class="error" hidden></div>
+
+  <section id="play">
+    <h2>Playground</h2>
+    <p class="lede">Any robot, any state, with its walk cycle in all four views. Everything on
+      this page is the animated SVG (CSS, no timer), the way <code>&lt;robo-folk&gt;</code>
+      shows it by default.</p>
+    <div class="controls" id="play-controls"></div>
+    <div class="play">
+      <div class="big"><div class="robot" id="play-main"></div></div>
+      <div class="pair" id="play-walk"></div>
+      <div class="stat" id="play-info"></div>
+    </div>
+  </section>
+
+  <section id="views">
+    <h2>Side &amp; back views</h2>
+    <p class="lede">The prototype only drew the front, so every side and back view of a new part
+      was designed during implementation. Each row is one option on a walker (front, back, left,
+      right), walking. Judge the left and right columns hardest. Notable calls: <code>horns</code>
+      from the side is one centred horn; <code>bar</code> floors at x&nbsp;12&ndash;19 from the side;
+      <code>plug</code> and <code>floating</code> ears are seen face on; <code>stripe</code> and
+      <code>zigzag</code> run round the back under the battery pack; <code>tuxedo</code> doesn't
+      show from behind.</p>
+    <div class="grid" id="views-grid"></div>
+  </section>
+
+  <section id="float">
+    <h2>Float walk cycle &amp; builds</h2>
+    <p class="lede">Every build's walk, plus the float on each head. The float has no legs, so its
+      &ldquo;walk&rdquo; is a drift: it bobs <code>[0,-1,-2,-1]</code>, its arms sway and its
+      plume flickers; from the side the arm and plume trail behind it.</p>
+    <div class="grid" id="float-grid"></div>
+  </section>
+
+  <section id="stills">
+    <h2>Reduced-motion stills</h2>
+    <p class="lede">Under <code>prefers-reduced-motion</code> a robot holds tick 0, and tick 0 is
+      shifted by each seed's phase, so the same state freezes on different frames for different
+      robots. Each column is a seed with a different phase. A state passes if <em>every</em> still
+      in its row says what the state is without motion.</p>
+    <div class="grid" id="stills-grid"></div>
+  </section>
+
+  <section id="concerns">
+    <h2>Concerns</h2>
+    <p class="lede">The open questions from the plan and from implementation, each with the robots
+      that answer it.</p>
+    <div class="cards" id="concerns-cards"></div>
+  </section>
+
+  <section id="seeds">
+    <h2>Seeds, 1.x → 2.0</h2>
+    <p class="lede">The full reshuffle means every seed gets a new robot. These are 1.x (frozen in
+      <code>core-v1.js</code>) beside 2.0 for the seeds in the test suite, working. The
+      question is whether anyone with an avatar they're attached to needs a migration note louder
+      than the changelog.</p>
+    <div class="grid" id="seeds-grid"></div>
+  </section>
+
+  <section id="sizes">
+    <h2>Animated SVG sizes</h2>
+    <p class="lede">The largest animated SVG per state over 60 random robots, against the test
+      budget (40&nbsp;KB, 50&nbsp;KB for <code>celebrate</code>).</p>
+    <div id="sizes-table"></div>
+  </section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script type="module">
+let core, animated, dom, v1;
+try {
+  [core, animated, dom, v1] = await Promise.all([
+    import('../../src/core.js'), import('../../src/animated.js'), import('../../src/dom.js'), import('./core-v1.js'),
+  ]);
+} catch (e) {
+  const box = document.getElementById('boot');
+  box.hidden = false;
+  box.innerHTML = `<b>Couldn't load the package.</b> This page imports <code>../../src</code> as ES modules,
+    which browsers only allow over http. From the repo root run <code>python3 -m http.server 8742</code>
+    and open <code>http://localhost:8742/blueprint/v2/review.html</code>.<br><br><code>${e.message}</code>`;
+  throw e;
+}
+const { FOLK_PARTS, FOLK_PART_NAMES, FOLK_STATES, FOLK_VIEWS, FOLK_BODY_NAMES, folkTraits, folkSvg } = core;
+const { folkAnimatedSvg } = animated;
+const { mountFolk } = dom;
+
+const $ = (sel) => document.querySelector(sel);
+const el = (tag, props = {}, ...kids) => {
+  const n = Object.assign(document.createElement(tag), props);
+  for (const k of kids) n.append(k);
+  return n;
+};
+const robotBox = () => el('div', { className: 'robot' });
+// Robots are animated SVGs (CSS, like <robo-folk>'s default), so Pause can
+// freeze them all with one stylesheet. clockRobot uses the shared JS clock.
+const robot = (traits, state = 'active', view = null) => { const b = robotBox(); b.innerHTML = folkAnimatedSvg(traits, state, { view }); return b; };
+const clockRobot = (traits, state) => { const b = robotBox(); mountFolk(b, traits, state); return b; };
+const still = (traits, state, tick = 0) => { const b = robotBox(); b.innerHTML = folkSvg(traits, state, tick); return b; };
+const fixed = (parts, phase = 0) => ({ ...folkTraits('review', parts), phase });
+
+/* ---------- verdicts, kept in this browser ---------- */
+const KEY = 'robofolks-v2-review';
+let verdicts = {};
+try { verdicts = JSON.parse(localStorage.getItem(KEY)) ?? {}; } catch { verdicts = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(verdicts)); } catch {} tally(); };
+const ITEMS = []; // [id, section, label] in page order, for the export
+function verdict(id, section, label) {
+  ITEMS.push([id, section, label]);
+  const v = verdicts[id] ?? {};
+  const box = el('div', { className: 'verdict' });
+  const opts = el('div', { className: 'opts' });
+  for (const [val, text] of [['ok', 'OK'], ['change', 'Change'], ['drop', 'Drop']]) {
+    const b = el('button', { textContent: text, type: 'button' });
+    b.dataset.v = val;
+    b.setAttribute('aria-pressed', String(v.v === val));
+    b.onclick = () => {
+      const cur = verdicts[id] ?? {};
+      cur.v = cur.v === val ? undefined : val;
+      verdicts[id] = cur;
+      for (const o of opts.children) o.setAttribute('aria-pressed', String(o.dataset.v === cur.v));
+      save();
+    };
+    opts.append(b);
+  }
+  const note = el('textarea', { placeholder: 'note (optional)', value: v.note ?? '', rows: 1 });
+  note.oninput = () => { verdicts[id] = { ...(verdicts[id] ?? {}), note: note.value }; save(); };
+  box.append(opts, note);
+  return box;
+}
+function tally() {
+  const done = ITEMS.filter(([id]) => verdicts[id]?.v).length;
+  $('#tally').textContent = `${done}/${ITEMS.length} reviewed`;
+}
+
+/* ---------- playground ---------- */
+{
+  const state = { seed: 'kevingo', st: 'active' };
+  const controls = $('#play-controls');
+  const seed = el('input', { value: state.seed, size: 14 });
+  controls.append(el('label', {}, 'seed', seed));
+  const selects = {};
+  const options = { body: FOLK_BODY_NAMES, ...FOLK_PARTS };
+  for (const [part, list] of Object.entries(options)) {
+    const s = el('select');
+    s.append(el('option', { value: '', textContent: '(seed)' }));
+    for (const o of list) s.append(el('option', { value: o, textContent: FOLK_PART_NAMES[part]?.[o] ?? o }));
+    selects[part] = s;
+    controls.append(el('label', {}, part, s));
+  }
+  const st = el('select');
+  for (const s of FOLK_STATES) st.append(el('option', { value: s, textContent: s }));
+  controls.append(el('label', {}, 'state', st));
+  const reroll = el('button', { textContent: 'Random seed', type: 'button' });
+  controls.append(reroll);
+
+  const walk = FOLK_VIEWS.map((view) => {
+    const fig = el('figure', {}, robotBox(), el('figcaption', { textContent: view }));
+    $('#play-walk').append(fig);
+    return { view, box: fig.firstChild };
+  });
+  const draw = () => {
+    const overrides = Object.fromEntries(Object.entries(selects).filter(([, s]) => s.value).map(([p, s]) => [p, s.value]));
+    const traits = folkTraits(seed.value, overrides);
+    const svg = folkAnimatedSvg(traits, st.value);
+    $('#play-main').innerHTML = svg;
+    for (const w of walk) w.box.innerHTML = folkAnimatedSvg(traits, 'active', { view: w.view });
+    const body = FOLK_BODY_NAMES[core.FOLK_BODIES.indexOf(traits.body)];
+    $('#play-info').innerHTML = [['body', body], ...Object.keys(FOLK_PARTS).map((p) => [p, traits[p]]), ['phase', traits.phase],
+      ['animated SVG', `${(svg.length / 1024).toFixed(1)} KB`], ['loop', `${animated.FOLK_LOOP_TICKS[st.value]} ticks`]]
+      .map(([k, v]) => `${k.padEnd(9, ' ').replaceAll(' ', '&nbsp;')} <b>${v}</b>`).join('<br>');
+  };
+  seed.oninput = draw;
+  st.onchange = draw;
+  for (const s of Object.values(selects)) s.onchange = draw;
+  reroll.onclick = () => { seed.value = Math.random().toString(36).slice(2, 9); draw(); };
+  st.value = state.st;
+  draw();
+}
+
+/* ---------- side and back views ---------- */
+{
+  const grid = $('#views-grid');
+  grid.style.gridTemplateColumns = 'auto repeat(4, auto) 1fr';
+  grid.append(el('div'), ...FOLK_VIEWS.map((v) => el('div', { className: 'head', textContent: v })), el('div', { className: 'head', textContent: 'verdict' }));
+  const rows = [];
+  for (const part of ['antenna', 'ears', 'chest', 'head', 'eyes']) {
+    for (const o of FOLK_PARTS[part]) rows.push([part, o]);
+  }
+  for (const [part, o] of rows) {
+    const traits = fixed({ build: 'walker', body: 'Cream', [part]: o, ...(part === 'chest' ? {} : { chest: 'lights' }) });
+    grid.append(
+      el('div', { className: 'name' }, el('b', { textContent: `${part}: ${o}` }), el('span', { textContent: FOLK_PART_NAMES[part][o] })),
+      ...FOLK_VIEWS.map((v) => el('div', { className: 'cell' }, robot(traits, 'active', v))),
+      verdict(`view:${part}:${o}`, 'Side & back views', `${part} ${o}`),
+    );
+  }
+}
+
+/* ---------- float and builds ---------- */
+{
+  const grid = $('#float-grid');
+  grid.style.gridTemplateColumns = 'auto repeat(4, auto) 1fr';
+  grid.append(el('div'), ...FOLK_VIEWS.map((v) => el('div', { className: 'head', textContent: v })), el('div', { className: 'head', textContent: 'verdict' }));
+  const rows = [
+    ...FOLK_PARTS.build.map((b) => [`build: ${b}`, { build: b }]),
+    ...FOLK_PARTS.head.slice(1).map((h) => [`float, head ${h}`, { build: 'float', head: h }]),
+    ['float, bar + floating', { build: 'float', antenna: 'bar', ears: 'floating', chest: 'stripe' }],
+    ['ball, taper + tuxedo', { build: 'ball', head: 'taper', chest: 'tuxedo' }],
+  ];
+  for (const [name, parts] of rows) {
+    const traits = fixed({ body: 'Orange', ...parts });
+    grid.append(
+      el('div', { className: 'name' }, el('b', { textContent: name })),
+      ...FOLK_VIEWS.map((v) => el('div', { className: 'cell' }, robot(traits, 'active', v))),
+      verdict(`walk:${name}`, 'Float & builds', name),
+    );
+  }
+}
+
+/* ---------- reduced-motion stills ---------- */
+{
+  const grid = $('#stills-grid');
+  const seeds = [];
+  for (let i = 0; seeds.length < 8 && i < 500; i++) {
+    const s = `still-${i}`;
+    const t = folkTraits(s);
+    if (!seeds.some((x) => x.t.phase % 24 === t.phase % 24) && !seeds.some((x) => x.t.build === t.build && seeds.length < 4)) seeds.push({ s, t });
+  }
+  grid.style.gridTemplateColumns = `auto repeat(${seeds.length}, auto) 1fr`;
+  grid.append(el('div'), ...seeds.map(({ t }) => el('div', { className: 'head', textContent: `phase ${t.phase}` })), el('div', { className: 'head', textContent: 'verdict' }));
+  for (const st of FOLK_STATES) {
+    grid.append(
+      el('div', { className: 'name' }, el('b', { textContent: st }), el('span', { textContent: `loop ${animated.FOLK_LOOP_TICKS[st]}` })),
+      ...seeds.map(({ t }) => el('div', { className: 'cell' }, still(t, st))),
+      verdict(`still:${st}`, 'Reduced-motion stills', st),
+    );
+  }
+}
+
+/* ---------- concerns ---------- */
+{
+  const cards = $('#concerns-cards');
+  const card = (id, title, text, figures) => {
+    const pair = el('div', { className: 'pair' });
+    for (const [caption, node] of figures) pair.append(el('figure', {}, node, el('figcaption', { innerHTML: caption })));
+    cards.append(el('div', { className: 'card' }, el('h3', { textContent: title }), el('p', { className: 'lede', innerHTML: text, style: 'margin:0' }), pair, verdict(`concern:${id}`, 'Concerns', title)));
+  };
+  const w = fixed({ build: 'walker', body: 'Blue' });
+  card('surprised', 'Is surprised distinct enough from needs?',
+    'Both jump and throw their arms up. Surprised has ring eyes in its own colour, no <code>!</code>, and freezes after the start; needs keeps hopping. If they blur on a busy dashboard, the plan\'s next lever is a one-shot jump that settles.',
+    ['walker', 'tank', 'ball', 'float'].flatMap((b) => [[`${b}<br>needs`, robot(fixed({ build: b, body: 'Blue' }), 'needs')], [`${b}<br>surprised`, robot(fixed({ build: b, body: 'Blue' }), 'surprised')]]));
+  card('silent', 'A robot that can\'t show it\'s talking',
+    'You chose no fallback: <code>mouth: none</code> with a chest that has no lights has no talking cue while working. Here it is beside one with a mouth and one with chest lights.',
+    [['none + plain chest', robot(fixed({ mouth: 'none', chest: 'none' }))], ['none + tuxedo', robot(fixed({ mouth: 'none', chest: 'tuxedo' }))],
+      ['line + plain chest', robot(fixed({ mouth: 'line', chest: 'none' }))], ['none + lights', robot(fixed({ mouth: 'none', chest: 'lights' }))]]);
+  card('destroyed-ball', 'Destroyed on a ball',
+    'The head is knocked a column off, and on the ball that moves the sphere\'s rim beside the head too. Does it read as a loose head, or a smeared ball? The fix would be to shift the head spans only.',
+    ['ball', 'walker', 'tank', 'float'].map((b) => [b, robot(fixed({ build: b, body: 'Orange' }), 'destroyed')]));
+  card('mouths-in-states', 'States draw their own mouth',
+    'Angry\'s frown, surprised\'s o and celebrate\'s grin appear even on a robot whose <code>mouth</code> is <code>none</code>. The alternative keeps it mouthless and loses the frown.',
+    ['angry', 'surprised', 'celebrate', 'confused'].map((s) => [`mouth none<br>${s}`, robot(fixed({ mouth: 'none' }), s)]));
+  card('needs-glint', 'The alert keeps 1.x\'s eye glint',
+    'The prototype dropped the glint from the yellow alert eyes; the implementation keeps it, as 1.x had. One state per eye shape.',
+    FOLK_PARTS.eyes.map((e) => [e, robot(fixed({ eyes: e }), 'needs')]));
+  card('periods', 'Rounded loop periods',
+    'Thinking and destroyed now loop in 48 ticks, confused and celebrate in 24. Watch for anything that now looks too regular: the thinking visor scan and ball creep slowed, destroyed sparks and twitch tightened.',
+    [['thinking<br>visor', robot(fixed({ eyes: 'visor' }), 'thinking')], ['thinking<br>ball', robot(fixed({ build: 'ball', chest: 'lights' }), 'thinking')],
+      ['destroyed', robot(fixed({}), 'destroyed')], ['confused<br>ball', robot(fixed({ build: 'ball', chest: 'core' }), 'confused')], ['celebrate', robot(fixed({}), 'celebrate')]]);
+  card('float-bob', 'Float bob slowed',
+    'The float now bobs a step every 3 ticks working and every 4 idle (the prototype used 2), so it fits the existing loops. Beside a walker for pace.',
+    [['float working', robot(fixed({ build: 'float' }), 'active')], ['float idle', robot(fixed({ build: 'float' }), 'waiting')], ['walker working', robot(w, 'active')]]);
+  card('css-vs-clock', 'Angry shake in the animated SVG',
+    '<code>dx</code> is new: the CSS animation now translates sideways as well as up. Left is the animated SVG, right the shared clock: the same moves, though they may run out of step since they start at different moments. Pause doesn\'t stop the clock one.',
+    [['animated SVG', robot(fixed({ build: 'tank' }), 'angry')], ['clock', clockRobot(fixed({ build: 'tank' }), 'angry')]]);
+}
+
+/* ---------- seeds ---------- */
+{
+  const grid = $('#seeds-grid');
+  const seeds = ['kevingo', 'ada', 'grace', 'linus', 'octocat', 'claude', '/Users/kevingo/Projects/agenthub', '/Users/kevingo/Projects/cellar', 'team-alpha', 'agent-1', 'user@example.com', '🤖'];
+  grid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(200px, 1fr))';
+  grid.style.gap = '8px';
+  for (const s of seeds) {
+    const old = robotBox();
+    old.innerHTML = v1.folkSvg(v1.folkTraits(s), 'active', 1);
+    const now = robot(folkTraits(s), 'active');
+    grid.append(el('div', { className: 'card', style: 'padding:10px;gap:6px' },
+      el('div', { className: 'stat', textContent: s.length > 26 ? `…${s.slice(-25)}` : s }),
+      el('div', { className: 'pair' }, el('figure', {}, old, el('figcaption', { textContent: '1.x' })), el('figure', {}, now, el('figcaption', { textContent: '2.0' })))));
+  }
+  const v = verdict('seeds:migration', 'Seeds', 'Full reshuffle needs only a changelog note');
+  v.prepend(el('div', { className: 'stat', textContent: 'Is a changelog note enough?' }));
+  grid.append(v);
+}
+
+/* ---------- sizes ---------- */
+{
+  let seed = 11;
+  const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
+  const max = {};
+  const run = () => {
+    for (let i = 0; i < 60; i++) {
+      const parts = Object.fromEntries(Object.entries(FOLK_PARTS).map(([k, v]) => [k, v[Math.floor(rnd() * v.length)]]));
+      const t = folkTraits(`size-${i}`, parts);
+      for (const st of FOLK_STATES) {
+        const n = folkAnimatedSvg(t, st).length;
+        if (!max[st] || n > max[st].n) max[st] = { n, parts };
+      }
+    }
+    const rows = FOLK_STATES.map((st) => {
+      const budget = st === 'celebrate' ? 50_000 : 40_000;
+      const { n, parts } = max[st];
+      return `<tr><td>${st}</td><td class="num ${n > budget * 0.9 ? 'over' : ''}">${(n / 1024).toFixed(1)} KB</td><td class="num">${budget / 1000} KB</td><td class="stat">${parts.build}, ${parts.antenna}, ${parts.ears}, ${parts.chest}</td></tr>`;
+    }).join('');
+    $('#sizes-table').innerHTML = `<table><tr><th>state</th><th>largest</th><th>budget</th><th>worst robot</th></tr>${rows}</table>`;
+    const v = verdict('sizes:celebrate', 'SVG sizes', 'celebrate at ~43 KB with a 50 KB budget');
+    v.prepend(el('div', { className: 'stat', textContent: 'Celebrate\'s size: acceptable, or cut confetti?' }));
+    v.style.maxWidth = '420px';
+    v.style.marginTop = '12px';
+    $('#sizes-table').append(v);
+    tally();
+  };
+  (globalThis.requestIdleCallback ?? setTimeout)(run);
+}
+
+/* ---------- pause and export ---------- */
+{
+  // Pausing holds every animated SVG where it is.
+  const btn = $('#pause');
+  let paused = false;
+  const style = el('style', { textContent: 'svg *{animation-play-state:paused!important}' });
+  btn.onclick = () => {
+    paused = !paused;
+    btn.textContent = paused ? 'Play' : 'Pause';
+    if (paused) document.head.append(style); else style.remove();
+  };
+}
+$('#copy').onclick = async () => {
+  const lines = ['# robofolks v2 review', ''];
+  let section = null;
+  for (const [id, sec, label] of ITEMS) {
+    const v = verdicts[id];
+    if (!v?.v && !v?.note) continue;
+    if (sec !== section) { lines.push('', `## ${sec}`); section = sec; }
+    lines.push(`- **${label}**: ${v.v ?? 'no verdict'}${v.note ? ` — ${v.note.trim()}` : ''}`);
+  }
+  const undecided = ITEMS.filter(([id]) => !verdicts[id]?.v).length;
+  lines.push('', `_${ITEMS.length - undecided} of ${ITEMS.length} reviewed._`);
+  const text = lines.join('\n');
+  try { await navigator.clipboard.writeText(text); toast('Review copied as Markdown'); }
+  catch { console.log(text); toast('Clipboard blocked; the review is in the console'); }
+};
+function toast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 1800);
+}
+tally();
+</script>
+</body>
+</html>
