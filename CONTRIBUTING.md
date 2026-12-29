@@ -78,7 +78,7 @@ two descriptions of the same animation have to stay in step.
 | `src/*.d.ts` | Hand-written types, one per entry point. |
 | `test/` | Node's built-in test runner; `test/browser/` drives headless Chrome. |
 | `docs/` | The GitHub Pages demo, plus the README images. |
-| `blueprint/` | Design work for v2. Not published — `files` is `["src"]`. |
+| `blueprint/` | The design work behind v2. Not published — `files` is `["src"]`. |
 | `scripts/make-images.js` | Regenerates the README images. |
 
 Keep `src/core.js` pure. Anything that needs a window, a timer or a document
@@ -115,12 +115,12 @@ loads the published package from unpkg (`robofolks@1`), not the local `src/`,
 so a change to the library shows up there only after a release. Keep
 `docs/llms.txt` in step when the page's description of the package changes.
 
-## v2 work
+## The v2 blueprint
 
-`blueprint/v2/` settles what v2's robots look like before any drawing code
-moves, because every such change is a major bump. Read `blueprint/v2/plan.md`
-first — it holds the approved options, the rejected ones with reasons, and the
-order the work should land in. `npm run blueprint` regenerates the prototype.
+`blueprint/v2/` is where v2's look was settled before any drawing code moved,
+because every such change is a major bump. `blueprint/v2/plan.md` holds the
+approved options and the rejected ones with reasons, so read it before
+proposing a new part. `npm run blueprint` regenerates the prototype.
 Nothing in that directory ships.
 
 ## Pull requests

@@ -27,16 +27,16 @@ no differences beyond the deviations listed below).
 - [x] `celebrate angry confused thinking surprised destroyed`, glyphs, per-state colours, crack, `chin`/`gone` arms
 - [x] Periods rounded; `FOLK_LOOP_TICKS` per state (verified to loop)
 - [x] `STATE_LABELS`, `FolkState` in `.d.ts`
-- [ ] Reduced-motion stills: check each state's tick-0 frame reads on its own (it's offset by the seed's phase)
+- [x] Reduced-motion stills: each state's tick-0 frame reads on its own, checked across builds and phases. Weakest: `thinking` between dots on a ball (no arms), and `destroyed` when its eyes have flickered off
 
 ## 10. Surface and release
 - [x] `FOLK_PARTS`, `FOLK_PART_NAMES`, overrides, `.d.ts` types
 - [x] CLI `--head --eyes --eye-color --mouth`; element attributes (`eye-color`); React labels
 - [x] Snapshot cases: every option on every build, head × eyes/antenna/ears, every paint
-- [ ] Type-check the `.d.ts` files (no `tsc` in devDependencies)
-- [ ] `npm run test:browser`
-- [ ] `npm run images`, demo page (`docs/`), README, CHANGELOG with a migration note
-- [ ] Version 2.0.0
+- [x] Type-check the `.d.ts` files (by hand, `--strict`; no `tsc` in devDependencies)
+- [x] `npm run test:browser`, with and without reduced motion
+- [x] `npm run images`, demo page (`docs/`), README, CHANGELOG with a migration note
+- [x] Version 2.0.0
 
 ## Where the implementation departs from the prototype
 - `needs` keeps v1's eye glint.

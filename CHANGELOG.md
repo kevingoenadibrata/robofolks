@@ -4,6 +4,37 @@ All notable changes are listed here. The rule the versions follow is in
 [Stability](README.md#stability): a seed keeps its robot for the life of a
 major version.
 
+## 2.0.0 — 2026-12-29
+
+More ways for a robot to look: 1,317,120 combinations, up from 567.
+
+**Breaking: every seed now picks a different robot.** To keep the robots you
+have, stay on `robofolks@1`. The rest of the migration notes are in
+[Upgrading from 1.x](README.md#upgrading-from-1x).
+
+- A fourth build, `float`, which hovers on a plume.
+- New parts: `head` (`box`, `round`, `cone`, `taper`), `eyes` (`wide`, `dot`,
+  `slant`, `visor`), `eyeColor` (`green`, `aqua`, `sand`) and `mouth` (`line`,
+  `zigzag`, `grin`, `none`).
+- More options for the parts there were: antennas `none`, `bulb`, `horns` and
+  `bar`; ears `plug` and `floating`; chests `none`, `stripe`, `zigzag` and
+  `tuxedo`. The `dome` antenna is redrawn.
+- Six new states: `celebrate`, `angry`, `confused`, `thinking`, `surprised` and
+  `destroyed`.
+- `needs` hops with a wind-up.
+- `<robo-folk>` takes `head`, `eyes`, `eye-color` and `mouth` attributes, and
+  the CLI `--head`, `--eyes`, `--eye-color` and `--mouth`.
+- **Breaking:** `folkColors(traits, state, frame)` replaces
+  `folkColors(traits, state, light, lit)`.
+- **Breaking:** frames have a horizontal offset, `dx`, beside `dy`, and more
+  kinds of glyph. Only code that draws frames itself needs to change.
+- Traits saved from 1.x still draw the same robot, apart from the `dome`
+  antenna and the `needs` hop: each missing part gets its first option.
+
+## 1.0.1 — 2026-09-28
+
+- Shut eyes no longer let the background show through the visor.
+
 ## 1.0.0 — 2026-09-21
 
 The API and the seed-to-robot mapping are settled. Nothing about the robots

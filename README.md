@@ -8,17 +8,21 @@ Seeded, animated pixel-robot avatars, in one dependency-free package.
 **[Demo Page →](https://kevingoenadibrata.github.io/robofolks/)**
 
 <p align="center">
-  <img src="docs/robots.svg" alt="Five pixel robots: an orange walker working, a blue tank working, a pink ball with a ! over its head, a lime walker dozing with z's, a cream tank walking" width="564" />
+  <img src="docs/robots.svg" alt="Five pixel robots: an orange walker working, a blue float hovering on its plume, a pink ball with a ! over its head, a lime walker dozing with z's, a cream tank walking" width="564" />
 </p>
 
 Any string — a username, an email, a project path — always produces the same
-robot: paint, build (walker, tank, ball), antenna, ears and chest panel. They
-animate by themselves: working, idle, needing you, or walking in four
+robot: paint, build (walker, tank, ball, float), head, eyes, mouth, antenna,
+ears and chest panel, 1,317,120 combinations in all. They animate by
+themselves: working, idle, needing you, six moods more, or walking in four
 directions.
 
-- **No dependencies**, about 25 kB packed.
+> **Coming from 1.x?** Every seed picks a new robot in 2.0. See
+> [Upgrading](#upgrading-from-1x).
+
+- **No dependencies**, about 37 kB packed.
 - **Animated SVGs that need no JavaScript**, so they work in `<img>`, READMEs
-  and docs. 1–3 kB gzipped.
+  and docs. 1–4 kB gzipped.
 - **A web component**, a React component, a DOM helper, PNGs, sprite sheets
   and a CLI — all on the same drawing code.
 - **Quiet under `prefers-reduced-motion`**: robots hold still.
@@ -27,10 +31,42 @@ directions.
 ## States
 
 <p align="center">
-  <img src="docs/states.svg" alt="The same robot working, needing attention, and idle" width="336" />
+  <img src="docs/states.svg" alt="The same robot in all nine states, three to a row: working, needing attention, idle; celebrating, angry, confused; thinking, surprised, destroyed" width="336" />
 </p>
 
-Left to right: `active` (working), `needs` (needs you), `waiting` (idle).
+Left to right, top to bottom:
+
+| State | Shows |
+| --- | --- |
+| `active` | working |
+| `needs` | needs you: yellow eyes, a `!`, hopping |
+| `waiting` | idle, dozing (the default) |
+| `celebrate` | done: happy eyes, hops and confetti |
+| `angry` | red eyes, trembling, steam |
+| `confused` | darting eyes and a `?` |
+| `thinking` | looking up, a hand to its chin, `...` |
+| `surprised` | a jump, then a stare |
+| `destroyed` | crashed or failed for good: X eyes, a cracked screen, smoke |
+
+## Parts
+
+The seed picks one of each. Any of them can be set by hand instead.
+
+| Part | Options |
+| --- | --- |
+| `body` | `Orange`, `Pink`, `Blue`, `Cream`, `Red`, `Lime`, `Dark gray` |
+| `build` | `walker`, `tank`, `ball`, `float` |
+| `head` | `box`, `round`, `cone`, `taper` |
+| `eyes` | `wide`, `dot`, `slant`, `visor` |
+| `eyeColor` | `green`, `aqua`, `sand` |
+| `mouth` | `line`, `zigzag`, `grin`, `none` |
+| `antenna` | `mast`, `twin`, `dome`, `none`, `bulb`, `horns`, `bar` |
+| `ears` | `bolt`, `fin`, `none`, `plug`, `floating` |
+| `chest` | `lights`, `core`, `grille`, `none`, `stripe`, `zigzag`, `tuxedo` |
+
+`eyeColor` is `eye-color` as an attribute of `<robo-folk>` and `--eye-color`
+on the command line. Some states use their own eye colour: `needs` is always
+yellow, `angry` red.
 
 ## Install
 
@@ -86,7 +122,7 @@ Mounted by hand in a page and animating:
 import { mountFolk, setFolkState } from 'robofolks/dom';
 
 const folk = mountFolk(document.getElementById('me'), 'kevingo', 'active');
-setFolkState(folk, 'needs'); // 'active' | 'needs' | 'waiting'
+setFolkState(folk, 'needs'); // any of the nine states
 ```
 
 Without a bundler, point an import map at the two modules:
@@ -120,8 +156,8 @@ frame — with `--meta` giving the frame layout for a game engine's atlas:
 ### `robofolks`
 
 - `folkTraits(seed, overrides?)`: the robot for `seed`. `overrides` like
-  `{ body: 'Blue', build: 'tank' }` win over the seed's picks; unknown values
-  are ignored.
+  `{ body: 'Blue', build: 'tank', eyeColor: 'aqua' }` win over the seed's picks;
+  unknown values are ignored.
 - `folkSvg(traits, state, tick)`: one animation frame as an SVG string.
 - `folkWalkSvg(traits, view, frame)`: one walk-cycle frame (`front` | `back` |
   `left` | `right`).
@@ -129,13 +165,14 @@ frame — with `--meta` giving the frame layout for a game engine's atlas:
   animation loop as one self-contained SVG string, played by CSS keyframes.
   It holds its first frame under `prefers-reduced-motion`, and its class names
   are unique to the drawing, so several can sit inline in one page. About
-  6–22 kB, or 1–3 kB gzipped. `scale` is pixels per grid unit (default 4, so
-  144×176).
+  4–43 kB, or 1–4 kB gzipped; `celebrate` is the largest. `scale` is pixels
+  per grid unit (default 4, so 144×176).
 - `FOLK_LOOP_TICKS`: how many ticks each animation takes to loop.
 - `paintFolkSheet(canvas, traits, scale?)`: a 4×4 walk-cycle sprite sheet on
   any canvas with a 2D context.
 - `folkFrame`, `folkWalkFrame`, `folkColors`, `eachFolkRect`: the raw pixel grid,
-  for drawing robots some other way.
+  for drawing robots some other way. `folkColors(traits, state, frame)` takes
+  the frame being drawn; move the drawing by the frame's `dx` and `dy`.
 - `FOLK_PARTS`, `FOLK_PART_NAMES`, `FOLK_BODY_NAMES`, `FOLK_BODIES`, `FOLK_STATES`,
   `FOLK_VIEWS`: every option, for building an editor.
 - `FOLK_TICK_MS`: how long one animation tick lasts.
@@ -162,10 +199,10 @@ registers nothing, so server rendering is safe.
 | Attribute | Values |
 | --- | --- |
 | `seed` | any string |
-| `state` | `active`, `needs`, `waiting` (default) |
+| `state` | any of the nine [states](#states); default `waiting` |
 | `view` | `front`, `back`, `left`, `right`: walk that way instead of showing a state |
 | `motion` | `css` (default): the animated SVG, no timer. `clock`: the shared clock from `robofolks/dom`, in step with other clock robots, and state changes carry on mid-animation. `none`: the first frame. |
-| `body`, `build`, `antenna`, `ears`, `chest` | parts picked by hand |
+| `body`, `build`, `head`, `eyes`, `eye-color`, `mouth`, `antenna`, `ears`, `chest` | [parts](#parts) picked by hand |
 
 - `seed`, `state`, `view` and `motion` are also properties; `traits` is the
   robot being shown.
@@ -209,7 +246,7 @@ Works on React 18 and 19. React is an optional peer dependency.
 | --- | --- |
 | `seed` | any string |
 | `traits` | a robot to show instead of a seed's, from `folkTraits` |
-| `state` | `active`, `needs`, `waiting` (default) |
+| `state` | any of the nine [states](#states); default `waiting` |
 | `view` | walk this way instead of showing a state |
 | `motion` | `css` (default), `clock`, `none`, as for the element |
 | `size` | CSS width; default 72 |
@@ -239,8 +276,9 @@ robofolks info  <seed> [--json]    which robot a seed picks
 ```
 
 Options: `-o/--out`, `-s/--state`, `-v/--view`, `--scale`, `--tick`,
-`--still`, `--meta`, and `--body`, `--build`, `--antenna`, `--ears`,
-`--chest` to pick parts by hand. `robofolks --help` lists them with their
+`--still`, `--meta`, and `--body`, `--build`, `--head`, `--eyes`,
+`--eye-color`, `--mouth`, `--antenna`, `--ears`, `--chest` to pick
+[parts](#parts) by hand. `robofolks --help` lists them with their
 values. Without `--out`, text goes to stdout and images can be piped.
 
 ## Stability
@@ -255,6 +293,23 @@ A seed always gets the same robot within a major version.
 
 The markup inside `folkAnimatedSvg` output can change in any release (to make
 it smaller, say); what it shows can't.
+
+## Upgrading from 1.x
+
+- **Every seed gets a different robot.** 2.0 picks from longer lists of parts,
+  so avatars don't carry over. If yours have to stay put, stay on 1.x
+  (`npm install robofolks@1`, or `robofolks@1` in a CDN URL), or save each
+  robot's traits from 1.x's `folkTraits` and pass those instead of the seed.
+- **Traits have four more parts:** `head`, `eyes`, `eyeColor` and `mouth`.
+  Missing parts get their first option, which is how 1.x drew them, so traits
+  saved from 1.x still give the same robot.
+- **Two things are redrawn:** the `dome` antenna, and `needs`, which now hops
+  with a wind-up.
+- **`folkColors(traits, state, frame)`** replaces
+  `folkColors(traits, state, light, lit)`. Only matters if you draw the pixel
+  grid yourself; so does the new `dx` on frames, and the new glyphs.
+- **`FolkState` has six more members** in TypeScript, so an exhaustive `switch`
+  over it needs more cases.
 
 ## Tests
 
@@ -288,7 +343,7 @@ Issues and pull requests are welcome.
 
 ```sh
 npm install      # only dev dependencies: React, for its tests
-npm test         # 258 tests, no browser needed
+npm test         # 661 tests, no browser needed
 npm run images   # regenerate the README images in docs/
 ```
 
