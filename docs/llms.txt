@@ -16,6 +16,7 @@
 
 - [README](https://github.com/kevingoenadibrata/robofolks/blob/main/README.md): install, usage for every entry point, full API, CLI options and the stability promise
 - [Demo page](https://kevingoenadibrata.github.io/robofolks/): try any string and see every state
+- [Robot builder](https://kevingoenadibrata.github.io/robofolks/builder.html): pick each part by hand, then copy the code or download an SVG, PNG or sprite sheet
 - [Changelog](https://github.com/kevingoenadibrata/robofolks/blob/main/CHANGELOG.md)
 
 ## Quick examples

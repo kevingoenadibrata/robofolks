@@ -50,7 +50,9 @@ Left to right, top to bottom:
 
 ## Parts
 
-The seed picks one of each. Any of them can be set by hand instead.
+The seed picks one of each. Any of them can be set by hand instead; the
+[robot builder](https://kevingoenadibrata.github.io/robofolks/builder.html)
+lets you try them and copies out the code.
 
 | Part | Options |
 | --- | --- |

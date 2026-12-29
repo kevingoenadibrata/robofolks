@@ -110,9 +110,10 @@ version. See [Stability](README.md#stability) for the rest.
 
 ## The demo page
 
-`docs/index.html` is a single hand-written file served by GitHub Pages. It
-loads the published package from unpkg (`robofolks@2`), not the local `src/`,
-so a change to the library shows up there only after a release. Keep
+`docs/index.html` and `docs/builder.html` (the robot builder) are hand-written
+files served by GitHub Pages. They load the published package from jsDelivr
+(`robofolks@2`), not the local `src/`, so a change to the library shows up
+there only after a release. Keep
 `docs/llms.txt` in step when the page's description of the package changes.
 
 ## The v2 blueprint

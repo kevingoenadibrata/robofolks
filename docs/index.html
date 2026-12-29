@@ -36,8 +36,8 @@
 <script type="importmap">
   {
     "imports": {
-      "robofolks": "https://unpkg.com/robofolks@2/src/index.js",
-      "robofolks/": "https://unpkg.com/robofolks@2/src/"
+      "robofolks": "https://cdn.jsdelivr.net/npm/robofolks@2/src/index.js",
+      "robofolks/": "https://cdn.jsdelivr.net/npm/robofolks@2/src/"
     }
   }
 </script>
@@ -103,7 +103,7 @@
   .wordmark { font-family: Poppkorn, 'Chakra Petch', sans-serif; font-weight: 400; font-size: 40px; line-height: 1; }
   .wordmark { color: var(--text); text-decoration: none; }
   .wordmark span { color: var(--walk); }
-  .links { display: flex; gap: 20px; font: 500 14px/1 'Geist Mono', monospace; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px 20px; font: 500 14px/1 'Geist Mono', monospace; }
   .links a { text-decoration: none; color: var(--muted); }
   .links a:hover { color: var(--text); }
 
@@ -172,6 +172,13 @@
   .spec dt { color: var(--dim); }
   .spec dd { margin: 0; text-align: right; }
   .spec .swatch { display: inline-block; width: 9px; height: 9px; margin-right: 7px; vertical-align: 0; }
+
+  .button {
+    display: inline-block; padding: 12px 16px; text-align: center; text-decoration: none;
+    background: var(--walk); color: var(--bg); font: 500 14px/1.2 'Geist Mono', monospace;
+  }
+  .button:hover { background: var(--text); color: var(--bg); }
+  .cta { margin: 24px 0 0; }
 
   /* ---------- sections ---------- */
   section { padding: 56px 0; border-top: 1px solid var(--line); }
@@ -363,6 +370,7 @@
   <div class="wrap masthead">
     <a class="wordmark" href="./" aria-label="robofolks home">robo<span>folks</span></a>
     <nav class="links" aria-label="Primary">
+      <a href="builder.html">Builder</a>
       <a href="#roster">Roster</a>
       <a href="#use">Use it</a>
       <a href="#faq">FAQ</a>
@@ -418,6 +426,7 @@
             <dt>Chest</dt><dd id="spec-chest">—</dd>
           </dl>
         </div>
+        <a class="button" id="build-this" href="builder.html?seed=kevingo">Customize this robot</a>
         <pre id="snippet"><span class="c">&lt;!-- this robot, anywhere --&gt;</span>
 &lt;robo-folk seed=<span class="s">"kevingo"</span> state=<span class="s">"active"</span>&gt;&lt;/robo-folk&gt;</pre>
       </div>
@@ -551,6 +560,27 @@
     </div>
   </section>
 
+  <section id="customize">
+    <div class="wrap">
+      <div class="head">
+        <h2>What you can customize</h2>
+        <p>Nine parts, 1,317,120 combinations. A string picks them all for you; change any one and the rest stay put.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Paint</dt><dd>Orange, pink, blue, cream, red, lime, dark gray</dd></div>
+        <div><dt>Build</dt><dd>Walker, tank, ball, float</dd></div>
+        <div><dt>Head</dt><dd>Box, round, cone, taper</dd></div>
+        <div><dt>Eyes</dt><dd>Wide, dots, slanted, visor</dd></div>
+        <div><dt>Eye colour</dt><dd>Green, aqua, sand</dd></div>
+        <div><dt>Mouth</dt><dd>Line, zigzag, grin, or none</dd></div>
+        <div><dt>Antenna</dt><dd>Mast, twin stalks, dome light, bulb, horns, light bar, or none</dd></div>
+        <div><dt>Ears</dt><dd>Bolt lights, fins, plugs, floating pods, or none</dd></div>
+        <div><dt>Chest</dt><dd>Three lights, single light, grille, stripe, zigzag, tuxedo, or plain</dd></div>
+      </dl>
+      <p class="cta"><a class="button" href="builder.html">Open the builder</a></p>
+    </div>
+  </section>
+
   <section id="use">
     <div class="wrap">
       <div class="head">
@@ -667,6 +697,7 @@ folkAnimatedSvg(<span class="s">'kevingo'</span>, <span class="s">'needs'</span>
       document.getElementById(`spec-${part}`).textContent = FOLK_PART_NAMES[part][traits[part]];
     }
     document.getElementById('spec-eyes').textContent = `${FOLK_PART_NAMES.eyes[traits.eyes]}, ${FOLK_PART_NAMES.eyeColor[traits.eyeColor].toLowerCase()}`;
+    document.getElementById('build-this').href = `builder.html?${new URLSearchParams({ seed: seedInput.value, state: hero.state })}`;
     const escaped = seedInput.value.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
     const mode = hero.view ? `view="${hero.view}"` : `state="${hero.state}"`;
     snippet.innerHTML = `<span class="c">&lt;!-- this robot, anywhere --&gt;</span>\n`
