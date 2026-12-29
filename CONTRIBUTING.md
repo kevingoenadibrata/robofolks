@@ -111,7 +111,7 @@ version. See [Stability](README.md#stability) for the rest.
 ## The demo page
 
 `docs/index.html` is a single hand-written file served by GitHub Pages. It
-loads the published package from unpkg (`robofolks@1`), not the local `src/`,
+loads the published package from unpkg (`robofolks@2`), not the local `src/`,
 so a change to the library shows up there only after a release. Keep
 `docs/llms.txt` in step when the page's description of the package changes.
 

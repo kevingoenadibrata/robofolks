@@ -14,14 +14,14 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://kevingoenadibrata.github.io/robofolks/" />
 <meta property="og:title" content="robofolks — give your agents a face" />
-<meta property="og:description" content="567 animated pixel robots that show what your AI agents are doing: working, waiting on you, or idle. No dependencies." />
+<meta property="og:description" content="Over a million animated pixel robots that show what your AI agents are doing: working, waiting on you, or idle. No dependencies." />
 <meta property="og:image" content="https://kevingoenadibrata.github.io/robofolks/og-card.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="The robofolks wordmark, the tagline 'give your agents a face' and the command 'npm install robofolks', surrounded by ten pixel robots: some working, one with an exclamation mark overhead, two dozing with z's." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="robofolks — give your agents a face" />
-<meta name="twitter:description" content="567 animated pixel robots that show what your AI agents are doing. No dependencies, no JavaScript needed to animate them." />
+<meta name="twitter:description" content="Over a million animated pixel robots that show what your AI agents are doing. No dependencies, no JavaScript needed to animate them." />
 <meta name="twitter:image" content="https://kevingoenadibrata.github.io/robofolks/og-card.png" />
 <meta name="twitter:image:alt" content="The robofolks wordmark surrounded by ten pixel robots." />
 <link rel="alternate" type="text/plain" href="llms.txt" title="robofolks for language models" />
@@ -36,8 +36,8 @@
 <script type="importmap">
   {
     "imports": {
-      "robofolks": "https://unpkg.com/robofolks@1/src/index.js",
-      "robofolks/": "https://unpkg.com/robofolks@1/src/"
+      "robofolks": "https://unpkg.com/robofolks@2/src/index.js",
+      "robofolks/": "https://unpkg.com/robofolks@2/src/"
     }
   }
 </script>
@@ -50,8 +50,8 @@
     font-display: block;
   }
   /* The robots are terminal block art, so the page wears their own colors:
-     Gruvbox, with the three status lights (aqua working, yellow needs you,
-     grey idle) as the only accents. */
+     Gruvbox, with the status lights (aqua working, yellow needs you, grey idle,
+     and one each for the moods) as the only accents. */
   :root {
     --bg: #1d2021;
     --panel: #282828;
@@ -64,6 +64,10 @@
     --working: #8ec07c;
     --needs: #fabd2f;
     --walk: #fe8019;
+    --angry: #fb4934;
+    --confused: #d3869b;
+    --thinking: #83a598;
+    --surprised: #ebdbb2;
     --unit: 8px;
   }
   * { box-sizing: border-box; }
@@ -204,7 +208,8 @@
   .walks figcaption { font: 400 12px/1 'Geist Mono', monospace; color: var(--dim); }
   .walks robo-folk { width: 84px; }
 
-  .parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .parts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  @media (max-width: 820px) { .parts { grid-template-columns: repeat(2, 1fr); } }
   .parts div { background: var(--panel); padding: 16px 12px 12px; display: grid; justify-items: center; gap: 8px; text-align: center; }
   .parts robo-folk { width: 88px; }
   .parts b { font: 500 13px/1.2 'Geist Mono', monospace; font-weight: 500; color: var(--text); }
@@ -287,7 +292,7 @@
           "name": "What is robofolks?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "robofolks is a free, open-source JavaScript library that draws animated pixel-robot avatars. Give it any string, such as an agent's name, a username or a project path, and it always draws the same robot for it. Each robot can show a state (working, needs you, idle) or walk in four directions."
+            "text": "robofolks is a free, open-source JavaScript library that draws animated pixel-robot avatars. Give it any string, such as an agent's name, a username or a project path, and it always draws the same robot for it. Each robot can show a state (working, needs you, idle, celebrating, thinking, broken and more) or walk in four directions."
           }
         },
         {
@@ -303,7 +308,7 @@
           "name": "How many different robots are there?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "567: 7 paints × 3 builds (walker, tank, ball) × 3 antennas × 3 ear types × 3 chest panels. It's a hand-drawn pixel set rather than a parametric face generator, so a dashboard of twenty agents won't repeat in practice, and the animated states carry most of the recognition."
+            "text": "1,317,120: 7 paints × 4 builds (walker, tank, ball, float) × 4 heads × 4 eye shapes × 3 eye colours × 4 mouths × 7 antennas × 5 ear types × 7 chest panels. It's a hand-drawn pixel set rather than a parametric face generator, so a dashboard of twenty agents won't repeat in practice, and the animated states carry most of the recognition."
           }
         },
         {
@@ -319,7 +324,7 @@
           "name": "Do the animations need JavaScript?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. folkAnimatedSvg returns a self-contained SVG animated with CSS keyframes, so it plays in an <img> tag, a GitHub README or documentation. Each one is 1–3 kB gzipped."
+            "text": "No. folkAnimatedSvg returns a self-contained SVG animated with CSS keyframes, so it plays in an <img> tag, a GitHub README or documentation. Each one is 1–4 kB gzipped."
           }
         },
         {
@@ -393,12 +398,21 @@
           <button data-state="active" style="--tint: var(--working)" aria-pressed="true">Working</button>
           <button data-state="needs" style="--tint: var(--needs)" aria-pressed="false">Needs you</button>
           <button data-state="waiting" style="--tint: var(--dim)" aria-pressed="false">Idle</button>
+          <button data-state="celebrate" style="--tint: var(--working)" aria-pressed="false">Celebrate</button>
+          <button data-state="angry" style="--tint: var(--angry)" aria-pressed="false">Angry</button>
+          <button data-state="confused" style="--tint: var(--confused)" aria-pressed="false">Confused</button>
+          <button data-state="thinking" style="--tint: var(--thinking)" aria-pressed="false">Thinking</button>
+          <button data-state="surprised" style="--tint: var(--surprised)" aria-pressed="false">Surprised</button>
+          <button data-state="destroyed" style="--tint: var(--dim)" aria-pressed="false">Destroyed</button>
           <button data-view="left" style="--tint: var(--walk)" aria-pressed="false">Walking</button>
         </div>
         <div class="spec" id="spec">
           <dl>
             <dt>Paint</dt><dd id="spec-body">—</dd>
             <dt>Build</dt><dd id="spec-build">—</dd>
+            <dt>Head</dt><dd id="spec-head">—</dd>
+            <dt>Eyes</dt><dd id="spec-eyes">—</dd>
+            <dt>Mouth</dt><dd id="spec-mouth">—</dd>
             <dt>Antenna</dt><dd id="spec-antenna">—</dd>
             <dt>Ears</dt><dd id="spec-ears">—</dd>
             <dt>Chest</dt><dd id="spec-chest">—</dd>
@@ -417,10 +431,10 @@
         <p>An MIT-licensed JavaScript library for avatars that show state, built for AI agent dashboards and useful anywhere a name needs a face.</p>
       </div>
       <dl class="facts">
-        <div><dt>Robots</dt><dd>567 combinations: 7 paints, 3 builds, 3 antennas, 3 ear types, 3 chest panels</dd></div>
-        <div><dt>States</dt><dd>Working, needs you, idle, and walking front, back, left or right</dd></div>
+        <div><dt>Robots</dt><dd>1,317,120 combinations of paint, build, head, eyes, mouth, antenna, ears and chest panel</dd></div>
+        <div><dt>States</dt><dd>Working, needs you, idle, celebrating, angry, confused, thinking, surprised, destroyed, and walking front, back, left or right</dd></div>
         <div><dt>Formats</dt><dd>Animated SVG, PNG, 4×4 sprite sheet, web component, React component, CLI</dd></div>
-        <div><dt>Size</dt><dd>No dependencies, about 25 kB packed; an animated SVG is 1–3 kB gzipped</dd></div>
+        <div><dt>Size</dt><dd>No dependencies, about 37 kB packed; an animated SVG is 1–4 kB gzipped</dd></div>
         <div><dt>Runs in</dt><dd>Chrome, Firefox, Safari, Node, Deno, Bun and workers; TypeScript types included</dd></div>
         <div><dt>Stability</dt><dd>A string keeps its robot for the life of a major version, pinned by snapshot tests</dd></div>
       </dl>
@@ -465,15 +479,23 @@
   <section id="states">
     <div class="wrap">
       <div class="head">
-        <h2>Four things a robot does</h2>
-        <p>Working, needing you, dozing — and walking in any of four directions, four frames each.</p>
+        <h2>Nine states and a walk</h2>
+        <p>Set the state to match what your agent is doing, or send it walking in any of four directions, four frames each.</p>
       </div>
       <div class="walks" id="walks">
+        <figure><robo-folk seed="grace" state="active"></robo-folk><figcaption>working</figcaption></figure>
+        <figure><robo-folk seed="grace" state="needs"></robo-folk><figcaption>needs you</figcaption></figure>
+        <figure><robo-folk seed="grace" state="waiting"></robo-folk><figcaption>idle</figcaption></figure>
+        <figure><robo-folk seed="grace" state="celebrate"></robo-folk><figcaption>celebrate</figcaption></figure>
+        <figure><robo-folk seed="grace" state="angry"></robo-folk><figcaption>angry</figcaption></figure>
+        <figure><robo-folk seed="grace" state="confused"></robo-folk><figcaption>confused</figcaption></figure>
+        <figure><robo-folk seed="grace" state="thinking"></robo-folk><figcaption>thinking</figcaption></figure>
+        <figure><robo-folk seed="grace" state="surprised"></robo-folk><figcaption>surprised</figcaption></figure>
+        <figure><robo-folk seed="grace" state="destroyed"></robo-folk><figcaption>destroyed</figcaption></figure>
         <figure><robo-folk seed="grace" view="front"></robo-folk><figcaption>walking front</figcaption></figure>
         <figure><robo-folk seed="grace" view="back"></robo-folk><figcaption>walking back</figcaption></figure>
         <figure><robo-folk seed="grace" view="left"></robo-folk><figcaption>walking left</figcaption></figure>
         <figure><robo-folk seed="grace" view="right"></robo-folk><figcaption>walking right</figcaption></figure>
-        <figure><robo-folk seed="grace" state="needs"></robo-folk><figcaption>needs you</figcaption></figure>
       </div>
     </div>
   </section>
@@ -481,8 +503,8 @@
   <section id="parts">
     <div class="wrap">
       <div class="head">
-        <h2>Three builds, and the bits</h2>
-        <p>The seed picks a build, antenna, ears and chest panel. Set any of them by hand when you'd rather choose.</p>
+        <h2>Four builds, four heads, and the bits</h2>
+        <p>The seed picks a build, head, eyes, mouth, antenna, ears and chest panel. Set any of them by hand when you'd rather choose.</p>
       </div>
       <div class="parts" id="parts-grid">
         <div>
@@ -499,6 +521,31 @@
           <robo-folk seed="nova" build="ball" chest="core" state="active"></robo-folk>
           <b>ball</b>
           <small>chest: Single light</small>
+        </div>
+        <div>
+          <robo-folk seed="nova" build="float" chest="stripe" state="active"></robo-folk>
+          <b>float</b>
+          <small>chest: Stripe</small>
+        </div>
+        <div>
+          <robo-folk seed="nova" build="walker" head="box" eyes="wide" state="active"></robo-folk>
+          <b>box</b>
+          <small>eyes: Wide</small>
+        </div>
+        <div>
+          <robo-folk seed="nova" build="walker" head="round" eyes="dot" state="active"></robo-folk>
+          <b>round</b>
+          <small>eyes: Dots</small>
+        </div>
+        <div>
+          <robo-folk seed="nova" build="walker" head="cone" eyes="slant" state="active"></robo-folk>
+          <b>cone</b>
+          <small>eyes: Slanted</small>
+        </div>
+        <div>
+          <robo-folk seed="nova" build="walker" head="taper" eyes="visor" state="active"></robo-folk>
+          <b>taper</b>
+          <small>eyes: Visor</small>
         </div>
       </div>
     </div>
@@ -557,7 +604,7 @@ folkAnimatedSvg(<span class="s">'kevingo'</span>, <span class="s">'needs'</span>
       <div class="faq">
         <details>
           <summary><h3>What is robofolks?</h3></summary>
-          <p>robofolks is a free, open-source JavaScript library that draws animated pixel-robot avatars. Give it any string, such as an agent's name, a username or a project path, and it always draws the same robot for it. Each robot can show a state (working, needs you, idle) or walk in four directions.</p>
+          <p>robofolks is a free, open-source JavaScript library that draws animated pixel-robot avatars. Give it any string, such as an agent's name, a username or a project path, and it always draws the same robot for it. Each robot can show a state (working, needs you, idle, celebrating, thinking, broken and more) or walk in four directions.</p>
         </details>
         <details>
           <summary><h3>How is it different from DiceBear or an identicon?</h3></summary>
@@ -565,7 +612,7 @@ folkAnimatedSvg(<span class="s">'kevingo'</span>, <span class="s">'needs'</span>
         </details>
         <details>
           <summary><h3>How many different robots are there?</h3></summary>
-          <p>567: 7 paints × 3 builds (walker, tank, ball) × 3 antennas × 3 ear types × 3 chest panels. It's a hand-drawn pixel set rather than a parametric face generator, so a dashboard of twenty agents won't repeat in practice, and the animated states carry most of the recognition.</p>
+          <p>1,317,120: 7 paints × 4 builds (walker, tank, ball, float) × 4 heads × 4 eye shapes × 3 eye colours × 4 mouths × 7 antennas × 5 ear types × 7 chest panels. It's a hand-drawn pixel set rather than a parametric face generator, so a dashboard of twenty agents won't repeat in practice, and the animated states carry most of the recognition.</p>
         </details>
         <details>
           <summary><h3>Does the same string always get the same robot?</h3></summary>
@@ -573,7 +620,7 @@ folkAnimatedSvg(<span class="s">'kevingo'</span>, <span class="s">'needs'</span>
         </details>
         <details>
           <summary><h3>Do the animations need JavaScript?</h3></summary>
-          <p>No. <code>folkAnimatedSvg</code> returns a self-contained SVG animated with CSS keyframes, so it plays in an <code>&lt;img&gt;</code> tag, a GitHub README or documentation. Each one is 1–3 kB gzipped.</p>
+          <p>No. <code>folkAnimatedSvg</code> returns a self-contained SVG animated with CSS keyframes, so it plays in an <code>&lt;img&gt;</code> tag, a GitHub README or documentation. Each one is 1–4 kB gzipped.</p>
         </details>
         <details>
           <summary><h3>Which browsers and frameworks does it work with?</h3></summary>
@@ -616,9 +663,10 @@ folkAnimatedSvg(<span class="s">'kevingo'</span>, <span class="s">'needs'</span>
     const paint = paintName(traits);
     const swatch = `<span class="swatch" style="background:${traits.body[1]}"></span>`;
     document.getElementById('spec-body').innerHTML = `${swatch}${paint}`;
-    for (const part of ['build', 'antenna', 'ears', 'chest']) {
+    for (const part of ['build', 'head', 'mouth', 'antenna', 'ears', 'chest']) {
       document.getElementById(`spec-${part}`).textContent = FOLK_PART_NAMES[part][traits[part]];
     }
+    document.getElementById('spec-eyes').textContent = `${FOLK_PART_NAMES.eyes[traits.eyes]}, ${FOLK_PART_NAMES.eyeColor[traits.eyeColor].toLowerCase()}`;
     const escaped = seedInput.value.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
     const mode = hero.view ? `view="${hero.view}"` : `state="${hero.state}"`;
     snippet.innerHTML = `<span class="c">&lt;!-- this robot, anywhere --&gt;</span>\n`
